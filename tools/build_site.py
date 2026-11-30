@@ -196,21 +196,31 @@ def build_models() -> dict:
             agents_seen.append(agent_name)
 
     items.sort(key=lambda it: (order.get(it["prop"], 10_000), it["prop"], it["agent"]))
-    payload = {"count": len(items), "agents": agents_seen, "props": ids, "items": items}
+    packs = {name: f"./packs/{name}.tar" for name in agents_seen}
+    payload = {
+        "count": len(items),
+        "agents": agents_seen,
+        "props": ids,
+        "packs": packs,
+        "items": items,
+    }
     (DIST / "models.json").write_text(json.dumps(payload, indent=2))
     return payload
 
 
-def write_archive() -> int:
-    """Pack the model files into dist/models.tar from the SOURCE agent tree.
+def write_archives() -> tuple[int, int]:
+    """Pack each agent's model files into its own dist/packs/<agent>.tar.
 
-    Reading from `agents/` (not `dist/models/`) means the archive is complete even
-    in the compact build, where no per-file copies are written.
+    Reading from `agents/` (not `dist/models/`) means the packs are complete even
+    in the compact build, where no per-file copies are written. One archive per
+    agent is what lets the page fetch only the agents in the selected pool.
     """
-    tar_path = DIST / "models.tar"
-    n = 0
-    with tarfile.open(tar_path, "w") as tf:
-        for agent in agent_dirs():
+    packs_dir = DIST / "packs"
+    packs_dir.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for agent in agent_dirs():
+        n = 0
+        with tarfile.open(packs_dir / f"{agent.name}.tar", "w") as tf:
             for prop_dir in sorted((agent / "props").iterdir()):
                 if not prop_dir.is_dir():
                     continue
@@ -226,18 +236,20 @@ def write_archive() -> int:
                     elif WITH_STL and f.is_file() and f.name == f"{prop_id}.stl":
                         tf.add(f, arcname=f"models/{agent.name}/{prop_id}/{f.name}")
                         n += 1
-    return n
+        total += n
+    return total, len(list(packs_dir.glob("*.tar")))
 
 
 def main() -> int:
     payload = build_models()
-    n = write_archive()
+    n, npacks = write_archives()
     files = sum(1 for p in DIST.rglob("*") if p.is_file())
     size = sum(p.stat().st_size for p in DIST.rglob("*") if p.is_file())
+    pack_bytes = sum(p.stat().st_size for p in (DIST / "packs").glob("*.tar"))
     print(f"[done] {DIST}")
     print(f"  {payload['count']} props from {len(payload['agents'])} agents")
-    print(f"  {files} files, {size/1e6:.1f} MB  (models.tar: {n} entries, "
-          f"{(DIST/'models.tar').stat().st_size/1e6:.1f} MB)")
+    print(f"  {files} files, {size/1e6:.1f} MB  "
+          f"({npacks} packs: {n} entries, {pack_bytes/1e6:.1f} MB)")
     print(f"  serve: python3 -m http.server 8099 --directory {DIST}")
     return 0
 

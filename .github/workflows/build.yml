@@ -2,8 +2,18 @@ name: build gallery
 
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -19,8 +29,8 @@ jobs:
       # Installs three (used by the Bun bundle) and scadify.
       - run: npm ci
 
-      # Bun is build-time only. No .env is needed in CI: every path is
-      # relative to the checkout and the binary is resolved from PATH.
+      # Bun is build-time only. No .env is needed in CI: every path is relative
+      # to the checkout and the binary is resolved from PATH.
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
@@ -31,7 +41,8 @@ jobs:
       - name: Verify the artifact
         run: |
           test -f dist/index.html
-          test -f dist/models.tar
+          test -f dist/models.json
+          test -n "$(ls dist/packs/*.tar 2>/dev/null)"
           python3 - <<'PY'
           import json
           d = json.load(open('dist/models.json'))
@@ -39,8 +50,18 @@ jobs:
           assert d['count'] > 0 and d['agents']
           PY
 
-      - uses: actions/upload-artifact@v4
+      # dist/ uses only relative paths, so it works unchanged at /<repo>/.
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: props-gallery
-          path: dist/
-          if-no-files-found: error
+          path: dist
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -10,6 +10,7 @@ const state = {
   agents: [],
   props: [],
   items: [],
+  packs: {}, // agent -> pack URL from models.json
   mode: 'gallery', // 'gallery' | 'compare'
   selectedAgents: new Set(),
   selectionInitialized: false,
@@ -382,26 +383,44 @@ function formatSize(sizeCm) {
 }
 
 // ---------------------------------------------------------------------------
-// Model archive. Every model file is ALSO shipped as one `models.tar`, so the
-// page makes a single request instead of ~480. libarchive-wasm unpacks it in the
-// browser and the item URLs are rewritten to blob: URLs.
+// Model packs. Each agent's models ship as its OWN `packs/<agent>.tar`, so the
+// page fetches only the agents in the selected pool instead of the whole bakeoff.
+// libarchive-wasm unpacks a pack in the browser and rewrites that agent's item
+// URLs to blob: URLs. Packs are cached — one is never fetched twice.
 //
 // The CDN build of libarchive-wasm is tried first, with a vendored local copy as
-// the fallback. If neither loads, or models.tar is absent, the plain per-file
-// URLs under ./models/ are used unchanged — the site still works.
+// the fallback. If neither loads, or a pack is absent, the plain per-file URLs
+// under ./models/ are used unchanged — the site still works.
 // ---------------------------------------------------------------------------
 const LIBARCHIVE_SOURCES = [
   'https://cdn.jsdelivr.net/npm/libarchive-wasm@1.2.0/+esm',
   './vendor/libarchive/libarchive-wasm.esm.js',
 ];
 
-let archiveUrls = null; // Map<pathname, blob: URL> | null
+// First paint shows only these agents; every other agent is fetched on demand
+// when the user adds it to the pool.
+const DEFAULT_AGENTS = [
+  'claude-fable-5-2',
+  'claude-opus-5-5',
+  'claude-sonnet-5-5',
+  'haiku-5.5',
+];
+
+const packCache = new Map();    // agent -> Map<pathname, blob: URL>
+const packInflight = new Map(); // agent -> Promise<Map|null>
+let archiveEntries = 0;         // unpacked entries across every loaded pack
+let libarchiveLib = null;       // resolved libarchive-wasm module
+let archiveModPromise = null;   // instantiated wasm module, reused per pack
 
 async function loadLibarchive() {
+  if (libarchiveLib) return libarchiveLib;
   for (const src of LIBARCHIVE_SOURCES) {
     try {
       const m = await import(/* @vite-ignore */ src);
-      if (m && typeof m.libarchiveWasm === 'function') return m;
+      if (m && typeof m.libarchiveWasm === 'function') {
+        libarchiveLib = m;
+        return m;
+      }
       console.warn('libarchive source loaded without libarchiveWasm:', src);
     } catch (e) {
       console.warn('libarchive source failed, trying next:', src, e);
@@ -410,47 +429,77 @@ async function loadLibarchive() {
   return null;
 }
 
-async function loadModelArchive() {
-  let res;
-  try {
-    res = await fetch('./models.tar', { cache: 'no-store' });
-  } catch (e) {
-    return null; // offline / no archive — per-file URLs still work
-  }
-  if (!res.ok) return null;
-
-  // Every step below is best-effort: any failure must leave the plain
-  // per-file URLs working rather than breaking the whole page.
-  try {
-    const lib = await loadLibarchive();
-    if (!lib) return null;
-    const raw = new Int8Array(await res.arrayBuffer());
-    // The Emscripten glue resolves "libarchive.wasm" against the page, not the
-    // module, so point it at the vendored copy explicitly.
-    const mod = await lib.libarchiveWasm({
-      locateFile: (p) => './vendor/libarchive/' + p,
-    });
-    const reader = new lib.ArchiveReader(mod, raw);
-    const map = new Map();
-    try {
-      for (const entry of reader.entries()) {
-        const name = String(entry.getPathname()).replace(/^\.\//, '');
-        const data = entry.readData();
-        if (!data) continue;
-        const type = name.endsWith('.png') ? 'image/png'
-          : name.endsWith('.glb') ? 'model/gltf-binary'
-          : name.endsWith('.stl') ? 'model/stl'
-          : 'application/octet-stream';
-        map.set(name, URL.createObjectURL(new Blob([data], { type })));
+function rewriteAgentUrls(agent, map) {
+  let hit = 0;
+  for (const it of state.items) {
+    if (it.agent !== agent) continue;
+    for (const key of ['glb', 'stl', 'preview']) {
+      if (!it[key]) continue;
+      const plain = String(it[key]).replace(/^\.\//, '');
+      if (map.has(plain)) {
+        it[key] = map.get(plain);
+        hit += 1;
       }
-    } finally {
-      reader.free();
     }
-    return map;
-  } catch (e) {
-    console.warn('model archive unusable, falling back to per-file URLs:', e);
-    return null;
   }
+  return hit;
+}
+
+// Unpack one agent's pack. Returns its URL map, or null when the pack is missing
+// or unusable — that agent then keeps its per-file URLs and the rest still works.
+async function loadPack(agent) {
+  if (packCache.has(agent)) return packCache.get(agent);
+  if (packInflight.has(agent)) return packInflight.get(agent);
+
+  const url = state.packs && state.packs[agent];
+  if (!url) return null;
+
+  const job = (async () => {
+    try {
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const lib = await loadLibarchive();
+      if (!lib) throw new Error('libarchive unavailable');
+      if (!archiveModPromise) {
+        // The Emscripten glue resolves "libarchive.wasm" against the page, not
+        // the module, so point it at the vendored copy explicitly.
+        archiveModPromise = lib.libarchiveWasm({
+          locateFile: (p) => './vendor/libarchive/' + p,
+        });
+      }
+      const mod = await archiveModPromise;
+      const raw = new Int8Array(await res.arrayBuffer());
+      const reader = new lib.ArchiveReader(mod, raw);
+      const map = new Map();
+      try {
+        for (const entry of reader.entries()) {
+          const name = String(entry.getPathname()).replace(/^\.\//, '');
+          const data = entry.readData();
+          if (!data) continue;
+          const type = name.endsWith('.png') ? 'image/png'
+            : name.endsWith('.glb') ? 'model/gltf-binary'
+            : name.endsWith('.stl') ? 'model/stl'
+            : 'application/octet-stream';
+          map.set(name, URL.createObjectURL(new Blob([data], { type })));
+        }
+      } finally {
+        reader.free();
+      }
+      packCache.set(agent, map);
+      archiveEntries += map.size;
+      const hit = rewriteAgentUrls(agent, map);
+      console.info(`pack ${agent}: ${map.size} entries, rewrote ${hit} urls`);
+      return map;
+    } catch (e) {
+      console.warn(`pack ${agent} unusable, keeping per-file URLs:`, e);
+      return null;
+    } finally {
+      packInflight.delete(agent);
+    }
+  })();
+
+  packInflight.set(agent, job);
+  return job;
 }
 
 // Data fetching
@@ -465,26 +514,13 @@ async function fetchModels() {
     state.props = Array.isArray(data.props) ? data.props : [];
     state.items = Array.isArray(data.items) ? data.items : [];
 
-    // Prefer the single-archive path; fall back to per-file URLs.
-    archiveUrls = await loadModelArchive();
-    if (archiveUrls) {
-      let hit = 0;
-      for (const it of state.items) {
-        for (const key of ['glb', 'stl', 'preview']) {
-          if (!it[key]) continue;
-          const plain = it[key].replace(/^\.\//, '');
-          if (archiveUrls.has(plain)) {
-            it[key] = archiveUrls.get(plain);
-            hit++;
-          }
-        }
-      }
-      console.info(`model archive: ${archiveUrls.size} entries, rewrote ${hit} urls`);
-    }
-
+    state.packs = data.packs && typeof data.packs === 'object' ? data.packs : {};
 
     if (!state.selectionInitialized) {
-      state.selectedAgents = new Set(state.agents);
+      // Default pool: the Claude models. Everything else is opt-in and fetched
+      // only when selected.
+      const defaults = DEFAULT_AGENTS.filter((a) => state.agents.includes(a));
+      state.selectedAgents = new Set(defaults.length ? defaults : state.agents.slice(0, 4));
       state.selectionInitialized = true;
     } else {
       state.selectedAgents = new Set(state.agents.filter((agent) => state.selectedAgents.has(agent)));
@@ -492,6 +528,10 @@ async function fetchModels() {
     if (state.comparePropIndex >= state.props.length) {
       state.comparePropIndex = Math.max(0, state.props.length - 1);
     }
+
+    // Fetch only the packs for the current pool — never the whole bakeoff.
+    dom.statsPill.textContent = 'Loading packs…';
+    await Promise.all([...state.selectedAgents].map((agent) => loadPack(agent)));
 
     renderAgentChips();
     renderCompareSelector();
@@ -544,7 +584,17 @@ function syncAgentPicker() {
   dom.btnAgentsNone.disabled = state.selectedAgents.size === 0;
 }
 
-function updateAgentSelection() {
+async function updateAgentSelection() {
+  syncAgentPicker();
+  // Adding an agent to the pool pulls its pack in on demand. Agents that were
+  // never selected are never fetched.
+  const missing = [...state.selectedAgents].filter(
+    (a) => state.packs && state.packs[a] && !packCache.has(a),
+  );
+  if (missing.length) {
+    dom.statsPill.textContent = `Loading ${missing.length} pack${missing.length > 1 ? 's' : ''}…`;
+    await Promise.all(missing.map((agent) => loadPack(agent)));
+  }
   syncAgentPicker();
   renderGallery();
   renderCompareSelector();
@@ -1010,7 +1060,7 @@ requestAnimationFrame(renderLoop);
 // that a model "looks upright".
 window.__gallery = {
   state,
-  archiveEntries: () => (archiveUrls ? archiveUrls.size : null),
+  archiveEntries: () => archiveEntries,
   loader: gltfLoader,
   modalSlot: () => (modalSlot ? {
     loadToken: modalSlot.loadToken,

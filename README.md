@@ -26,10 +26,11 @@ tools/build_site.py     BUILD: bun bundles the app -> dist/, writes models.json,
 gallery/                static site source: index.html, app.js, styles.css, vendor/
                         vendor/three = three.js r187 (bundled in by Bun)
                         vendor/libarchive = libarchive-wasm (local fallback for the CDN)
-dist/                   GENERATED: self-contained static site (gitignored) — 9 files
-                        index.html + hashed js/css + models.json + models.tar
-                        + libarchive.wasm + vendor/libarchive/
-                        (models live ONLY inside models.tar; see --with-fallback)
+dist/                   GENERATED: static site (gitignored) — ~22 files
+                        index.html + hashed js/css + models.json
+                        + packs/<agent>.tar (one per agent) + libarchive.wasm
+                        + vendor/libarchive/  (models live ONLY in the packs;
+                        see --with-fallback)
 agents/<slug>/          one agent: recipes/, props/, built.jsonl, agent.log, exit.code
 ```
 
@@ -63,13 +64,25 @@ The runners take the launcher command from the environment so the repo stays
 agnostic about which harness or provider you use. Each slug→model mapping lives in
 the runner scripts; edit it to match the models you have access to.
 
-## GitHub Actions
+## GitHub Actions + GitHub Pages
 
-`.github/workflows/build.yml` builds the gallery on every push and PR with no
-secrets and no `.env`: it checks out, runs `npm ci`, installs bun, runs
-`python3 tools/build_site.py`, checks `dist/models.json`, and uploads `dist/` as
-an artifact. The model artifacts under `agents/` and the vendored libarchive copy
-are tracked, so a fresh checkout is enough to reproduce the site.
+`.github/workflows/build.yml` builds the gallery with no secrets and no `.env`:
+checkout → `npm ci` → install bun → `python3 tools/build_site.py` → verify
+`dist/models.json` → publish `dist/` as a Pages artifact → deploy.
+
+**One-time setup in the repo:** Settings → Pages → Build and deployment →
+**Source: GitHub Actions**. Nothing else — no `gh-pages` branch, no base path.
+
+The site works at `https://<user>.github.io/<repo>/` unchanged because every URL
+in the build is relative (`./index-*.js`, `./models.tar`, `./vendor/libarchive/`),
+so no `base`/`baseUrl` configuration is needed for project pages.
+
+Builds run on pushes to `main` and on pull requests; only `main` deploys. The
+`deploy` job is skipped for PRs.
+
+Sizing notes: the published site is ~17 MB (`models.tar` is ~13 MB), well inside
+the Pages limits. Pages allows 1 GB per site and soft-caps bandwidth at 100 GB per
+month — roughly 5,000 full page loads a month on this payload.
 
 ## The gallery is static — no Python server
 
@@ -87,14 +100,15 @@ python3 -m http.server 8099 --directory dist   # any bare static server works
    `node_modules`, and emits a hashed JS + CSS with a rewritten `index.html`.
    Bun is build-time only (`npm i bun` or https://bun.sh — point `BUN` at the binary).
 2. **Copies the models in** and writes `models.json`.
-3. **Packs them into `models.tar`.** The page fetches that one file and unpacks it
-   in the browser with **libarchive-wasm**, so it makes a single request instead of
-   hundreds. libarchive is loaded from jsDelivr with a **vendored local copy as the
-   fallback**.
+3. **Packs them per agent into `packs/<agent>.tar`.** The page fetches only the
+   packs for the agents currently selected, and unpacks each in the browser with
+   **libarchive-wasm**. libarchive is loaded from jsDelivr with a **vendored local
+   copy as the fallback**.
 
-The default build is **compact — 9 files total**, with the models living only inside
-`models.tar`. That matters for hosts that cap file counts. The trade-off is that
-there is no per-file fallback path; to get one back, build with:
+The default build is **compact — about 22 files total**, with the models living only
+inside the per-agent packs. First paint fetches just the default 4-agent pool, so a
+visitor never downloads the whole bakeoff. There is no per-file fallback path; to get
+one back, build with:
 
 ```bash
 python3 tools/build_site.py --with-fallback   # also writes models/<agent>/<prop>/*
@@ -112,11 +126,18 @@ carries the fallback copy of libarchive-wasm.
 
 ## The UI
 
-The gallery shows every prop from every agent as a card. A multi-select agent picker
-filters the grid to any pool of models, and **Compare Mode** renders one panel per
-selected agent for a single prop — pick two, three, four or more and step through
-the props side-by-side. The Z-up fix (OpenSCAD props are +Z up; three.js is +Y up)
-is a toggle in the viewer.
+The gallery shows every prop as a card. A multi-select agent picker filters the grid
+to any pool of models, and **Compare Mode** renders one panel per selected agent for
+a single prop — pick two, three, four or more and step through the props
+side-by-side.
+
+Only the **default pool of four Claude agents** (`claude-fable-5-2`,
+`claude-opus-5-5`, `claude-sonnet-5-5`, `haiku-5.5`) is fetched and shown on first
+load. Selecting any other agent lazily downloads that agent's pack, so the page
+never pays for models nobody asked to see. Change the default in `DEFAULT_AGENTS` in
+`gallery/app.js`.
+
+The Z-up fix (OpenSCAD props are +Z up; three.js is +Y up) is a toggle in the viewer.
 
 ## How an agent builds a prop
 
