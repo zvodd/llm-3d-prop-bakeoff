@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Large Boulder","units":"cm","seed":13,
+ "program":"module rock(){ difference(){ hull(){ translate([0,0,20]) sphere(32,$fn=7); translate([30,8,14]) sphere(20,$fn=6); translate([-30,-6,16]) sphere(21,$fn=6); translate([6,24,20]) sphere(14,$fn=5); translate([-8,-22,12]) sphere(16,$fn=5); translate([10,-2,46]) sphere(16,$fn=5); translate([-6,8,54]) sphere(13,$fn=5); } translate([0,0,-35]) cube([160,160,70],center=true); } }",
+ "parts":{"rock":"rock();"},
+ "tints":{"rock":"#7d7d78"}}

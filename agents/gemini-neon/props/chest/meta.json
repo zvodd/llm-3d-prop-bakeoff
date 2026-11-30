@@ -1,0 +1,120 @@
+{
+  "prop_id": "chest",
+  "title": "Treasure Chest",
+  "ref": "treasure-chest-d0a0343e",
+  "units": "cm",
+  "seed": 117,
+  "parts": [
+    "body",
+    "latch_and_hinges",
+    "lid",
+    "metal_bands"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "chest.glb",
+      "sha256": "808d6a7e2864951a47e671d994641cf33de41af5db3ce9d61dd7d2b46b52437b"
+    },
+    "stl": {
+      "file": "chest.stl",
+      "sha256": "c9122896b3a88ec45ccbaf2aee5a9e0a4fb7619f23c7e835f584db665ad71df6"
+    },
+    "preview": {
+      "file": "chest-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -39.5,
+        -26.4,
+        -0.5
+      ],
+      "max": [
+        39.5,
+        26.1021,
+        50.876
+      ]
+    },
+    "size": [
+      79,
+      52.5021,
+      51.376
+    ],
+    "volume_mm3": 167316.567,
+    "surface_area_mm2": 34756.471,
+    "triangles": 928,
+    "parts": [
+      {
+        "name": "body",
+        "bbox": {
+          "min": [
+            -38,
+            -23,
+            0
+          ],
+          "max": [
+            38,
+            23,
+            32
+          ]
+        },
+        "volume_mm3": 111872,
+        "triangles": 12
+      },
+      {
+        "name": "latch_and_hinges",
+        "bbox": {
+          "min": [
+            -27.5,
+            -26.4,
+            25
+          ],
+          "max": [
+            27.5,
+            26.1021,
+            37
+          ]
+        },
+        "volume_mm3": 474.7798,
+        "triangles": 100
+      },
+      {
+        "name": "lid",
+        "bbox": {
+          "min": [
+            -38,
+            -23,
+            32
+          ],
+          "max": [
+            38,
+            23,
+            49.94
+          ]
+        },
+        "volume_mm3": 48452.5053,
+        "triangles": 40
+      },
+      {
+        "name": "metal_bands",
+        "bbox": {
+          "min": [
+            -39.5,
+            -24.5,
+            -0.5
+          ],
+          "max": [
+            39.5,
+            24.5,
+            50.876
+          ]
+        },
+        "volume_mm3": 6517.2819,
+        "triangles": 776
+      }
+    ],
+    "checksum": "62e0bc650db500911c41a51ce49a2b5be9dbdcc3065d87cd67633e6798dd9d83"
+  },
+  "seconds": 3.71
+}

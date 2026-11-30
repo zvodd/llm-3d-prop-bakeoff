@@ -1,0 +1,138 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-8722b669",
+  "units": "cm",
+  "seed": 33,
+  "parts": [
+    "canvas",
+    "counter",
+    "linen",
+    "skirt",
+    "uprights"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "e464e3506ea705d311dc88b0ab8fd1c60fd586d0975f54edb6518946b19838a1"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "39c008b2c8f91987f2beb594df5a8eb25b909db7458cac3bfe0af8f22b860445"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -70,
+        -33.5,
+        0
+      ],
+      "max": [
+        70,
+        33.5,
+        119.2
+      ]
+    },
+    "size": [
+      140,
+      67,
+      119.2
+    ],
+    "volume_mm3": 90969.3812,
+    "surface_area_mm2": 76172.5521,
+    "triangles": 876,
+    "parts": [
+      {
+        "name": "canvas",
+        "bbox": {
+          "min": [
+            -70,
+            -33.5,
+            98
+          ],
+          "max": [
+            56,
+            33.5,
+            119.2
+          ]
+        },
+        "volume_mm3": 8697.8903,
+        "triangles": 230
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -67,
+            -29.95,
+            47
+          ],
+          "max": [
+            67,
+            29.95,
+            58
+          ]
+        },
+        "volume_mm3": 44212.002,
+        "triangles": 204
+      },
+      {
+        "name": "linen",
+        "bbox": {
+          "min": [
+            -56,
+            -33.5,
+            98
+          ],
+          "max": [
+            70,
+            33.5,
+            119.2
+          ]
+        },
+        "volume_mm3": 8697.8903,
+        "triangles": 230
+      },
+      {
+        "name": "skirt",
+        "bbox": {
+          "min": [
+            -60.35,
+            -27.5,
+            13
+          ],
+          "max": [
+            60.35,
+            -24.5,
+            49
+          ]
+        },
+        "volume_mm3": 12711.5986,
+        "triangles": 132
+      },
+      {
+        "name": "uprights",
+        "bbox": {
+          "min": [
+            -63.5,
+            -29.5,
+            0
+          ],
+          "max": [
+            63.5,
+            29.5,
+            110
+          ]
+        },
+        "volume_mm3": 16650,
+        "triangles": 80
+      }
+    ],
+    "checksum": "4c5fef80bf64f2f4cadc8cb7a830f372085199b4add84bed59e24d8a5811b063"
+  },
+  "seconds": 3.82
+}

@@ -1,0 +1,8 @@
+{"kind":"scad","title":"Dead Bare Tree","units":"cm","seed":16,
+ "program":"module branch(len,r){ hull(){ sphere(r=r,$fn=8); translate([len,0,0]) sphere(r=r*0.4,$fn=6); } }",
+ "parts":{"trunk":"hull(){ translate([0,0,-55]) cylinder(h=10,r=6,$fn=8); translate([2,0,20]) cylinder(h=30,r=3,$fn=7); translate([-2,0,40]) sphere(r=1.5,$fn=6); } translate([0,0,-55]) cylinder(h=70,r=5,$fn=8);",
+          "branch_a":"translate([0,0,10]) rotate([0,0,20]) rotate([0,50,0]) cylinder(h=40,r1=2.5,r2=0.8,$fn=6);",
+          "branch_b":"translate([0,0,20]) rotate([0,0,160]) rotate([0,55,0]) cylinder(h=36,r1=2.5,r2=0.8,$fn=6);",
+          "branch_c":"translate([0,0,30]) rotate([0,0,290]) rotate([0,45,0]) cylinder(h=32,r1=2,r2=0.7,$fn=6);",
+          "branch_d":"translate([0,0,38]) rotate([0,0,80]) rotate([0,60,0]) cylinder(h=26,r1=1.8,r2=0.6,$fn=6);"},
+ "tints":{"trunk":"#6b5a48","branch_a":"#6b5a48","branch_b":"#6b5a48","branch_c":"#6b5a48","branch_d":"#6b5a48"}}

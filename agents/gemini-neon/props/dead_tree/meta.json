@@ -1,0 +1,102 @@
+{
+  "prop_id": "dead_tree",
+  "title": "Dead Bare Tree",
+  "ref": "dead-bare-tree-db846374",
+  "units": "cm",
+  "seed": 106,
+  "parts": [
+    "branches",
+    "roots",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "dead_tree.glb",
+      "sha256": "814b1ae22f35d7207610877a741fa167c8968fb2cb2d335832ac6fe91207cb0b"
+    },
+    "stl": {
+      "file": "dead_tree.stl",
+      "sha256": "4ce7e475883c40f46723cb83b4d84ab1cd633424ad874e4e888e8595d8cbb702"
+    },
+    "preview": {
+      "file": "dead_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -23.7391,
+        -18.6467,
+        -8.3149
+      ],
+      "max": [
+        22.8315,
+        19.6467,
+        108.8315
+      ]
+    },
+    "size": [
+      46.5706,
+      38.2934,
+      117.1464
+    ],
+    "volume_mm3": 12580.692,
+    "surface_area_mm2": 6744.7805,
+    "triangles": 1084,
+    "parts": [
+      {
+        "name": "branches",
+        "bbox": {
+          "min": [
+            -23.7391,
+            -18.6467,
+            40.674
+          ],
+          "max": [
+            22.8315,
+            19.6467,
+            108.5543
+          ]
+        },
+        "volume_mm3": 2025.3327,
+        "triangles": 604
+      },
+      {
+        "name": "roots",
+        "bbox": {
+          "min": [
+            -14.0325,
+            -14.7554,
+            -1.5325
+          ],
+          "max": [
+            14.8478,
+            11.0325,
+            8.6194
+          ]
+        },
+        "volume_mm3": 1785.8862,
+        "triangles": 274
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -8.3149,
+            -8.3149,
+            -8.3149
+          ],
+          "max": [
+            8.3149,
+            8.3149,
+            108.8315
+          ]
+        },
+        "volume_mm3": 8769.4732,
+        "triangles": 206
+      }
+    ],
+    "checksum": "d4f0018e6758a9ee6ba04766c4c445785dde0ef6dd669c3a924bf2890b78746d"
+  },
+  "seconds": 3.34
+}

@@ -1,0 +1,15 @@
+{"kind":"scad","title":"Wooden Bridge Seg","units":"cm","seed":11,
+ "program":"module deck_plank(x,y,z){ translate([x,y,z]) cube([8,60,4],center=true); }",
+ "parts":{
+   "deck_center":"for(i=[-7:7]) deck_plank(i*9,0,26);",
+   "deck_left":"translate([-62,0,30]) rotate([0,-14,0]) cube([32,60,4],center=true);",
+   "deck_right":"translate([62,0,30]) rotate([0,14,0]) cube([32,60,4],center=true);",
+   "rail_left_low":"translate([0,-26,32]) cube([160,3,3],center=true);",
+   "rail_right_low":"translate([0,26,32]) cube([160,3,3],center=true);",
+   "rail_left_top":"translate([0,-26,40]) cube([160,3,3],center=true);",
+   "rail_right_top":"translate([0,26,40]) cube([160,3,3],center=true);",
+   "posts":"for(i=[-1,1]) for(j=[-1,1]) translate([70*i,26*j,34]) cube([4,4,12],center=true);",
+   "support_left":"translate([-70,0,12]) cube([6,60,24],center=true);",
+   "support_right":"translate([70,0,12]) cube([6,60,24],center=true);"
+ },
+ "tints":{"deck_center":"#8a6a43","deck_left":"#8a6a43","deck_right":"#8a6a43","rail_left_low":"#5c4426","rail_right_low":"#5c4426","rail_left_top":"#5c4426","rail_right_top":"#5c4426","posts":"#5c4426","support_left":"#5c4426","support_right":"#5c4426"}}

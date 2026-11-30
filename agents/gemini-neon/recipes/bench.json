@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Park Bench",
+  "units": "cm",
+  "seed": 113,
+  "program": "module bench_end_frame(x) { translate([x, 0, 0]) union() { translate([0, -14, 13]) cube([4, 4, 26], center=true); translate([0, 14, 13]) cube([4, 4, 26], center=true); translate([0, 0, 24]) cube([4, 34, 4], center=true); translate([0, 0, 10]) cube([3.2, 26, 2.8], center=true); hull() { translate([0, 14, 24]) cube([4, 4, 4], center=true); translate([0, 19, 50]) cube([4, 4, 4], center=true); } translate([0, -14, 29]) cube([4, 3.6, 10], center=true); translate([0, 1.5, 34]) cube([4, 33, 3.2], center=true); } }\nmodule seat_slats() { for (i = [0:3]) { translate([0, -13.5 + i * 8.4, 27.2]) cube([100, 6.8, 2.4], center=true); } }\nmodule backrest_slats() { for (i = [0:2]) { translate([0, 16.5 + i * 1.4, 35 + i * 6.8]) rotate([-12, 0, 0]) cube([100, 2.4, 5.4], center=true); } }",
+  "parts": {
+    "frames": "bench_end_frame(-42); bench_end_frame(42); translate([0, 0, 10]) cube([84, 2.6, 2.6], center=true);",
+    "seat": "seat_slats();",
+    "backrest": "backrest_slats();"
+  },
+  "tints": {
+    "frames": "#3f3f3f",
+    "seat": "#8a6a43",
+    "backrest": "#947249"
+  }
+}

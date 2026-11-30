@@ -1,0 +1,84 @@
+{
+  "prop_id": "fence_section",
+  "title": "Wooden Fence Section",
+  "ref": "wooden-fence-section-fdbeb62b",
+  "units": "cm",
+  "seed": 81,
+  "parts": [
+    "posts",
+    "rails"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "fence_section.glb",
+      "sha256": "4bb96979aacdd4778d15ad5b9aa2bac20add8dcb4156e8ea90911b0e70ea6b88"
+    },
+    "stl": {
+      "file": "fence_section.stl",
+      "sha256": "5959d5174f3311d0a0353fe1945855ae787f061a4307555cc4f79a5dd1a08d91"
+    },
+    "preview": {
+      "file": "fence_section-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -61.25,
+        -5.25,
+        0
+      ],
+      "max": [
+        61.25,
+        5.25,
+        63
+      ]
+    },
+    "size": [
+      122.5,
+      10.5,
+      63
+    ],
+    "volume_mm3": 17701.5,
+    "surface_area_mm2": 11577,
+    "triangles": 92,
+    "parts": [
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -61.25,
+            -5.25,
+            0
+          ],
+          "max": [
+            61.25,
+            5.25,
+            63
+          ]
+        },
+        "volume_mm3": 8341.5,
+        "triangles": 56
+      },
+      {
+        "name": "rails",
+        "bbox": {
+          "min": [
+            -52,
+            -2.5,
+            13
+          ],
+          "max": [
+            52,
+            2.5,
+            53
+          ]
+        },
+        "volume_mm3": 9360,
+        "triangles": 36
+      }
+    ],
+    "checksum": "b11b90ca9194d638eae19aea60397c737afd98693c7a39987479fff5b60650d4"
+  },
+  "seconds": 2.27
+}

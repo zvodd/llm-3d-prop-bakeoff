@@ -1,0 +1,174 @@
+{
+  "prop_id": "chest",
+  "title": "Treasure Chest",
+  "ref": "treasure-chest-098886a0",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "band_back",
+    "band_front",
+    "band_left",
+    "band_right",
+    "body",
+    "latch",
+    "lid"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "chest.glb",
+      "sha256": "d207e07edcb48e42076fc2b5578b2e2713eb9407d3641e9edb477dbca84ccce4"
+    },
+    "stl": {
+      "file": "chest.stl",
+      "sha256": "0db61ccc49fc61aeff264ea992db889d00ad2b1f74e7bc653d8b35ef8f8163ff"
+    },
+    "preview": {
+      "file": "chest-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -41,
+        -29,
+        -1
+      ],
+      "max": [
+        41,
+        28,
+        64
+      ]
+    },
+    "size": [
+      82,
+      57,
+      65
+    ],
+    "volume_mm3": 310875.982,
+    "surface_area_mm2": 64315.9963,
+    "triangles": 176,
+    "parts": [
+      {
+        "name": "band_back",
+        "bbox": {
+          "min": [
+            -41,
+            24,
+            -1
+          ],
+          "max": [
+            41,
+            28,
+            51
+          ]
+        },
+        "volume_mm3": 17056,
+        "triangles": 12
+      },
+      {
+        "name": "band_front",
+        "bbox": {
+          "min": [
+            -41,
+            -28,
+            -1
+          ],
+          "max": [
+            41,
+            -24,
+            51
+          ]
+        },
+        "volume_mm3": 17056,
+        "triangles": 12
+      },
+      {
+        "name": "band_left",
+        "bbox": {
+          "min": [
+            -41,
+            -26,
+            -1
+          ],
+          "max": [
+            -35,
+            26,
+            51
+          ]
+        },
+        "volume_mm3": 16224,
+        "triangles": 12
+      },
+      {
+        "name": "band_right",
+        "bbox": {
+          "min": [
+            35,
+            -26,
+            -1
+          ],
+          "max": [
+            41,
+            26,
+            51
+          ]
+        },
+        "volume_mm3": 16224,
+        "triangles": 12
+      },
+      {
+        "name": "body",
+        "bbox": {
+          "min": [
+            -40,
+            -25,
+            0
+          ],
+          "max": [
+            40,
+            25,
+            50
+          ]
+        },
+        "volume_mm3": 200000,
+        "triangles": 12
+      },
+      {
+        "name": "latch",
+        "bbox": {
+          "min": [
+            -5,
+            -29,
+            35
+          ],
+          "max": [
+            5,
+            -25,
+            49
+          ]
+        },
+        "volume_mm3": 560,
+        "triangles": 12
+      },
+      {
+        "name": "lid",
+        "bbox": {
+          "min": [
+            -40,
+            -14,
+            36
+          ],
+          "max": [
+            40,
+            14,
+            64
+          ]
+        },
+        "volume_mm3": 43755.982,
+        "triangles": 104
+      }
+    ],
+    "checksum": "e7cc9c2b95b8a6570cd2352e2ec4e8c297ed2777829fc495634096abd59a0158"
+  },
+  "seconds": 3.66
+}

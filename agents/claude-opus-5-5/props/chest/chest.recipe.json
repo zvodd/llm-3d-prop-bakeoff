@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Treasure Chest",
+ "units": "cm",
+ "seed": 7,
+ "program": "",
+ "parts": {
+  "body": "translate([0,0,15]) cube([76,46,30],center=true);",
+  "lid": "translate([0,0,30]) intersection(){ scale([1,1,0.62]) rotate([0,90,0]) cylinder(h=76,r=23,$fn=24,center=true); translate([0,0,15]) cube([80,50,30],center=true);}",
+  "metal": "for(x=[-38,38]) for(y=[-23,23]) translate([x,y,15]) cube([4,4,31],center=true); for(x=[-24,24]) { translate([x,0,15]) difference(){ cube([4,47.5,31],center=true); cube([5,45,32],center=true);} translate([x,0,30]) intersection(){ scale([1,1,0.62]) rotate([0,90,0]) difference(){ cylinder(h=4,r=24,$fn=24,center=true); cylinder(h=5,r=23,$fn=24,center=true);} translate([0,0,15]) cube([6,50,30],center=true);} } translate([0,-23.8,28]) cube([8,2,10],center=true); translate([0,-25,26]) rotate([90,0,0]) cylinder(h=1.2,r=2.5,$fn=12);"
+ },
+ "tints": {
+  "body": "#6b4a2a",
+  "lid": "#5e4024",
+  "metal": "#b08d3f"
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-e1327dae",
+  "units": "cm",
+  "seed": 111,
+  "parts": [
+    "frame",
+    "glass",
+    "hook"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "a1a9c2c938aef26319aeb3fac62723971da4f17c3d6d839306c5a73c4b33dd67"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "cada01fa73f51aa3cfbaa3787a4e28e46b6cd5bfcc525ff78a815a67f78fee4d"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -14.5,
+        -14.5,
+        0.25
+      ],
+      "max": [
+        14.5,
+        14.5,
+        41.3398
+      ]
+    },
+    "size": [
+      29,
+      29,
+      41.0898
+    ],
+    "volume_mm3": 6292.8656,
+    "surface_area_mm2": 4282.6848,
+    "triangles": 530,
+    "parts": [
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -14.5,
+            -14.5,
+            0.25
+          ],
+          "max": [
+            14.5,
+            14.5,
+            30.25
+          ]
+        },
+        "volume_mm3": 2475.1936,
+        "triangles": 192
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            -11.2,
+            -11.2,
+            3.5
+          ],
+          "max": [
+            11.2,
+            11.2,
+            22.5
+          ]
+        },
+        "volume_mm3": 3745.7867,
+        "triangles": 12
+      },
+      {
+        "name": "hook",
+        "bbox": {
+          "min": [
+            -3.8,
+            -0.9511,
+            29.2
+          ],
+          "max": [
+            3.9,
+            0.9511,
+            41.3398
+          ]
+        },
+        "volume_mm3": 71.8852,
+        "triangles": 326
+      }
+    ],
+    "checksum": "c946ddcd7db75ea72649afaebd3fc90312b859960223dae85e3b28c176948dbe"
+  },
+  "seconds": 2.95
+}

@@ -1,0 +1,7 @@
+{"kind":"scad","title":"Wooden Bridge Seg","units":"cm","seed":31,
+ "program":"module deck_plank(x){ translate([x,0,36]) cube([6,60,3],center=true); }",
+ "parts":{"deck":"for(x=[-75:6:75]) deck_plank(x);",
+          "arch":"intersection(){ translate([0,0,0]) rotate([90,0,0]) cylinder(h=60,r=90,center=true,$fn=48); translate([0,0,0]) cube([160,60,40],center=true); }",
+          "rails":"for(y=[-28,28]) translate([0,y,46]) cube([160,3,3],center=true); for(x=[-78,78]) for(y=[-28,28]) translate([x,y,42]) cube([3,3,12],center=true);",
+          "supports":"for(x=[-60,0,60]) translate([x,0,22]) cube([6,56,6],center=true);"},
+ "tints":{"deck":"#8a6a43","arch":"#8a6a43","rails":"#5c4426","supports":"#5c4426"}}

@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Signpost",
+  "units": "cm",
+  "seed": 22,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule stake(){box(0,1,0,6,6,100);}\nmodule arrows(){for(i=[0,1]) translate([0,-2-i,70+i*17]) scale([i==0?1:-1,1,1]) rotate([90,0,0]) linear_extrude(2) polygon([[-14,0],[8,0],[15,5],[8,10],[-14,10]]);}\nmodule pins(){for(z=[75,92]) translate([0,-5,z]) rotate([90,0,0]) cylinder(h=.5,r=1,$fn=8);}\n",
+  "parts": {
+    "stake": "stake();",
+    "arrows": "arrows();",
+    "pins": "pins();"
+  },
+  "tints": {
+    "stake": "#8b6b43",
+    "arrows": "#a8865a",
+    "pins": "#564434"
+  }
+}

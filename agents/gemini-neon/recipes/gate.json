@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Gate",
+  "units": "cm",
+  "seed": 109,
+  "program": "module gate_frame() { union() { for (sx = [-1, 1]) translate([sx * 46, 0, 35]) cube([8, 8, 70], center=true); translate([0, 0, 62]) cube([86, 6, 7], center=true); translate([0, 0, 12]) cube([86, 6, 7], center=true); } }\nmodule gate_slats() { for (i = [-4:4]) { translate([i * 9.6, 0, 37]) cube([7.0, 2.6, 56], center=true); } }\nmodule diagonal_brace() { translate([0, 3.2, 37]) rotate([0, -29, 0]) cube([90, 2.8, 6.5], center=true); }\nmodule iron_hardware() { union() { for (z = [16, 58]) { translate([-44, 4.2, z]) cube([16, 1.4, 4.0], center=true); translate([-50.5, 0, z]) cylinder(h=6, r=1.8, center=true, $fn=12); } translate([41, 4.5, 40]) cube([10, 2.2, 5], center=true); translate([45, 6.5, 40]) rotate([90, 0, 0]) cylinder(h=3.5, r=1.4, center=true, $fn=12); } }",
+  "parts": {
+    "frame": "gate_frame();",
+    "slats": "gate_slats();",
+    "brace": "diagonal_brace();",
+    "hardware": "iron_hardware();"
+  },
+  "tints": {
+    "frame": "#7a5d3a",
+    "slats": "#8f6f47",
+    "brace": "#705434",
+    "hardware": "#3f3f3f"
+  }
+}

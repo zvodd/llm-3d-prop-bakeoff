@@ -1,0 +1,14 @@
+{"kind":"scad","title":"Flower Planter Box","units":"cm","seed":11,
+ "program":"module flower(x,y,z,stem_h,petal_r){ translate([x,y,z+stem_h]) cylinder(h=stem_h,r1=0.5,r2=0.4,$fn=6); translate([x,y,z+stem_h*2]) sphere(r=petal_r,$fn=8); }",
+ "parts":{
+   "side_left":"translate([0,-13.5,14]) cube([80,3,28],center=true);",
+   "side_right":"translate([0,13.5,14]) cube([80,3,28],center=true);",
+   "end_left":"translate([-38.5,0,14]) cube([3,30,28],center=true);",
+   "end_right":"translate([38.5,0,14]) cube([3,30,28],center=true);",
+   "soil":"translate([0,0,24]) cube([74,26,3],center=true);",
+   "flower_1":"flower(-25,0,25,6,3);",
+   "flower_2":"flower(-8,6,25,8,3.5);",
+   "flower_3":"flower(10,-6,25,5,3);",
+   "flower_4":"flower(26,4,25,7,3.5);"
+ },
+ "tints":{"side_left":"#7a5a38","side_right":"#7a5a38","end_left":"#6b4a2a","end_right":"#6b4a2a","soil":"#4a3a2a","flower_1":"#c94f7c","flower_2":"#d8673f","flower_3":"#e0b13f","flower_4":"#c94f7c"}}

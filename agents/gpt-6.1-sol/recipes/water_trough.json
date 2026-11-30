@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Water Trough",
+  "units": "cm",
+  "seed": 30,
+  "program": "",
+  "parts": {
+    "plank_sides": "for(y=[-18,18])for(z=[8,18,28])translate([0,y,z])cube([100,4,9],center=true);",
+    "end_walls": "for(x=[-48,48])translate([x,0,16])cube([4,32,29],center=true);",
+    "bottom": "translate([0,0,3])cube([96,36,4],center=true);",
+    "water_surface": "translate([0,0,13])cube([91,31,1],center=true);",
+    "iron_straps": "for(x=[-34,34])for(y=[-20.1,20.1])translate([x,y,16])cube([3,0.6,28],center=true);"
+  },
+  "tints": {
+    "plank_sides": "#7a5a38",
+    "end_walls": "#886540",
+    "bottom": "#5f452c",
+    "water_surface": "#3f7fa0",
+    "iron_straps": "#494844"
+  }
+}

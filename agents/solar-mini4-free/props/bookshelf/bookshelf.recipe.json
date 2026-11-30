@@ -1,0 +1,33 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 41,
+  "program": "module panel(w,h,t){ cube([w,h,t], center=true); } module book(w,h,d){ cube([w,h,d], center=true); }",
+  "parts": {
+    "side_left": "translate([-40,0,0]) panel(4,120,8);",
+    "side_right": "translate([40,0,0]) panel(4,120,8);",
+    "back": "translate([0,0,0]) panel(80,120,1);",
+    "shelf1": "translate([0,0,40]) panel(70,2,8);",
+    "shelf2": "translate([0,0,60]) panel(70,2,8);",
+    "shelf3": "translate([0,0,80]) panel(70,2,8);",
+    "books1": "translate([-30,5,42]) book(12,15,3);",
+    "books2": "translate([-18,5,42]) book(14,16,3);",
+    "books3": "translate([-6,5,42]) book(10,14,3);",
+    "books4": "translate([6,5,42]) book(12,15,3);",
+    "books5": "translate([18,5,42]) book(16,17,3);"
+  },
+  "tints": {
+    "side_left": "#6f4f2f",
+    "side_right": "#6f4f2f",
+    "back": "#6f4f2f",
+    "shelf1": "#6f4f2f",
+    "shelf2": "#6f4f2f",
+    "shelf3": "#6f4f2f",
+    "books1": "#9c3b3b",
+    "books2": "#9c3b3b",
+    "books3": "#9c3b3b",
+    "books4": "#9c3b3b",
+    "books5": "#9c3b3b"
+  }
+}

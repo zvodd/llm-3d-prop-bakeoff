@@ -1,0 +1,29 @@
+{
+  "kind": "scad",
+  "title": "Stone Well",
+  "units": "cm",
+  "seed": 71,
+  "program": "module pillar(d,h){ cylinder(h=h, r=d/2, center=true); } module beam(w,h,t){ cube([w,h,t], center=true); } module arch(){ translate([0,0,0]) cylinder(h=4, r=8, center=true); }",
+  "parts": {
+    "pillar_tl": "translate([-15,0,22]) pillar(10,45);",
+    "pillar_tr": "translate([15,0,22]) pillar(10,45);",
+    "pillar_bl": "translate([-15,0,-22]) pillar(10,45);",
+    "pillar_br": "translate([15,0,-22]) pillar(10,45);",
+    "beam": "translate([0,50,0]) beam(60,6,3);",
+    "arch": "translate([0,0,0]) arch();",
+    "opening": "difference(){ translate([0,0,-30]) cylinder(h=60, r=28, center=true); translate([0,0,-30]) cylinder(h=60, r=20, center=true); }",
+    "rim": "translate([0,0,-28]) cylinder(h=12, r1=24, r2=20, center=true);",
+    "top_slats": "for(i=[-13:6:13]) translate([i,0,0]) cube([6,18,6], center=true);"
+  },
+  "tints": {
+    "pillar_tl": "#6b4a2a",
+    "pillar_tr": "#6b4a2a",
+    "pillar_bl": "#6b4a2a",
+    "pillar_br": "#6b4a2a",
+    "beam": "#6b4a2a",
+    "arch": "#6b4a2a",
+    "opening": "#3a3a3a",
+    "rim": "#6b4a2a",
+    "top_slats": "#6b4a2a"
+  }
+}

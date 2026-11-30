@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Wooden Table",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "top": "translate([0,-28.15,67]) cube([120,13.7,6],center=true); translate([0,-14.07,67]) cube([120,13.7,6],center=true); translate([0,0,67]) cube([120,13.7,6],center=true); translate([0,14.07,67]) cube([120,13.7,6],center=true); translate([0,28.15,67]) cube([120,13.7,6],center=true);",
+  "legs": "translate([-54,-29,32]) cube([8,8,64],center=true); translate([-54,29,32]) cube([8,8,64],center=true); translate([54,-29,32]) cube([8,8,64],center=true); translate([54,29,32]) cube([8,8,64],center=true);",
+  "apron": "translate([0,-29,59]) cube([100,3,10],center=true); translate([0,29,59]) cube([100,3,10],center=true); translate([-54,0,59]) cube([3,50,10],center=true); translate([54,0,59]) cube([3,50,10],center=true);",
+  "stretcher": "translate([-54,0,16]) cube([3,50,4],center=true); translate([54,0,16]) cube([3,50,4],center=true); translate([0,0,16]) cube([105,3,4],center=true);"
+ },
+ "tints": {
+  "top": "#7f5f3a",
+  "legs": "#6c5030",
+  "apron": "#75573a",
+  "stretcher": "#6c5030"
+ }
+}

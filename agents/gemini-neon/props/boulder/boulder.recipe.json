@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Large Boulder",
+  "units": "cm",
+  "seed": 103,
+  "program": "module rock_core() { difference() { hull() { translate([-16, -12, 22]) rotate([12, 18, 25]) sphere(r=32, $fn=7); translate([22, -8, 28]) rotate([-15, 22, 10]) sphere(r=30, $fn=7); translate([4, 16, 36]) rotate([20, -10, 40]) sphere(r=29, $fn=6); translate([-24, 10, 18]) rotate([5, 30, -15]) sphere(r=24, $fn=6); translate([12, 4, 48]) rotate([-22, 8, 55]) sphere(r=22, $fn=6); translate([-8, -18, 14]) sphere(r=22, $fn=6); translate([32, 6, 16]) sphere(r=19, $fn=6); } translate([0, 0, -50]) cube([200, 200, 100], center=true); } }\nmodule rock_ridge() { difference() { hull() { translate([-10, -2, 44]) rotate([18, -14, 30]) sphere(r=18, $fn=6); translate([16, 10, 46]) rotate([-10, 25, 12]) sphere(r=17, $fn=6); translate([2, -16, 36]) sphere(r=16, $fn=6); } translate([0, 0, -50]) cube([200, 200, 100], center=true); } }\nmodule rock_shelf() { difference() { hull() { translate([-34, -4, 10]) rotate([8, 20, -10]) sphere(r=16, $fn=6); translate([-20, -22, 12]) sphere(r=15, $fn=6); translate([-18, 12, 14]) sphere(r=15, $fn=6); } translate([0, 0, -50]) cube([200, 200, 100], center=true); } }",
+  "parts": {
+    "main_body": "rock_core();",
+    "crest": "rock_ridge();",
+    "ledge": "rock_shelf();"
+  },
+  "tints": {
+    "main_body": "#7d7d78",
+    "crest": "#888882",
+    "ledge": "#6c6c67"
+  }
+}

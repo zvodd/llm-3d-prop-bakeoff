@@ -1,0 +1,84 @@
+{
+  "prop_id": "boulder",
+  "title": "Large Boulder",
+  "ref": "large-boulder-2c362aef",
+  "units": "cm",
+  "seed": 13,
+  "parts": [
+    "mass",
+    "seam"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "boulder.glb",
+      "sha256": "52f8cc84029f81dc43afcc77c00eeef52f0419f72f8eecb4924e6e17d97e7b4d"
+    },
+    "stl": {
+      "file": "boulder.stl",
+      "sha256": "4ae03b27233f888312bd2b3c2daead042f85bbb612070e4ef816678aeb9fa41e"
+    },
+    "preview": {
+      "file": "boulder-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -47.0484,
+        -38.5097,
+        0
+      ],
+      "max": [
+        48,
+        38.5097,
+        70
+      ]
+    },
+    "size": [
+      95.0484,
+      77.0193,
+      70
+    ],
+    "volume_mm3": 269825.5099,
+    "surface_area_mm2": 23403.044,
+    "triangles": 64,
+    "parts": [
+      {
+        "name": "mass",
+        "bbox": {
+          "min": [
+            -47.0484,
+            -38.5097,
+            0
+          ],
+          "max": [
+            48,
+            38.5097,
+            70
+          ]
+        },
+        "volume_mm3": 269557.0827,
+        "triangles": 48
+      },
+      {
+        "name": "seam",
+        "bbox": {
+          "min": [
+            -19.5915,
+            -11.9777,
+            69.6
+          ],
+          "max": [
+            10.8,
+            19.9777,
+            70
+          ]
+        },
+        "volume_mm3": 268.4272,
+        "triangles": 16
+      }
+    ],
+    "checksum": "6e9439fcb6aef1610ddec389c83c51742fc72ba93e96995287999d6e10a0de16"
+  },
+  "seconds": 2.6
+}

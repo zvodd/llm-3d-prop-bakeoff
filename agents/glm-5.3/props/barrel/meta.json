@@ -1,0 +1,120 @@
+{
+  "prop_id": "barrel",
+  "title": "Wooden Barrel",
+  "ref": "wooden-barrel-2993b7c1",
+  "units": "cm",
+  "seed": 12,
+  "parts": [
+    "base",
+    "hoops",
+    "lid",
+    "staves"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "barrel.glb",
+      "sha256": "2af2726545699499e30809ad22b5b0d2aa5430ca94d402b58137e1a481b7876a"
+    },
+    "stl": {
+      "file": "barrel.stl",
+      "sha256": "bb3ef63af01aca87a284d3ac6875a59f8d48ce7b956f97fe5f5896fda1be6b48"
+    },
+    "preview": {
+      "file": "barrel-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -25,
+        -25,
+        1
+      ],
+      "max": [
+        25,
+        25,
+        81.5
+      ]
+    },
+    "size": [
+      50,
+      50,
+      80.5
+    ],
+    "volume_mm3": 66156.4083,
+    "surface_area_mm2": 40227.8222,
+    "triangles": 1400,
+    "parts": [
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -20.5,
+            -20.5,
+            1.5
+          ],
+          "max": [
+            20.5,
+            20.5,
+            4.5
+          ]
+        },
+        "volume_mm3": 3944.495,
+        "triangles": 156
+      },
+      {
+        "name": "hoops",
+        "bbox": {
+          "min": [
+            -24.5,
+            -24.5,
+            13
+          ],
+          "max": [
+            24.5,
+            24.5,
+            67
+          ]
+        },
+        "volume_mm3": 7518.2405,
+        "triangles": 640
+      },
+      {
+        "name": "lid",
+        "bbox": {
+          "min": [
+            -20.5,
+            -20.5,
+            78.5
+          ],
+          "max": [
+            20.5,
+            20.5,
+            81.5
+          ]
+        },
+        "volume_mm3": 3944.495,
+        "triangles": 156
+      },
+      {
+        "name": "staves",
+        "bbox": {
+          "min": [
+            -25,
+            -25,
+            1
+          ],
+          "max": [
+            25,
+            25,
+            79
+          ]
+        },
+        "volume_mm3": 50749.1777,
+        "triangles": 448
+      }
+    ],
+    "checksum": "f766b79f1282ca3a08518ca5a5f69f959831bf4fc6544f0597dcfce857688382"
+  },
+  "seconds": 12.14
+}

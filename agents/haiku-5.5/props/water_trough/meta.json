@@ -1,0 +1,120 @@
+{
+  "prop_id": "water_trough",
+  "title": "Water Trough",
+  "ref": "water-trough-6f5296d9",
+  "units": "cm",
+  "seed": 29,
+  "parts": [
+    "ends",
+    "floor",
+    "sides",
+    "water"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "water_trough.glb",
+      "sha256": "8bbd15fb85e2f2ec625d25944c8533b2cf41d276dfbcb3a76ac4748604209d54"
+    },
+    "stl": {
+      "file": "water_trough.stl",
+      "sha256": "0ae09de826a03a39653ee2667861b68b1fd515cc879bf3d57aeaa0e878a7d1e4"
+    },
+    "preview": {
+      "file": "water_trough-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -20,
+        0
+      ],
+      "max": [
+        50,
+        20,
+        16
+      ]
+    },
+    "size": [
+      100,
+      40,
+      16
+    ],
+    "volume_mm3": 31832,
+    "surface_area_mm2": 26768,
+    "triangles": 72,
+    "parts": [
+      {
+        "name": "ends",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            16
+          ]
+        },
+        "volume_mm3": 3840,
+        "triangles": 24
+      },
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            3
+          ]
+        },
+        "volume_mm3": 12000,
+        "triangles": 12
+      },
+      {
+        "name": "sides",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            16
+          ]
+        },
+        "volume_mm3": 9600,
+        "triangles": 24
+      },
+      {
+        "name": "water",
+        "bbox": {
+          "min": [
+            -47,
+            -17,
+            10
+          ],
+          "max": [
+            47,
+            17,
+            12
+          ]
+        },
+        "volume_mm3": 6392,
+        "triangles": 12
+      }
+    ],
+    "checksum": "406282c4ed889eae297492760ca1d737703af0d315fd46f7e2084dbb71c58820"
+  },
+  "seconds": 2.99
+}

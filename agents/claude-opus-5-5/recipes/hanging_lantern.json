@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Hanging Lantern",
+ "units": "cm",
+ "seed": 7,
+ "program": "",
+ "parts": {
+  "frame": "translate([0,0,1]) cube([22,22,2],center=true); translate([0,0,27]) cube([22,22,2],center=true); for(i=[-1,1]) for(j=[-1,1]) translate([10*i,10*j,14]) cube([2,2,26],center=true); translate([0,0,28]) cylinder(h=6,r1=15,r2=4,$fn=4); translate([0,0,-1]) cube([14,14,2],center=true);",
+  "glass": "translate([0,0,14]) cube([19,19,24],center=true);",
+  "ring": "translate([0,0,34]) cylinder(h=2,r=2,$fn=8); translate([0,0,38.5]) rotate([90,0,0]) difference(){ cylinder(h=1.2,r=3,$fn=20,center=true); cylinder(h=3,r=2,$fn=20,center=true);}"
+ },
+ "tints": {
+  "frame": "#3a3d42",
+  "glass": "#ffd98a",
+  "ring": "#2e3135"
+ }
+}

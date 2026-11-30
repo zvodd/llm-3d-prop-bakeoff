@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Iron Cauldron",
+  "units": "cm",
+  "seed": 29,
+  "program": "module ring(r,t){difference(){cylinder(h=t,r=r,$fn=32);translate([0,0,-1])cylinder(h=t+2,r=r-2,$fn=32);}}",
+  "parts": {
+    "hollow_pot": "difference(){translate([0,0,27])scale([1,1,0.85])sphere(r=23,$fn=32);translate([0,0,28])scale([1,1,0.85])sphere(r=20.5,$fn=32);translate([0,0,59])cube([60,60,40],center=true);}",
+    "lip": "translate([0,0,38])ring(20.5,3);",
+    "three_feet": "for(a=[0,120,240])rotate([0,0,a])translate([14,0,0])cylinder(h=12,r1=3,r2=4,$fn=8);",
+    "bail_handle": "translate([0,0,30])rotate([90,0,0])difference(){cylinder(h=2,r=25,center=true,$fn=32);cylinder(h=4,r=23,center=true,$fn=32);translate([0,-26,0])cube([60,52,6],center=true);}"
+  },
+  "tints": {
+    "hollow_pot": "#3a3a3a",
+    "lip": "#505050",
+    "three_feet": "#303030",
+    "bail_handle": "#555555"
+  }
+}

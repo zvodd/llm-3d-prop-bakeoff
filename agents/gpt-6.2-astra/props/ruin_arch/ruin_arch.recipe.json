@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Ruin Arch",
+  "units": "cm",
+  "seed": 35,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule piers(){for(s=[-1,1]) for(i=[0:4]) translate([s*(22+(i%2)*.5),0,i*9.6]) rotate([0,0,(i%3-1)*2]) box(0,0,0,14+(i%2),26-i%2,9.5);}\nmodule bases(){for(s=[-1,1]) box(21*s,0,0,18,30,6);}\nmodule voussoirs(){translate([0,0,48]) rotate([90,0,0]) for(i=[0:8]) rotate([0,0,i*20+.4]) rotate_extrude(angle=19.2,$fn=36) polygon([[15,-13],[i==0?26:29,-13],[i==0?26:29,13],[15,13]]);}\nmodule keystone(){translate([0,0,48]) rotate([90,0,0]) rotate([0,0,82]) rotate_extrude(angle=16,$fn=40) polygon([[14,-14],[32,-14],[32,14],[14,14]]);}\n",
+  "parts": {
+    "piers": "piers();",
+    "bases": "bases();",
+    "voussoirs": "voussoirs();",
+    "keystone": "keystone();"
+  },
+  "tints": {
+    "piers": "#8d8a80",
+    "bases": "#78766d",
+    "voussoirs": "#a09b8d",
+    "keystone": "#aba595"
+  }
+}

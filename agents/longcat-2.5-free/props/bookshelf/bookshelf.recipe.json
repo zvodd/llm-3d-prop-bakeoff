@@ -1,0 +1,13 @@
+{"kind":"scad","title":"Bookshelf","units":"cm","seed":11,
+ "program":"module book(x,z,w,h,c){ translate([x,0,z]) cube([w,22,h],center=true); }",
+ "parts":{
+   "side_left":"translate([-39,0,60]) cube([3,30,120],center=true);",
+   "side_right":"translate([39,0,60]) cube([3,30,120],center=true);",
+   "back_panel":"translate([0,14,60]) cube([80,2,120],center=true);",
+   "shelf_low":"translate([0,0,24]) cube([74,28,3],center=true);",
+   "shelf_mid":"translate([0,0,56]) cube([74,28,3],center=true);",
+   "shelf_high":"translate([0,0,88]) cube([74,28,3],center=true);",
+   "books_a":"book(-28,36,4,22,0) book(-23,36,5,20,0) book(-17,36,3,24,0) book(-12,36,4,18,0) book(-7,36,5,22,0) book(-1,36,3,20,0) book(4,36,4,23,0) book(9,36,5,19,0) book(15,36,3,21,0);",
+   "books_b":"book(-28,68,5,24,0) book(-22,68,3,20,0) book(-17,68,4,23,0) book(-11,68,5,18,0) book(-5,68,3,22,0) book(0,68,4,20,0) book(5,68,5,23,0);"
+ },
+ "tints":{"side_left":"#6f4f2f","side_right":"#6f4f2f","back_panel":"#5c3f24","shelf_low":"#6f4f2f","shelf_mid":"#6f4f2f","shelf_high":"#6f4f2f","books_a":"#9c3b3b","books_b":"#3b6b9c"}}

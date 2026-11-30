@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Fence Section",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "posts": "for(x=[-55,55]) translate([x,0,30]) cube([10,10,60],center=true);",
+  "rails": "for(z=[12,31,50]) translate([0,0,z]) cube([110,4,7],center=true);",
+  "caps": "for(x=[-55,55]) translate([x,0,60]) cube([12,12,2],center=true);"
+ },
+ "tints": {
+  "posts": "#9a7b52",
+  "rails": "#8a6c46",
+  "caps": "#7a5d3a"
+ }
+}

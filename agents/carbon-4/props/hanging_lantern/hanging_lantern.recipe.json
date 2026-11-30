@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Hanging Lantern",
+  "units": "cm",
+  "seed": 111,
+  "program": "module hex_ring(z, r, h) { translate([0, 0, z]) difference() { cylinder(h=h, r=r, $fn=6); translate([0, 0, -1]) cylinder(h=h+2, r=r-1.8, $fn=6); } } module hook_curve() { union() { hull() { translate([0, 0, 34]) sphere(r=1.1, $fn=8); translate([-3.2, 0, 37]) sphere(r=1.0, $fn=8); } hull() { translate([-3.2, 0, 37]) sphere(r=1.0, $fn=8); translate([0, 0, 39.2]) sphere(r=1.0, $fn=8); } hull() { translate([0, 0, 39.2]) sphere(r=1.0, $fn=8); translate([3.0, 0, 37.2]) sphere(r=0.8, $fn=8); } } }",
+  "parts": {
+    "frame": "union() { cylinder(h=2.5, r1=8.5, r2=10.5, $fn=6); translate([0,0,2.5]) cylinder(h=1.5, r=10.8, $fn=6); hex_ring(12, 11.8, 1.4); hex_ring(22, 13.0, 1.8); for (a = [0 : 5]) rotate([0, 0, a * 60]) hull() { translate([10.2, 0, 3.5]) sphere(r=1.0, $fn=6); translate([12.4, 0, 22.8]) sphere(r=1.0, $fn=6); } translate([0, 0, 23.8]) cylinder(h=6.5, r1=14.8, r2=4.2, $fn=6); translate([0, 0, 30.3]) cylinder(h=2.5, r1=4.5, r2=2.2, $fn=6); }",
+    "ring_and_hook": "union() { translate([0, 0, 34.2]) rotate([90, 0, 0]) difference() { cylinder(h=1.6, r=3.2, center=true, $fn=16); cylinder(h=3, r=1.8, center=true, $fn=16); } translate([0, 0, 0.8]) hook_curve(); }",
+    "glass": "translate([0, 0, 4]) cylinder(h=18.2, r1=9.2, r2=11.2, $fn=6);"
+  },
+  "tints": {
+    "frame": "#3a3d42",
+    "ring_and_hook": "#282a2e",
+    "glass": "#ffd98a"
+  }
+}

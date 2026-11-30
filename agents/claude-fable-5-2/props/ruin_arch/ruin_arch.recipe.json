@@ -1,0 +1,25 @@
+{
+ "kind": "scad",
+ "title": "Stone Ruin Arch",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "pillar_left": "translate([-22.6,0,7.7]) rotate([0,0,0]) cube([13.4,30,9.4],center=true); translate([-23,0,17.1]) rotate([0,0,0]) cube([14,28,9.4],center=true); translate([-23,0,26.5]) rotate([0,0,0]) cube([13,29,9.4],center=true); translate([-23,0,35.9]) rotate([0,0,2]) cube([13,30,9.4],center=true); translate([-22.6,0,45.3]) rotate([0,0,2]) cube([13.4,28,9.4],center=true);",
+  "pillar_right": "translate([23,0,7.7]) cube([13.4,28,9.4],center=true); translate([22.8,0,17.1]) rotate([0,0,2]) cube([14,29.5,9.4],center=true); translate([23.2,0,26.5]) rotate([0,0,-3]) cube([13,27,9.4],center=true); translate([24,2,34.6]) rotate([5,9,12]) cube([11,22,8],center=true);",
+  "plinths": "translate([-22,0,1.5]) cube([16,30,3],center=true); translate([22,0,1.5]) cube([16,30,3],center=true); translate([-22,0,48.7]) cube([16,30,2.6],center=true);",
+  "arch": "translate([-20.77,0,55.06]) rotate([0,-165,0]) cube([11.6,27,9.4],center=true); translate([-16.71,0,63.03]) rotate([0,-141,0]) cube([11.6,26,9.4],center=true); translate([-9.76,0,68.66]) rotate([0,-117,0]) cube([11.6,26,9.4],center=true); translate([9.76,0,68.66]) rotate([0,-63,0]) cube([11.6,26,9.4],center=true); translate([16.23,1,63.61]) rotate([4,-47,5]) cube([10,22,7],center=true);",
+  "keystone": "translate([0,0,71]) rotate([0,-90,0]) cube([13,29,9.6],center=true);",
+  "rubble": "translate([9,-9,4.6]) rotate([12,8,30]) cube([10,8,6],center=true); translate([12,8,3.7]) rotate([-10,6,65]) cube([7,9,5],center=true); translate([2,-4,3.3]) rotate([20,15,10]) cube([5,5,4],center=true); translate([-10,10,3]) rotate([5,-12,40]) cube([6,5,4],center=true);",
+  "moss": "translate([-23,-6,52.6]) scale([5,4,0.9]) rotate([0,0,20]) sphere(r=1,$fn=7); translate([24,3,34.6]) scale([3.5,5,1.2]) rotate([0,0,0]) sphere(r=1,$fn=6); translate([-27,11,3]) scale([3,3,1]) rotate([0,0,0]) sphere(r=1,$fn=6);"
+ },
+ "tints": {
+  "pillar_left": "#8d8a80",
+  "pillar_right": "#85827a",
+  "plinths": "#79766d",
+  "arch": "#96938a",
+  "keystone": "#a19e94",
+  "rubble": "#7d7a71",
+  "moss": "#5f7a45"
+ }
+}

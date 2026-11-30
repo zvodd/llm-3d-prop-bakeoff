@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Scattered Rocks","units":"cm","seed":14,
+ "program":"module peb(r){ difference(){ hull(){ translate([0,0,r*0.55]) sphere(r,$fn=6); translate([r*0.55,r*0.35,r*0.8]) sphere(r*0.72,$fn=5); translate([-r*0.5,-r*0.4,r*0.75]) sphere(r*0.6,$fn=5); } translate([0,0,-40]) cube([160,160,80],center=true); } } module big(){ translate([-22,12,0]) peb(16); translate([24,-10,0]) peb(14); translate([-4,-24,0]) peb(12); } module small(){ translate([10,24,0]) peb(9); translate([-30,-2,0]) peb(8); }",
+ "parts":{"rocks_big":"big();","rocks_small":"small();"},
+ "tints":{"rocks_big":"#6f6f6a","rocks_small":"#7a7a74"}}

@@ -1,0 +1,120 @@
+{
+  "prop_id": "table",
+  "title": "Wooden Table",
+  "ref": "wooden-table-ad2ef8f2",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "apron",
+    "legs",
+    "stretcher",
+    "top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "table.glb",
+      "sha256": "802f3b0a20ae9144bcf9367dc87310ac4d0adfe266da2a9b4093c798fdc4eece"
+    },
+    "stl": {
+      "file": "table.stl",
+      "sha256": "1bb6f82f9446f9425a5792cce8fb6edcf1c0721c5d339f231bbc9b98b4e2ae07"
+    },
+    "preview": {
+      "file": "table-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -35,
+        0
+      ],
+      "max": [
+        60,
+        35,
+        70
+      ]
+    },
+    "size": [
+      120,
+      70,
+      70
+    ],
+    "volume_mm3": 77164.0014,
+    "surface_area_mm2": 44100.0005,
+    "triangles": 200,
+    "parts": [
+      {
+        "name": "apron",
+        "bbox": {
+          "min": [
+            -55.5,
+            -30.5,
+            54
+          ],
+          "max": [
+            55.5,
+            30.5,
+            64
+          ]
+        },
+        "volume_mm3": 9000,
+        "triangles": 48
+      },
+      {
+        "name": "legs",
+        "bbox": {
+          "min": [
+            -58,
+            -33,
+            0
+          ],
+          "max": [
+            58,
+            33,
+            64
+          ]
+        },
+        "volume_mm3": 16384,
+        "triangles": 48
+      },
+      {
+        "name": "stretcher",
+        "bbox": {
+          "min": [
+            -55.5,
+            -25,
+            14
+          ],
+          "max": [
+            55.5,
+            25,
+            18
+          ]
+        },
+        "volume_mm3": 2460,
+        "triangles": 44
+      },
+      {
+        "name": "top",
+        "bbox": {
+          "min": [
+            -60,
+            -35,
+            64
+          ],
+          "max": [
+            60,
+            35,
+            70
+          ]
+        },
+        "volume_mm3": 49320.0014,
+        "triangles": 60
+      }
+    ],
+    "checksum": "c2a475a60bad2c29b87f8f13eb0cf7776321f80b6ae635fc72da9e76c447138f"
+  },
+  "seconds": 3.04
+}

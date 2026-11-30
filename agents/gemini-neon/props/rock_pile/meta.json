@@ -1,0 +1,156 @@
+{
+  "prop_id": "rock_pile",
+  "title": "Scattered Rocks",
+  "ref": "scattered-rocks-aebe277b",
+  "units": "cm",
+  "seed": 104,
+  "parts": [
+    "rock_large",
+    "rock_mid_a",
+    "rock_mid_b",
+    "rock_pebble",
+    "rock_small_a",
+    "rock_small_b"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "rock_pile.glb",
+      "sha256": "23766f4d4b1dd9069c4821115d669c20f02a00a5edf7b5e40a56c51a4c429646"
+    },
+    "stl": {
+      "file": "rock_pile.stl",
+      "sha256": "8791838347c0b34a05ae3e46df9374e7a157ea349c6f14e8b490414985603035"
+    },
+    "preview": {
+      "file": "rock_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -32.0671,
+        -31.6305,
+        0
+      ],
+      "max": [
+        34.2544,
+        29.9482,
+        27.636
+      ]
+    },
+    "size": [
+      66.3215,
+      61.5787,
+      27.636
+    ],
+    "volume_mm3": 32870.4817,
+    "surface_area_mm2": 9141.5596,
+    "triangles": 378,
+    "parts": [
+      {
+        "name": "rock_large",
+        "bbox": {
+          "min": [
+            -32.0671,
+            -27.5502,
+            0
+          ],
+          "max": [
+            6.3206,
+            7.6223,
+            27.636
+          ]
+        },
+        "volume_mm3": 16206.6855,
+        "triangles": 62
+      },
+      {
+        "name": "rock_mid_a",
+        "bbox": {
+          "min": [
+            4.2198,
+            -4.1359,
+            0
+          ],
+          "max": [
+            34.2544,
+            26.4082,
+            20.1955
+          ]
+        },
+        "volume_mm3": 7895.5641,
+        "triangles": 64
+      },
+      {
+        "name": "rock_mid_b",
+        "bbox": {
+          "min": [
+            -0.6532,
+            -30.2818,
+            0
+          ],
+          "max": [
+            22.948,
+            -3.8944,
+            15.9438
+          ]
+        },
+        "volume_mm3": 4363.3382,
+        "triangles": 62
+      },
+      {
+        "name": "rock_pebble",
+        "bbox": {
+          "min": [
+            -11.7068,
+            -31.6305,
+            0
+          ],
+          "max": [
+            2.0817,
+            -17.2769,
+            8.5034
+          ]
+        },
+        "volume_mm3": 748.0009,
+        "triangles": 66
+      },
+      {
+        "name": "rock_small_a",
+        "bbox": {
+          "min": [
+            -29.6765,
+            6.3881,
+            0
+          ],
+          "max": [
+            -14.1712,
+            29.9482,
+            11.6921
+          ]
+        },
+        "volume_mm3": 2228.4191,
+        "triangles": 62
+      },
+      {
+        "name": "rock_small_b",
+        "bbox": {
+          "min": [
+            -7.8871,
+            16.1811,
+            0
+          ],
+          "max": [
+            12.2822,
+            28.8254,
+            10.6292
+          ]
+        },
+        "volume_mm3": 1428.4738,
+        "triangles": 62
+      }
+    ],
+    "checksum": "e7eef168ed4a2291eb2caa350e959c118b519cbb4e4af5b75eb9b11310301988"
+  },
+  "seconds": 3.8
+}

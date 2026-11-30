@@ -1,0 +1,120 @@
+{
+  "prop_id": "crate",
+  "title": "Wooden Shipping Crate",
+  "ref": "wooden-shipping-crate-5e8da238",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "floor",
+    "lid",
+    "posts",
+    "walls"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "crate.glb",
+      "sha256": "92ef59317d9e07b5c0d5845cdd3c43d8f13cd93714f5f793c7f1b82a9f7a3a38"
+    },
+    "stl": {
+      "file": "crate.stl",
+      "sha256": "55dce5297b579dd4e71afdade6174dbbb3ca63a96fcb5d3596762a950ea7e954"
+    },
+    "preview": {
+      "file": "crate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -30,
+        -30,
+        0
+      ],
+      "max": [
+        30,
+        30,
+        61.5
+      ]
+    },
+    "size": [
+      60,
+      60,
+      61.5
+    ],
+    "volume_mm3": 58368,
+    "surface_area_mm2": 44256,
+    "triangles": 304,
+    "parts": [
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -28,
+            -28,
+            0
+          ],
+          "max": [
+            28,
+            28,
+            4
+          ]
+        },
+        "volume_mm3": 12544,
+        "triangles": 12
+      },
+      {
+        "name": "lid",
+        "bbox": {
+          "min": [
+            -28,
+            -28,
+            56.5
+          ],
+          "max": [
+            28,
+            28,
+            61.5
+          ]
+        },
+        "volume_mm3": 11072,
+        "triangles": 52
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -30,
+            -30,
+            0
+          ],
+          "max": [
+            30,
+            30,
+            58
+          ]
+        },
+        "volume_mm3": 8352,
+        "triangles": 48
+      },
+      {
+        "name": "walls",
+        "bbox": {
+          "min": [
+            -29.5,
+            -29.5,
+            0.5
+          ],
+          "max": [
+            29.5,
+            29.5,
+            53.5
+          ]
+        },
+        "volume_mm3": 26400,
+        "triangles": 192
+      }
+    ],
+    "checksum": "eac6abddf9c018c20af82bd375dec8a198e59c0381ebceed0ccb40e8ceb56273"
+  },
+  "seconds": 2.9
+}

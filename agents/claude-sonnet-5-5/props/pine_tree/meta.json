@@ -1,0 +1,120 @@
+{
+  "prop_id": "pine_tree",
+  "title": "Pine Tree",
+  "ref": "pine-tree-bdc9d995",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "tier1",
+    "tier2",
+    "tier3",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "pine_tree.glb",
+      "sha256": "5b577dfca462b0957886d117413d2e7e65020b93e078beab0f26eca9738ad3b6"
+    },
+    "stl": {
+      "file": "pine_tree.stl",
+      "sha256": "71f48a7a46630745eaa31b157e97fc8e608d15110885f7c044f1dbea62d6ef40"
+    },
+    "preview": {
+      "file": "pine_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -15,
+        -15,
+        0
+      ],
+      "max": [
+        15,
+        15,
+        120
+      ]
+    },
+    "size": [
+      30,
+      30,
+      120
+    ],
+    "volume_mm3": 21044.7085,
+    "surface_area_mm2": 7772.9665,
+    "triangles": 224,
+    "parts": [
+      {
+        "name": "tier1",
+        "bbox": {
+          "min": [
+            -15,
+            -15,
+            20
+          ],
+          "max": [
+            15,
+            15,
+            60
+          ]
+        },
+        "volume_mm3": 9500.7543,
+        "triangles": 60
+      },
+      {
+        "name": "tier2",
+        "bbox": {
+          "min": [
+            -12,
+            -12,
+            52
+          ],
+          "max": [
+            12,
+            12,
+            88
+          ]
+        },
+        "volume_mm3": 5519.8258,
+        "triangles": 60
+      },
+      {
+        "name": "tier3",
+        "bbox": {
+          "min": [
+            -8.5,
+            -8.5,
+            82
+          ],
+          "max": [
+            8.5,
+            8.5,
+            120
+          ]
+        },
+        "volume_mm3": 2904.1284,
+        "triangles": 60
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -5,
+            -5,
+            0
+          ],
+          "max": [
+            5,
+            5,
+            80
+          ]
+        },
+        "volume_mm3": 3120.0001,
+        "triangles": 44
+      }
+    ],
+    "checksum": "9a0e403acc5cde0f3f1e32b88ab2ff13601176f202f1241fdd4535c7210d826b"
+  },
+  "seconds": 2.65
+}

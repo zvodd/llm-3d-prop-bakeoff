@@ -1,0 +1,156 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-e993b2b6",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "base_ring",
+    "body",
+    "glass",
+    "hook_ring",
+    "hook_stem",
+    "roof"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "3e45f5a149d23a153bc507b87093fa7c1163b8baf764de50556599ab13a970d0"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "700c99aa1d9a8169ce06d87204ef93687b36d7b354957650602c0b10ff9f0e81"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -17,
+        -17,
+        6
+      ],
+      "max": [
+        17,
+        17,
+        50
+      ]
+    },
+    "size": [
+      34,
+      34,
+      44
+    ],
+    "volume_mm3": 28987.467,
+    "surface_area_mm2": 9669.3739,
+    "triangles": 216,
+    "parts": [
+      {
+        "name": "base_ring",
+        "bbox": {
+          "min": [
+            -13,
+            -13,
+            6
+          ],
+          "max": [
+            13,
+            13,
+            10
+          ]
+        },
+        "volume_mm3": 1628.7007,
+        "triangles": 60
+      },
+      {
+        "name": "body",
+        "bbox": {
+          "min": [
+            -12,
+            -12,
+            6
+          ],
+          "max": [
+            12,
+            12,
+            34
+          ]
+        },
+        "volume_mm3": 16128,
+        "triangles": 12
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            -10,
+            -10,
+            9
+          ],
+          "max": [
+            10,
+            10,
+            31
+          ]
+        },
+        "volume_mm3": 8800,
+        "triangles": 12
+      },
+      {
+        "name": "hook_ring",
+        "bbox": {
+          "min": [
+            -4,
+            -2,
+            42
+          ],
+          "max": [
+            4,
+            0,
+            50
+          ]
+        },
+        "volume_mm3": 96,
+        "triangles": 44
+      },
+      {
+        "name": "hook_stem",
+        "bbox": {
+          "min": [
+            -1.5,
+            -1.5,
+            40
+          ],
+          "max": [
+            1.5,
+            1.5,
+            48
+          ]
+        },
+        "volume_mm3": 50.9117,
+        "triangles": 28
+      },
+      {
+        "name": "roof",
+        "bbox": {
+          "min": [
+            -17,
+            -17,
+            36
+          ],
+          "max": [
+            17,
+            17,
+            42
+          ]
+        },
+        "volume_mm3": 2283.8547,
+        "triangles": 60
+      }
+    ],
+    "checksum": "d5105dd006897ecd3f3d70ab82727b8a1ecab11dfa0c3c27805bf7e9af9d5742"
+  },
+  "seconds": 3.01
+}

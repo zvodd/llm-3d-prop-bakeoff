@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Wide Stone Steps","units":"cm","seed":36,
+ "program":"module step(i){ translate([0,-40+i*26.7,10+i*20]) cube([120,26.7,20*(3-i)],center=true); }",
+ "parts":{"steps":"step(0); step(1); step(2);"},
+ "tints":{"steps":"#87857d"}}

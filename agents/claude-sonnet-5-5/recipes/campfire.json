@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Campfire",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "stones": "for(a=[0:40:320]) rotate([0,0,a]) translate([30,0,4]) cube([11,9,8],center=true);",
+  "logs": "for(a=[0,60,120]) rotate([0,0,a+20]) translate([0,0,6]) rotate([0,90,0]) cylinder(r=3.5,h=42,center=true,$fn=10);",
+  "flame": "translate([0,0,8]) cylinder(r1=9,r2=0.5,h=22,$fn=10);"
+ },
+ "tints": {
+  "stones": "#6f6f6a",
+  "logs": "#5a4029",
+  "flame": "#e07030"
+ }
+}

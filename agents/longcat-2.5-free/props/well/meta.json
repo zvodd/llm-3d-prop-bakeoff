@@ -1,0 +1,156 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-16faaa79",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "crossbeam",
+    "opening",
+    "posts",
+    "rim_top",
+    "wall_lower",
+    "water_surface"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "5fdbad2daf88cfdca70adec4ddab54855a0d1e27b4c5dbd2c2da720f46986fab"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "62091eaedcf225824495bc2437d9ee8476b3859d4c3bb39722ddfe2dff96e6d8"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -44.0622,
+        -46,
+        0.8038
+      ],
+      "max": [
+        44.0622,
+        44.0622,
+        87
+      ]
+    },
+    "size": [
+      88.1244,
+      90.0622,
+      86.1962
+    ],
+    "volume_mm3": 93378.296,
+    "surface_area_mm2": 34495.3583,
+    "triangles": 520,
+    "parts": [
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -36,
+            -2.5,
+            73.5
+          ],
+          "max": [
+            36,
+            2.5,
+            78.5
+          ]
+        },
+        "volume_mm3": 1800,
+        "triangles": 12
+      },
+      {
+        "name": "opening",
+        "bbox": {
+          "min": [
+            -30,
+            -46,
+            27
+          ],
+          "max": [
+            30,
+            -38,
+            87
+          ]
+        },
+        "volume_mm3": 22249.2237,
+        "triangles": 76
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -32.5,
+            -2.5,
+            47
+          ],
+          "max": [
+            32.5,
+            2.5,
+            77
+          ]
+        },
+        "volume_mm3": 1500,
+        "triangles": 24
+      },
+      {
+        "name": "rim_top",
+        "bbox": {
+          "min": [
+            -42,
+            -42,
+            52
+          ],
+          "max": [
+            42,
+            42,
+            62
+          ]
+        },
+        "volume_mm3": 54510.5988,
+        "triangles": 76
+      },
+      {
+        "name": "wall_lower",
+        "bbox": {
+          "min": [
+            -44.0622,
+            -44.0622,
+            0.8038
+          ],
+          "max": [
+            44.0622,
+            44.0622,
+            11.1962
+          ]
+        },
+        "volume_mm3": 6174.0003,
+        "triangles": 256
+      },
+      {
+        "name": "water_surface",
+        "bbox": {
+          "min": [
+            -34,
+            -34,
+            20
+          ],
+          "max": [
+            34,
+            34,
+            22
+          ]
+        },
+        "volume_mm3": 7144.4732,
+        "triangles": 76
+      }
+    ],
+    "checksum": "c8aeb086b5f35721383469c46fccdc874d7bd6413fd2618b9e5f29ff1e12d044"
+  },
+  "seconds": 3.21
+}

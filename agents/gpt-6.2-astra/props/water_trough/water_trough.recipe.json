@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Water Trough",
+  "units": "cm",
+  "seed": 29,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule boards(){for(z=[3,12,21]) {for(y=[-18,18]) box(0,y,z,100,4,8.8);for(x=[-48,48]) box(x,0,z,4,32,8.8);}box(0,0,2,96,36,3);}\nmodule feet(){for(x=[-36,36]) box(x,0,0,7,40,4);}\nmodule water(){box(0,0,5,92.2,32.2,12);}\n",
+  "parts": {
+    "boards": "boards();",
+    "feet": "feet();",
+    "water": "water();"
+  },
+  "tints": {
+    "boards": "#7a5a38",
+    "feet": "#59452e",
+    "water": "#3f7fa0"
+  }
+}

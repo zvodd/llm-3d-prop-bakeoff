@@ -1,0 +1,84 @@
+{
+  "prop_id": "dead_tree",
+  "title": "Dead Bare Tree",
+  "ref": "dead-bare-tree-33aef867",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "branches",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "dead_tree.glb",
+      "sha256": "57a8ff003fe041ac24abff976b20f5c8e0a6f9e905876e21638aa5c17e627069"
+    },
+    "stl": {
+      "file": "dead_tree.stl",
+      "sha256": "d52450c0bc82e5cffd8220b7d426c26e37b78b463ddeaef11902de65286c3a84"
+    },
+    "preview": {
+      "file": "dead_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -22.6373,
+        -17.7104,
+        -2.3492
+      ],
+      "max": [
+        26.4086,
+        10.1492,
+        108.7
+      ]
+    },
+    "size": [
+      49.0459,
+      27.8596,
+      111.0492
+    ],
+    "volume_mm3": 4798.6357,
+    "surface_area_mm2": 3501.1117,
+    "triangles": 336,
+    "parts": [
+      {
+        "name": "branches",
+        "bbox": {
+          "min": [
+            -22.6373,
+            -17.7104,
+            46.3288
+          ],
+          "max": [
+            26.4086,
+            10.1492,
+            108.7
+          ]
+        },
+        "volume_mm3": 813.6089,
+        "triangles": 120
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -6,
+            -6,
+            -2.3492
+          ],
+          "max": [
+            6,
+            6,
+            96.0392
+          ]
+        },
+        "volume_mm3": 3985.0268,
+        "triangles": 216
+      }
+    ],
+    "checksum": "9fcc1ac62d90a2802dc2eb178a435b8975d426fa7e78746e7e8a0c1570cc65d4"
+  },
+  "seconds": 2.45
+}

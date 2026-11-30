@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Street Lamppost",
+  "units": "cm",
+  "seed": 20,
+  "program": "module lanternframe(){ for(x=[-1,1]) for(y=[-1,1]) translate([x*6,y*6,0]) cube([2.5,2.5,22],center=true); translate([0,0,11]) cube([15,15,2.5],center=true); translate([0,0,-11]) cube([15,15,2.5],center=true); }",
+  "parts": {
+    "base": "cylinder(r1=10,r2=6,h=14,center=true); translate([0,0,10]) cylinder(r=6,h=3,center=true);",
+    "post": "translate([0,0,80]) cylinder(r1=3.5,r2=2.5,h=140,center=true);",
+    "arm": "translate([6,0,147]) cube([16,4,4],center=true); translate([13,0,150]) cube([4,4,10],center=true);",
+    "lantern_box": "translate([13,0,135]) lanternframe();",
+    "glass": "translate([13,0,135]) cube([11,11,16],center=true);"
+  },
+  "tints": {
+    "base": "#33363b",
+    "post": "#33363b",
+    "arm": "#33363b",
+    "lantern_box": "#33363b",
+    "glass": "#ffdf9e"
+  }
+}

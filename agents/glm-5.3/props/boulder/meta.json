@@ -1,0 +1,66 @@
+{
+  "prop_id": "boulder",
+  "title": "Large Boulder",
+  "ref": "large-boulder-4ddf1245",
+  "units": "cm",
+  "seed": 13,
+  "parts": [
+    "rock"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "boulder.glb",
+      "sha256": "7264b7c335b2936aeead3ab1272f436c2451b569e8ea87ce4e3bd827d62afd9f"
+    },
+    "stl": {
+      "file": "boulder.stl",
+      "sha256": "87ea5329ead910b4170dd4e4543bbcfa89eb759ed3fe1607c18200915fb97557"
+    },
+    "preview": {
+      "file": "boulder-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -51,
+        -37.2169,
+        0
+      ],
+      "max": [
+        50,
+        37.3148,
+        65.2583
+      ]
+    },
+    "size": [
+      101,
+      74.5317,
+      65.2583
+    ],
+    "volume_mm3": 178211.7807,
+    "surface_area_mm2": 17116.6022,
+    "triangles": 98,
+    "parts": [
+      {
+        "name": "rock",
+        "bbox": {
+          "min": [
+            -51,
+            -37.2169,
+            0
+          ],
+          "max": [
+            50,
+            37.3148,
+            65.2583
+          ]
+        },
+        "volume_mm3": 178211.7807,
+        "triangles": 98
+      }
+    ],
+    "checksum": "a1926b0af6e777b352fe1f398144e976c8f9d67a7bc868e8acd9aa6d33a21423"
+  },
+  "seconds": 7.62
+}

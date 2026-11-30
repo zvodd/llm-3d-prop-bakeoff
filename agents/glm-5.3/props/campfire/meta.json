@@ -1,0 +1,102 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire Ring",
+  "ref": "campfire-ring-6821216a",
+  "units": "cm",
+  "seed": 34,
+  "parts": [
+    "flame",
+    "logs",
+    "stones"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "89efe1ac0ddbc6eb442d87e260c0a3093b9e08d5441044b7fab05323eb86de81"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "18185405c7f13382bced3ba1037d7e1f0bc6e5f5627a65e040642c022f5344c9"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -36.0964,
+        -34.247,
+        -2.4866
+      ],
+      "max": [
+        34.6129,
+        34.4124,
+        27.8478
+      ]
+    },
+    "size": [
+      70.7094,
+      68.6595,
+      30.3344
+    ],
+    "volume_mm3": 13808.3827,
+    "surface_area_mm2": 8105.0511,
+    "triangles": 684,
+    "parts": [
+      {
+        "name": "flame",
+        "bbox": {
+          "min": [
+            -6.1575,
+            -5.2308,
+            1.7692
+          ],
+          "max": [
+            5.5,
+            5.2308,
+            27.8478
+          ]
+        },
+        "volume_mm3": 1247.9534,
+        "triangles": 178
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -19.1714,
+            -22.1596,
+            -2.4866
+          ],
+          "max": [
+            19.1714,
+            22.1596,
+            14.4866
+          ]
+        },
+        "volume_mm3": 4862.9295,
+        "triangles": 266
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -36.0964,
+            -34.247,
+            0.6842
+          ],
+          "max": [
+            34.6129,
+            34.4124,
+            9.4477
+          ]
+        },
+        "volume_mm3": 7697.4998,
+        "triangles": 240
+      }
+    ],
+    "checksum": "bf348aa34246b7f0aea4fad7903b320bc575819b9407fd59eacb8b3d27860d21"
+  },
+  "seconds": 12.92
+}

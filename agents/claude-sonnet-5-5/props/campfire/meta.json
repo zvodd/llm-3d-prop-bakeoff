@@ -1,0 +1,102 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire",
+  "ref": "campfire-f2037b2c",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "flame",
+    "logs",
+    "stones"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "976aa8a0c1eeaa3ef5846641fe72a547377f20d78c7124221720134deda2551a"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "f3380e9fa7010a81f06ac7f3d83928a612d61a42450a6b87c602821d4d4ed3d1"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -34.8982,
+        -35.7421,
+        0
+      ],
+      "max": [
+        35.5,
+        35.7421,
+        30
+      ]
+    },
+    "size": [
+      70.3982,
+      71.4842,
+      30
+    ],
+    "volume_mm3": 12974.9649,
+    "surface_area_mm2": 8046.0961,
+    "triangles": 312,
+    "parts": [
+      {
+        "name": "flame",
+        "bbox": {
+          "min": [
+            -9,
+            -8.5595,
+            8
+          ],
+          "max": [
+            9,
+            8.5595,
+            30
+          ]
+        },
+        "volume_mm3": 1848.0947,
+        "triangles": 36
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -20.872,
+            -21.259,
+            2.5
+          ],
+          "max": [
+            20.872,
+            21.259,
+            9.5
+          ]
+        },
+        "volume_mm3": 3998.8702,
+        "triangles": 168
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -34.8982,
+            -35.7421,
+            0
+          ],
+          "max": [
+            35.5,
+            35.7421,
+            8
+          ]
+        },
+        "volume_mm3": 7128,
+        "triangles": 108
+      }
+    ],
+    "checksum": "dc349c2a35460aade4274dae41420c8121913b5231177f8c53f4deeea29e9bfb"
+  },
+  "seconds": 2.81
+}

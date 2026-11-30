@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Stone Well","units":"cm","seed":30,
+ "program":"module ring(){ difference(){ cylinder(h=36,r=45,$fn=28); translate([0,0,-2]) cylinder(h=40,r=34,$fn=28); } } module cap(){ translate([0,0,36]) rotate_extrude($fn=28) translate([32,0]) square([13,6]); } module posts(){ for(x=[-34,34]) translate([x,0,61]) cube([7,7,48],center=true); } module beam(){ translate([0,0,86]) cube([82,7,7],center=true); } module braces(){ translate([0,0,64]) for(s=[1,-1]) rotate([0,s*38,0]) cube([62,5,5],center=true); } module axle(){ translate([0,0,78]) rotate([0,90,0]) cylinder(h=60,r=3,$fn=12,center=true); }",
+ "parts":{"ring":"ring();","cap":"cap();","posts":"posts();","beam":"beam();","braces":"braces();","axle":"axle();"},
+ "tints":{"ring":"#8a8a84","cap":"#7d7d77","posts":"#6b4a2a","beam":"#7a5834","braces":"#6b4a2a","axle":"#5c4426"}}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "boulder",
+  "title": "Large Boulder",
+  "ref": "large-boulder-d8f3e2a9",
+  "units": "cm",
+  "seed": 103,
+  "parts": [
+    "crest",
+    "ledge",
+    "main_body"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "boulder.glb",
+      "sha256": "fc0594a580cc88c1966f2d3579c4f5751c48cbf4944481363f617d612c381d80"
+    },
+    "stl": {
+      "file": "boulder.stl",
+      "sha256": "3f0f5015805947f96424530010a4e3359375c8568523978218844ea843c07000"
+    },
+    "preview": {
+      "file": "boulder-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -48.8067,
+        -41.7216,
+        0
+      ],
+      "max": [
+        51,
+        42.2988,
+        69.7926
+      ]
+    },
+    "size": [
+      99.8067,
+      84.0204,
+      69.7926
+    ],
+    "volume_mm3": 376696.5696,
+    "surface_area_mm2": 36423.2625,
+    "triangles": 244,
+    "parts": [
+      {
+        "name": "crest",
+        "bbox": {
+          "min": [
+            -25.9847,
+            -29.8564,
+            22.1436
+          ],
+          "max": [
+            31.0705,
+            25.559,
+            62.7326
+          ]
+        },
+        "volume_mm3": 52622.1815,
+        "triangles": 66
+      },
+      {
+        "name": "ledge",
+        "bbox": {
+          "min": [
+            -48.8067,
+            -34.9904,
+            0
+          ],
+          "max": [
+            -3,
+            24.9904,
+            26.9904
+          ]
+        },
+        "volume_mm3": 39105.7866,
+        "triangles": 70
+      },
+      {
+        "name": "main_body",
+        "bbox": {
+          "min": [
+            -47.9456,
+            -41.7216,
+            0
+          ],
+          "max": [
+            51,
+            42.2988,
+            69.7926
+          ]
+        },
+        "volume_mm3": 284968.6016,
+        "triangles": 108
+      }
+    ],
+    "checksum": "bf7b5d97124244bbb8beca57ae677cb0c10356de163c37bf7450319b4cfb8e7b"
+  },
+  "seconds": 3.21
+}

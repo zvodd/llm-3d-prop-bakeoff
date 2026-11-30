@@ -1,0 +1,11 @@
+{"kind":"scad","title":"Hanging Lantern","units":"cm","seed":11,
+ "program":"",
+ "parts":{
+   "body":"translate([0,0,20]) cube([24,24,28],center=true);",
+   "glass":"translate([0,0,20]) cube([20,20,22],center=true);",
+   "roof":"translate([0,0,36]) cylinder(h=6,r1=17,r2=4,$fn=16);",
+   "base_ring":"translate([0,0,6]) cylinder(h=4,r1=13,r2=10,$fn=16);",
+   "hook_stem":"translate([0,0,40]) cylinder(h=8,r1=1.5,r2=1.5,$fn=8);",
+   "hook_ring":"translate([0,0,46]) rotate([90,0,0]) cylinder(h=2,r1=4,r2=4,$fn=12);"
+ },
+ "tints":{"body":"#3a3d42","glass":"#ffd98a","roof":"#3a3d42","base_ring":"#3a3d42","hook_stem":"#3a3d42","hook_ring":"#3a3d42"}}

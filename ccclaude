@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# ccclaude <model> [claude args...]
+#   Drive Claude Code on the user's OWN Claude subscription (real Anthropic API),
+#   NOT the Nous inference gateway. Model ids are hyphenated: claude-opus-5-5,
+#   claude-sonnet-5-5, claude-fable-5-2 (the dotted forms are rejected).
+set -uo pipefail
+M="${1:-claude-sonnet-5-5}"; shift || true
+export ANTHROPIC_MODEL="$M"
+export ANTHROPIC_SMALL_FAST_MODEL="$M"
+unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_API_KEY
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$HERE/tools/env.sh"
+exec "${CLAUDE:-claude}" "$@"

@@ -1,0 +1,102 @@
+{
+  "prop_id": "barrel",
+  "title": "Wooden Barrel",
+  "ref": "wooden-barrel-89312730",
+  "units": "cm",
+  "seed": 21,
+  "parts": [
+    "hoops",
+    "lids",
+    "staves"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "barrel.glb",
+      "sha256": "c40d95b026d419c6bbd90183f5d4711263993aa0cbfa4abd900245379d518b60"
+    },
+    "stl": {
+      "file": "barrel.stl",
+      "sha256": "9dbde7373b5cddc93d6e8f81d1de8cb9d96a08df79280b41442902d33b37ca8d"
+    },
+    "preview": {
+      "file": "barrel-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -24.4875,
+        -24.4875,
+        0
+      ],
+      "max": [
+        24.4875,
+        24.4875,
+        80
+      ]
+    },
+    "size": [
+      48.975,
+      48.975,
+      80
+    ],
+    "volume_mm3": 59256.003,
+    "surface_area_mm2": 31612.9101,
+    "triangles": 2520,
+    "parts": [
+      {
+        "name": "hoops",
+        "bbox": {
+          "min": [
+            -24.4875,
+            -24.4875,
+            10.5
+          ],
+          "max": [
+            24.4875,
+            24.4875,
+            69.5
+          ]
+        },
+        "volume_mm3": 6041.3418,
+        "triangles": 640
+      },
+      {
+        "name": "lids",
+        "bbox": {
+          "min": [
+            -18.4,
+            -18.4,
+            0
+          ],
+          "max": [
+            18.4,
+            18.4,
+            80
+          ]
+        },
+        "volume_mm3": 6355.4942,
+        "triangles": 312
+      },
+      {
+        "name": "staves",
+        "bbox": {
+          "min": [
+            -24.0276,
+            -24.0276,
+            0
+          ],
+          "max": [
+            24.0276,
+            24.0276,
+            80
+          ]
+        },
+        "volume_mm3": 46859.167,
+        "triangles": 1568
+      }
+    ],
+    "checksum": "6d6619651265ab493113031cd5805c3c3cbb5b7f7df20745c38b9f902ce0a6fe"
+  },
+  "seconds": 4.22
+}

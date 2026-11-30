@@ -1,0 +1,120 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-1dc4ca75",
+  "units": "cm",
+  "seed": 231,
+  "parts": [
+    "awning",
+    "counter",
+    "frame",
+    "trim"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "343bf8daab8d637a0e064b8cdb7ccfd66057bc94a294971dad8dc133549c991a"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "3d2685e4bb8d54ef3f2fdeb487ef2973bbef6df13e2694e97eb98574ee64f9a8"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -71.1,
+        -37.6,
+        0
+      ],
+      "max": [
+        71.1,
+        37.6,
+        121.7
+      ]
+    },
+    "size": [
+      142.2,
+      75.2,
+      121.7
+    ],
+    "volume_mm3": 136080.5674,
+    "surface_area_mm2": 79000.9606,
+    "triangles": 672,
+    "parts": [
+      {
+        "name": "awning",
+        "bbox": {
+          "min": [
+            -71.1,
+            -35.6076,
+            89.8378
+          ],
+          "max": [
+            71.1,
+            35.6076,
+            120.1622
+          ]
+        },
+        "volume_mm3": 21614.3511,
+        "triangles": 84
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -67,
+            -32,
+            38
+          ],
+          "max": [
+            67,
+            32,
+            90.5
+          ]
+        },
+        "volume_mm3": 82992,
+        "triangles": 140
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -71,
+            -36,
+            0
+          ],
+          "max": [
+            71,
+            36,
+            110
+          ]
+        },
+        "volume_mm3": 26635.8177,
+        "triangles": 360
+      },
+      {
+        "name": "trim",
+        "bbox": {
+          "min": [
+            -70,
+            -37.6,
+            88.3
+          ],
+          "max": [
+            70,
+            37.6,
+            121.7
+          ]
+        },
+        "volume_mm3": 4838.3986,
+        "triangles": 88
+      }
+    ],
+    "checksum": "1593b3798e0cc67cd584b1487c0bb7323898299c60818ab245642eb6eb95d3f8"
+  },
+  "seconds": 3.54
+}

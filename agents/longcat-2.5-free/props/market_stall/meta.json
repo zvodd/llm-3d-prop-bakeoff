@@ -1,0 +1,210 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-63ad0791",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "awning_a",
+    "awning_valance",
+    "counter_back",
+    "counter_front",
+    "counter_top",
+    "post_bl",
+    "post_br",
+    "post_fl",
+    "post_fr"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "85f5a5e2e31ac9b598592bd5c6398f32589929b4c6dd5f14146075aadc23ef02"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "2e123266a3255f5275a6fb630e13aa1c7932a06d74fb769f0cd0256105e39488"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -70.0725,
+        -39,
+        16
+      ],
+      "max": [
+        70.0725,
+        37,
+        129.4338
+      ]
+    },
+    "size": [
+      140.145,
+      76,
+      113.4338
+    ],
+    "volume_mm3": 146799.9794,
+    "surface_area_mm2": 79951.9976,
+    "triangles": 156,
+    "parts": [
+      {
+        "name": "awning_a",
+        "bbox": {
+          "min": [
+            -70.0725,
+            -37,
+            122.5662
+          ],
+          "max": [
+            70.0725,
+            37,
+            129.4338
+          ]
+        },
+        "volume_mm3": 31079.9794,
+        "triangles": 60
+      },
+      {
+        "name": "awning_valance",
+        "bbox": {
+          "min": [
+            -70,
+            -39,
+            111
+          ],
+          "max": [
+            70,
+            -33,
+            125
+          ]
+        },
+        "volume_mm3": 11760,
+        "triangles": 12
+      },
+      {
+        "name": "counter_back",
+        "bbox": {
+          "min": [
+            -68,
+            27.5,
+            25
+          ],
+          "max": [
+            68,
+            32.5,
+            59
+          ]
+        },
+        "volume_mm3": 23120,
+        "triangles": 12
+      },
+      {
+        "name": "counter_front",
+        "bbox": {
+          "min": [
+            -68,
+            -32.5,
+            25
+          ],
+          "max": [
+            68,
+            -27.5,
+            59
+          ]
+        },
+        "volume_mm3": 23120,
+        "triangles": 12
+      },
+      {
+        "name": "counter_top",
+        "bbox": {
+          "min": [
+            -70,
+            -33,
+            57.5
+          ],
+          "max": [
+            70,
+            33,
+            62.5
+          ]
+        },
+        "volume_mm3": 46200,
+        "triangles": 12
+      },
+      {
+        "name": "post_bl",
+        "bbox": {
+          "min": [
+            -69,
+            25,
+            16
+          ],
+          "max": [
+            -63,
+            31,
+            96
+          ]
+        },
+        "volume_mm3": 2880,
+        "triangles": 12
+      },
+      {
+        "name": "post_br",
+        "bbox": {
+          "min": [
+            63,
+            25,
+            16
+          ],
+          "max": [
+            69,
+            31,
+            96
+          ]
+        },
+        "volume_mm3": 2880,
+        "triangles": 12
+      },
+      {
+        "name": "post_fl",
+        "bbox": {
+          "min": [
+            -69,
+            -31,
+            16
+          ],
+          "max": [
+            -63,
+            -25,
+            96
+          ]
+        },
+        "volume_mm3": 2880,
+        "triangles": 12
+      },
+      {
+        "name": "post_fr",
+        "bbox": {
+          "min": [
+            63,
+            -31,
+            16
+          ],
+          "max": [
+            69,
+            -25,
+            96
+          ]
+        },
+        "volume_mm3": 2880,
+        "triangles": 12
+      }
+    ],
+    "checksum": "9382a06ba996b5161fcca790bfeb3989c1f066395a69ffbc08ceb15852fa1228"
+  },
+  "seconds": 4.11
+}

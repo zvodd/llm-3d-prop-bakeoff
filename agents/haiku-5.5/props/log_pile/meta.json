@@ -1,0 +1,120 @@
+{
+  "prop_id": "log_pile",
+  "title": "Stacked Firewood Logs",
+  "ref": "stacked-firewood-logs-3a21138c",
+  "units": "cm",
+  "seed": 17,
+  "parts": [
+    "ends",
+    "row_back",
+    "row_front",
+    "row_front_top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "log_pile.glb",
+      "sha256": "843ad4d4a964010dc5a8ac87ebf3eaa3e855b79f4d27dde413fb0ccd4fedefbe"
+    },
+    "stl": {
+      "file": "log_pile.stl",
+      "sha256": "b3bafee037545cf56925859eea76107293c9d4c6bce8ca49746b5b5e245d9f24"
+    },
+    "preview": {
+      "file": "log_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15,
+        -14.5
+      ],
+      "max": [
+        41,
+        18,
+        22
+      ]
+    },
+    "size": [
+      81,
+      33,
+      36.5
+    ],
+    "volume_mm3": 85980.9303,
+    "surface_area_mm2": 20076.5262,
+    "triangles": 660,
+    "parts": [
+      {
+        "name": "ends",
+        "bbox": {
+          "min": [
+            40,
+            1,
+            -12
+          ],
+          "max": [
+            41,
+            17,
+            4
+          ]
+        },
+        "volume_mm3": 195.9339,
+        "triangles": 60
+      },
+      {
+        "name": "row_back",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            -13
+          ],
+          "max": [
+            40,
+            3,
+            21
+          ]
+        },
+        "volume_mm3": 38928.2682,
+        "triangles": 120
+      },
+      {
+        "name": "row_front",
+        "bbox": {
+          "min": [
+            -40,
+            0,
+            -14.5
+          ],
+          "max": [
+            40,
+            18,
+            6.5
+          ]
+        },
+        "volume_mm3": 24146.3748,
+        "triangles": 284
+      },
+      {
+        "name": "row_front_top",
+        "bbox": {
+          "min": [
+            -40,
+            0,
+            2
+          ],
+          "max": [
+            40,
+            18,
+            22
+          ]
+        },
+        "volume_mm3": 22710.3534,
+        "triangles": 196
+      }
+    ],
+    "checksum": "2e97fb70c682e41743031a8d206f326f51a681f95ad27526bbde825745ea8d72"
+  },
+  "seconds": 3.46
+}

@@ -1,0 +1,120 @@
+{
+  "prop_id": "stairs",
+  "title": "Wide Stone Steps",
+  "ref": "wide-stone-steps-4f987845",
+  "units": "cm",
+  "seed": 37,
+  "parts": [
+    "bottom_step",
+    "middle_step",
+    "top_step",
+    "tread_edges"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "stairs.glb",
+      "sha256": "7b46e0da95285790422d54bafb2cf8d2b4cd167b73881687af163c5c2a163333"
+    },
+    "stl": {
+      "file": "stairs.stl",
+      "sha256": "31bb6a5d1866d7551c3e8fb8abddd7e9d7ebfd5336608b38b7d59a11723fc538"
+    },
+    "preview": {
+      "file": "stairs-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -40,
+        0
+      ],
+      "max": [
+        60,
+        40,
+        60
+      ]
+    },
+    "size": [
+      120,
+      80,
+      60
+    ],
+    "volume_mm3": 382314,
+    "surface_area_mm2": 61074,
+    "triangles": 72,
+    "parts": [
+      {
+        "name": "bottom_step",
+        "bbox": {
+          "min": [
+            -60,
+            -40,
+            0
+          ],
+          "max": [
+            60,
+            40,
+            20
+          ]
+        },
+        "volume_mm3": 192000,
+        "triangles": 12
+      },
+      {
+        "name": "middle_step",
+        "bbox": {
+          "min": [
+            -60,
+            -13,
+            20
+          ],
+          "max": [
+            60,
+            40,
+            40
+          ]
+        },
+        "volume_mm3": 127200,
+        "triangles": 12
+      },
+      {
+        "name": "top_step",
+        "bbox": {
+          "min": [
+            -60,
+            14,
+            40
+          ],
+          "max": [
+            60,
+            40,
+            60
+          ]
+        },
+        "volume_mm3": 62400,
+        "triangles": 12
+      },
+      {
+        "name": "tread_edges",
+        "bbox": {
+          "min": [
+            -59.5,
+            -40,
+            19
+          ],
+          "max": [
+            59.5,
+            16,
+            60
+          ]
+        },
+        "volume_mm3": 714,
+        "triangles": 36
+      }
+    ],
+    "checksum": "5856e03891f9483fdcf98bb10938dd85ace2896bbc50418cf0cca8319458e5f1"
+  },
+  "seconds": 2.76
+}

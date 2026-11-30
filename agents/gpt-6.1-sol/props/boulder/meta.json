@@ -1,0 +1,84 @@
+{
+  "prop_id": "boulder",
+  "title": "Large Boulder",
+  "ref": "large-boulder-56fcf240",
+  "units": "cm",
+  "seed": 14,
+  "parts": [
+    "rock_mass",
+    "weathered_face"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "boulder.glb",
+      "sha256": "654b61ea477e88bb518be0613d9b9fd0e9d39b8c3969305e89f11f9113705dfe"
+    },
+    "stl": {
+      "file": "boulder.stl",
+      "sha256": "04df6d3b88e3d34a6ac377bd1cdda3865579039fcb038fef81653c68d0cc1e9e"
+    },
+    "preview": {
+      "file": "boulder-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -40,
+        0
+      ],
+      "max": [
+        50,
+        40,
+        70
+      ]
+    },
+    "size": [
+      100,
+      80,
+      70
+    ],
+    "volume_mm3": -245186.1141,
+    "surface_area_mm2": 24226.8506,
+    "triangles": 46,
+    "parts": [
+      {
+        "name": "rock_mass",
+        "bbox": {
+          "min": [
+            -50,
+            -40,
+            0
+          ],
+          "max": [
+            50,
+            40,
+            70
+          ]
+        },
+        "volume_mm3": -247348.1667,
+        "triangles": 20
+      },
+      {
+        "name": "weathered_face",
+        "bbox": {
+          "min": [
+            -19.7685,
+            -3.4618,
+            57.8763
+          ],
+          "max": [
+            7.2688,
+            19.0168,
+            69.753
+          ]
+        },
+        "volume_mm3": 2162.0526,
+        "triangles": 26
+      }
+    ],
+    "checksum": "2a449e9e10793aa83f8a8691c22d52dde7ff98949d1b58bc53a8d4729646eee1"
+  },
+  "seconds": 2.11
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Campfire Ring",
+  "units": "cm",
+  "seed": 124,
+  "program": "module stone_ring() { for (i = [0:11]) { rotate([0, 0, i * 30]) translate([30 + ((i % 2) * 1.5), 0, 4.5]) rotate([0, 0, i * 17]) scale([1.0, 1.35, 0.85]) sphere(r=7.2 + ((i % 3) * 0.6), $fn=6); } }\nmodule ash_bed() { translate([0, 0, 1.5]) cylinder(h=3.0, r=26, center=true, $fn=18); }\nmodule fire_logs() { union() { for (i = [0:4]) { rotate([0, 0, i * 72 + 15]) translate([6, 0, 6.5]) rotate([0, 72, 0]) cylinder(h=36, r=3.6, center=true, $fn=10); } } }\nmodule flame_outer() { union() { translate([0, 0, 7]) cylinder(h=23, r1=10.5, r2=0.8, $fn=8); translate([5, 3, 6]) rotate([8, -12, 0]) cylinder(h=17, r1=6.5, r2=0.6, $fn=7); translate([-5, -2, 6]) rotate([-10, 10, 0]) cylinder(h=16, r1=6.0, r2=0.6, $fn=7); } }\nmodule flame_inner() { translate([0, 0, 8]) cylinder(h=15, r1=6.5, r2=0.5, $fn=7); }",
+  "parts": {
+    "stones": "difference() { stone_ring(); translate([0, 0, -25]) cube([100, 100, 50], center=true); }",
+    "ashes": "ash_bed();",
+    "logs": "fire_logs();",
+    "flame": "flame_outer();",
+    "flame_core": "flame_inner();"
+  },
+  "tints": {
+    "stones": "#6f6f6a",
+    "ashes": "#3d3a36",
+    "logs": "#5a4029",
+    "flame": "#e07030",
+    "flame_core": "#f5b841"
+  }
+}

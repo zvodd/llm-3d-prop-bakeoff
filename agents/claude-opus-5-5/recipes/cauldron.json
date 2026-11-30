@@ -1,0 +1,21 @@
+{
+ "kind": "scad",
+ "title": "Iron Cauldron",
+ "units": "cm",
+ "seed": 7,
+ "program": "",
+ "parts": {
+  "pot": "difference(){ intersection(){ translate([0,0,24]) scale([1,1,0.85]) sphere(r=24,$fn=32); translate([0,0,25]) cube([60,60,40],center=true);} translate([0,0,30]) scale([1,1,0.85]) sphere(r=21.5,$fn=32);}",
+  "rim": "translate([0,0,42]) difference(){ cylinder(h=3,r=22,$fn=32); translate([0,0,-1]) cylinder(h=5,r=19,$fn=32);}",
+  "legs": "for(a=[0:120:240]) rotate([0,0,a]) translate([14,0,0]) rotate([0,-10,0]) cylinder(h=12,r1=2.2,r2=3,$fn=8);",
+  "handle": "translate([0,0,44]) rotate([90,0,0]) difference(){ scale([1,0.25,1]) cylinder(h=1.2,r=23,$fn=32,center=true); scale([1,0.2,1]) cylinder(h=3,r=21.5,$fn=32,center=true); translate([0,-10,0]) cube([60,20,4],center=true);} for(s=[-1,1]) translate([s*21,0,44]) sphere(r=1.8,$fn=10);",
+  "brew": "translate([0,0,38]) cylinder(h=1,r=19.5,$fn=32);"
+ },
+ "tints": {
+  "pot": "#3a3a3a",
+  "rim": "#2e2e2e",
+  "legs": "#2e2e2e",
+  "handle": "#454545",
+  "brew": "#5d8a3a"
+ }
+}

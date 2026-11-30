@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Barrel",
+  "units": "cm",
+  "seed": 12,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule staves(){for(i=[0:17]) rotate([0,0,i*20]) rotate_extrude(angle=19.5,$fn=36) polygon([[17,0],[20,0],[24,19],[25,40],[24,61],[20,80],[17,80]]);}\nmodule hoops(){for(z=[17,59]) difference(){cone(0,0,z,24.8,24.8,4,36);cone(0,0,z-1,23,23,6,36);}}\nmodule heads(){for(z=[1,77]) cone(0,0,z,19,19,2,36);}\n",
+  "parts": {
+    "staves": "staves();",
+    "hoops": "hoops();",
+    "heads": "heads();"
+  },
+  "tints": {
+    "staves": "#7d5a34",
+    "hoops": "#4a4a4a",
+    "heads": "#97734b"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "prop_id": "planter_box",
+  "title": "Flower Planter Box",
+  "ref": "flower-planter-box-e03b7576",
+  "units": "cm",
+  "seed": 122,
+  "parts": [
+    "box",
+    "centers",
+    "petals",
+    "soil",
+    "stems"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "planter_box.glb",
+      "sha256": "8f43f97099ce1587ea9067472662e298e36c2099f39a91e2bd1378918cee22a8"
+    },
+    "stl": {
+      "file": "planter_box.stl",
+      "sha256": "e9e4838b3684d7a79a431741c2e39c634a8769022e22c7c120d74698abfec02e"
+    },
+    "preview": {
+      "file": "planter_box-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40.2,
+        -16.2,
+        1
+      ],
+      "max": [
+        40.2,
+        16.2,
+        42.4021
+      ]
+    },
+    "size": [
+      80.4,
+      32.4,
+      41.4021
+    ],
+    "volume_mm3": 50528.9102,
+    "surface_area_mm2": 24996.5294,
+    "triangles": 5018,
+    "parts": [
+      {
+        "name": "box",
+        "bbox": {
+          "min": [
+            -40.2,
+            -16.2,
+            1
+          ],
+          "max": [
+            40.2,
+            16.2,
+            25.2
+          ]
+        },
+        "volume_mm3": 18910.139,
+        "triangles": 476
+      },
+      {
+        "name": "centers",
+        "bbox": {
+          "min": [
+            -26.9851,
+            -3.7741,
+            33.9858
+          ],
+          "max": [
+            30.0972,
+            3.1563,
+            42.4021
+          ]
+        },
+        "volume_mm3": 94.2429,
+        "triangles": 480
+      },
+      {
+        "name": "petals",
+        "bbox": {
+          "min": [
+            -30.2413,
+            -6.8293,
+            33.813
+          ],
+          "max": [
+            33.2338,
+            5.8315,
+            41.3715
+          ]
+        },
+        "volume_mm3": 436.27,
+        "triangles": 2880
+      },
+      {
+        "name": "soil",
+        "bbox": {
+          "min": [
+            -36,
+            -12,
+            4
+          ],
+          "max": [
+            36.2,
+            12,
+            23.3301
+          ]
+        },
+        "volume_mm3": 30794.4316,
+        "triangles": 252
+      },
+      {
+        "name": "stems",
+        "bbox": {
+          "min": [
+            -30.1023,
+            -4.2102,
+            20.9212
+          ],
+          "max": [
+            32.9832,
+            4.5921,
+            40.0002
+          ]
+        },
+        "volume_mm3": 293.8267,
+        "triangles": 930
+      }
+    ],
+    "checksum": "e49ff000f9a2e259ce45897eb4bb417301696645b243caa7a94fbd1268fff8eb"
+  },
+  "seconds": 5.03
+}

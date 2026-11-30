@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Park Bench",
+  "units": "cm",
+  "seed": 131,
+  "program": "module slat(x0,x1,y,z){ hull(){ translate([x0,y,z]) rotate([0,90,0]) cylinder(h=0.1,r=2.3,center=true,$fn=12); translate([x1,y,z]) rotate([0,90,0]) cylinder(h=0.1,r=2.3,center=true,$fn=12); } } module backslat(x0,x1,y,z){ hull(){ translate([x0,y,z]) rotate([0,90,0]) cylinder(h=0.1,r=2.3,center=true,$fn=12); translate([x1,y,z]) rotate([0,90,0]) cylinder(h=0.1,r=2.3,center=true,$fn=12); } }",
+  "parts": {
+    "frame": "for(i=[-1,1]) translate([44*i,0.5,13]) cube([6,29,26],center=true); for(i=[-1,1]) translate([44*i,0,3]) cube([8,31,6],center=true); for(i=[-1,1]) translate([44*i,17.0,35]) rotate([19,0,0]) cube([5,15,26],center=true); for(i=[-1,1]) translate([44*i,15.6,29]) rotate([19,0,0]) cube([5,7,22],center=true);",
+    "seat": "slat(-47,47,-13,26.5); slat(-47,47,-8.2,26.7); slat(-47,47,-3.4,26.9); slat(-47,47,1.4,27.1); slat(-47,47,6.2,27.3); slat(-47,47,11,27.5);",
+    "back": "backslat(-47,47,16.5,38.4); backslat(-47,47,17.8,43.2); backslat(-47,47,19.1,47.8);"
+  },
+  "tints": {
+    "frame": "#3f3f3f",
+    "seat": "#8a6a43",
+    "back": "#93714a"
+  }
+}

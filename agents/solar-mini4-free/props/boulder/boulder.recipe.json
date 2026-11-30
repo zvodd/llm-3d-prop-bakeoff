@@ -1,0 +1,13 @@
+{
+  "kind": "scad",
+  "title": "Large Boulder",
+  "units": "cm",
+  "seed": 3,
+  "program": "module facetedRock(){ translate([0,0,-5]) cube([100,80,10], center=true); }",
+  "parts": {
+    "rock": "difference(){ difference(){ cube([100,80,70], center=true); for(i=[-1:1]) for(j=[-1:1]) for(k=[-1:1]) translate([i*7,j*6,k*5]) cube([6,5,4], center=true); } for(i=[-1:1]) for(j=[-1:1]) translate([i*12,j*9]) cube([22,22], center=true); }"
+  },
+  "tints": {
+    "rock": "#7d7d78"
+  }
+}

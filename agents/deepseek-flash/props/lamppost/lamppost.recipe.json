@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Street Lamppost",
+  "units": "cm",
+  "seed": 101,
+  "program": "module spike(a,b,r){ hull(){ translate(a) sphere(r=r,$fn=8); translate(b) sphere(r=r,$fn=8); } }",
+  "parts": {
+    "base": "translate([0,0,4]) cylinder(h=8,r1=10,r2=7,center=true,$fn=24); translate([0,0,10]) cylinder(h=4,r1=7,r2=5.6,center=true,$fn=20); translate([0,0,15]) cylinder(h=6,r=5.6,center=true,$fn=20);",
+    "post": "translate([0,0,95]) cylinder(h=162,r1=4.2,r2=2.6,center=true,$fn=16);",
+    "arm": "spike([0,0,167],[5,0,172],2.8); spike([5,0,172],[9,0,170],2.2);",
+    "lantern": "translate([3,0,158]) cube([13,13,19],center=true); translate([3,0,168.0]) cylinder(h=3,r1=9,r2=3.6,center=true,$fn=4); translate([3,0,148.0]) cylinder(h=2.6,r=7.5,center=true,$fn=4);",
+    "glass": "translate([3,0,158]) cube([10.4,10.4,14.6],center=true);",
+    "finial": "translate([0,0,178]) cylinder(h=4,r1=3.8,r2=0.8,center=true,$fn=10);"
+  },
+  "tints": {
+    "base": "#33363b",
+    "post": "#33363b",
+    "arm": "#33363b",
+    "lantern": "#33363b",
+    "glass": "#ffdf9e",
+    "finial": "#33363b"
+  }
+}

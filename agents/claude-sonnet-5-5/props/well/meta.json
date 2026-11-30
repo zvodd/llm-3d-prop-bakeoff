@@ -1,0 +1,138 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-eedbaaf7",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "beam",
+    "posts",
+    "roof",
+    "wall",
+    "water"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "a5e9333abc26c5d8f23a3aba33f9c838b01033d10960490bab7ef4842c9436ae"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "036d7c1e5dcc80f4eea4497bbfc2b94b4f351f0f2445683d01c037a980511984"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -45,
+        -40,
+        0
+      ],
+      "max": [
+        45,
+        40,
+        96.0263
+      ]
+    },
+    "size": [
+      90,
+      80,
+      96.0263
+    ],
+    "volume_mm3": 140140.9376,
+    "surface_area_mm2": 45930.5599,
+    "triangles": 664,
+    "parts": [
+      {
+        "name": "beam",
+        "bbox": {
+          "min": [
+            -42,
+            -3,
+            68
+          ],
+          "max": [
+            42,
+            3,
+            90
+          ]
+        },
+        "volume_mm3": 3838.5874,
+        "triangles": 40
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -39,
+            -3,
+            45
+          ],
+          "max": [
+            39,
+            3,
+            89
+          ]
+        },
+        "volume_mm3": 3168,
+        "triangles": 24
+      },
+      {
+        "name": "roof",
+        "bbox": {
+          "min": [
+            -45,
+            -15.366,
+            75.9737
+          ],
+          "max": [
+            45,
+            15.366,
+            96.0263
+          ]
+        },
+        "volume_mm3": 7919.9963,
+        "triangles": 24
+      },
+      {
+        "name": "wall",
+        "bbox": {
+          "min": [
+            -40,
+            -40,
+            0
+          ],
+          "max": [
+            40,
+            40,
+            49
+          ]
+        },
+        "volume_mm3": 120153.5602,
+        "triangles": 468
+      },
+      {
+        "name": "water",
+        "bbox": {
+          "min": [
+            -28.5,
+            -28.5,
+            18
+          ],
+          "max": [
+            28.5,
+            28.5,
+            20
+          ]
+        },
+        "volume_mm3": 5060.7936,
+        "triangles": 108
+      }
+    ],
+    "checksum": "b4d5107bd4f6c3289999609305a32e174d68d1f6534a9b657ba0e4ec854e0534"
+  },
+  "seconds": 3.56
+}

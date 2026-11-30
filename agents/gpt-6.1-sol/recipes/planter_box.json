@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Flower Planter Box",
+  "units": "cm",
+  "seed": 33,
+  "program": "module flower(x,z){translate([x,0,z])sphere(r=2,$fn=10);for(a=[0:72:288])translate([x+3*cos(a),0,z+3*sin(a)])scale([1,0.5,1])sphere(r=2.6,$fn=8);}",
+  "parts": {
+    "wooden_box": "for(y=[-13,13])for(z=[5,12,19])translate([0,y,z])cube([80,4,6],center=true);for(x=[-38,38])translate([x,0,12])cube([4,22,22],center=true);translate([0,0,2])cube([76,26,4],center=true);",
+    "soil": "translate([0,0,18])cube([72,21,3],center=true);",
+    "green_stems": "for(i=[0:3])translate([-27+i*18,0,19])cylinder(h=13+(i%2)*3,r=0.65,$fn=7);for(i=[0:3])translate([-24+i*18,0,25])scale([4,1.2,1.5])sphere(r=1,$fn=7);",
+    "pink_petals": "flower(-27,32);flower(9,32);",
+    "cream_petals": "flower(-9,35);flower(27,35);",
+    "flower_centers": "for(i=[0:3])translate([-27+i*18,-1.5,32+(i%2)*3])rotate([90,0,0])cylinder(h=1,r=1.6,$fn=10);"
+  },
+  "tints": {
+    "wooden_box": "#7a5a38",
+    "soil": "#4a3a2a",
+    "green_stems": "#42683a",
+    "pink_petals": "#c94f7c",
+    "cream_petals": "#e6c97a",
+    "flower_centers": "#e5a236"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "prop_id": "ruin_arch",
+  "title": "Stone Ruin Arch",
+  "ref": "stone-ruin-arch-382c7c02",
+  "units": "cm",
+  "seed": 251,
+  "parts": [
+    "left_pillar",
+    "lintel",
+    "moss",
+    "right_pillar",
+    "rubble"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "ruin_arch.glb",
+      "sha256": "1c739cae967b3a0c792bbce3c2812be87db50267e7eca0d84041f74b8bf3d4f5"
+    },
+    "stl": {
+      "file": "ruin_arch.stl",
+      "sha256": "bb3c75ef0c7c52c6c90b5fa4cfa6ebbe5ebac02e52c8ec6441c89466a2f05a53"
+    },
+    "preview": {
+      "file": "ruin_arch-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -30.5,
+        -15.5479,
+        0
+      ],
+      "max": [
+        31.2139,
+        16.1981,
+        80.4741
+      ]
+    },
+    "size": [
+      61.7139,
+      31.746,
+      80.4741
+    ],
+    "volume_mm3": 71532.5388,
+    "surface_area_mm2": 21674.699,
+    "triangles": 276,
+    "parts": [
+      {
+        "name": "left_pillar",
+        "bbox": {
+          "min": [
+            -30.5,
+            -15,
+            0
+          ],
+          "max": [
+            -13.5,
+            15,
+            69
+          ]
+        },
+        "volume_mm3": 29452,
+        "triangles": 44
+      },
+      {
+        "name": "lintel",
+        "bbox": {
+          "min": [
+            -30.2313,
+            -10,
+            48.9987
+          ],
+          "max": [
+            30.2313,
+            10,
+            80.4741
+          ]
+        },
+        "volume_mm3": 12844.8016,
+        "triangles": 40
+      },
+      {
+        "name": "moss",
+        "bbox": {
+          "min": [
+            -29,
+            -14.2,
+            5
+          ],
+          "max": [
+            22,
+            14.2,
+            40
+          ]
+        },
+        "volume_mm3": 1334.3995,
+        "triangles": 36
+      },
+      {
+        "name": "right_pillar",
+        "bbox": {
+          "min": [
+            12.7861,
+            -15,
+            0
+          ],
+          "max": [
+            31.2139,
+            15,
+            73.9
+          ]
+        },
+        "volume_mm3": 26649.0174,
+        "triangles": 72
+      },
+      {
+        "name": "rubble",
+        "bbox": {
+          "min": [
+            -26.1572,
+            -15.5479,
+            0.3
+          ],
+          "max": [
+            27.8835,
+            16.1981,
+            5.5
+          ]
+        },
+        "volume_mm3": 1252.3203,
+        "triangles": 84
+      }
+    ],
+    "checksum": "6a8553834f1187ae25db9124b21a24c8bde1dfacf591ce3158d5d5048bf832c0"
+  },
+  "seconds": 3.62
+}

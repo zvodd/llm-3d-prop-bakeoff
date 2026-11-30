@@ -1,0 +1,21 @@
+{
+ "kind": "scad",
+ "title": "Campfire Ring",
+ "units": "cm",
+ "seed": 7,
+ "program": "",
+ "parts": {
+  "stones": "for(a=[0:30:330]) rotate([0,0,a]) translate([29,0,0]) intersection(){ scale([1,0.85,0.75]) sphere(r=6+(a%60)/30,$fn=6); translate([0,0,10]) cube([20,20,20],center=true);}",
+  "logs": "for(a=[0:60:120]) rotate([0,0,a]) translate([0,0,5]) rotate([0,90-14,0]) cylinder(h=38,r=3,$fn=8,center=true); for(a=[30:60:150]) rotate([0,0,a]) translate([0,0,3]) rotate([0,90,0]) cylinder(h=34,r=2.6,$fn=8,center=true);",
+  "embers": "translate([0,0,0.5]) cylinder(h=1,r=14,$fn=16);",
+  "flame": "translate([0,0,5]) cylinder(h=22,r1=8,r2=0,$fn=8); translate([3,2,5]) cylinder(h=14,r1=5,r2=0,$fn=7); translate([-3,-2,5]) cylinder(h=16,r1=5,r2=0,$fn=7);",
+  "core": "translate([0,0,5]) cylinder(h=11,r1=4.5,r2=0,$fn=8);"
+ },
+ "tints": {
+  "stones": "#6f6f6a",
+  "logs": "#5a4029",
+  "embers": "#3a2a20",
+  "flame": "#e07030",
+  "core": "#ffd050"
+ }
+}

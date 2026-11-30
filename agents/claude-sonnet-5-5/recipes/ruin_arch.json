@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Ruined Arch",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "pillars": "translate([-20,0,29]) cube([14,24,50],center=true); translate([20,0,22]) cube([14,24,36],center=true);",
+  "arch": "translate([-10,0,64]) cube([36,22,12],center=true); translate([-20,0,57]) cube([16,22,6],center=true); translate([0,0,57]) cube([6,20,6],center=true); translate([-13,0,76]) cube([20,20,6],center=true);",
+  "rubble": "translate([30,-8,8]) rotate([0,0,25]) cube([10,8,8],center=true); translate([26,10,7]) cube([8,6,6],center=true); translate([-4,-14,7]) cube([8,6,6],center=true);",
+  "base": "translate([0,0,2]) cube([58,28,4],center=true);"
+ },
+ "tints": {
+  "pillars": "#8d8a80",
+  "arch": "#82807a",
+  "rubble": "#77746c",
+  "base": "#6f6c64"
+ }
+}

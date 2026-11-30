@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Wooden Barrel","units":"cm","seed":12,
+ "program":"module stave(){ hull(){ translate([0,18.5,2]) cube([7.4,3,2],center=true); translate([0,23.5,40]) cube([7.4,3,2],center=true); translate([0,18.5,78]) cube([7.4,3,2],center=true); } } module staves(){ for(a=[0:15]) rotate([0,0,a*22.5]) stave(); } module hoop(z){ translate([0,0,z]) difference(){ cylinder(h=6,r=24.5,center=true,$fn=40); cylinder(h=9,r=20,center=true,$fn=40); } }",
+ "parts":{"staves":"staves();","lid":"translate([0,0,78.5]) cylinder(h=3,r=20.5,$fn=40);","base":"translate([0,0,1.5]) cylinder(h=3,r=20.5,$fn=40);","hoops":"hoop(16); hoop(64);"},
+ "tints":{"staves":"#7d5a34","lid":"#8a6a43","base":"#6b4c28","hoops":"#4a4a4a"}}

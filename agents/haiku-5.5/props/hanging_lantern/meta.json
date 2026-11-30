@@ -1,0 +1,120 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-47d75070",
+  "units": "cm",
+  "seed": 21,
+  "parts": [
+    "frame",
+    "glass",
+    "hook",
+    "top_ring"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "caecfdcd90da51bd684b72125905f451d39a0a0635bd06e31ed7f9893643dba4"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "e7d32d27f5dffcb6026ba576d2d93ecdca6bbc30d4cd3fd7f1ea05f7ddc1dba7"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -12,
+        -12,
+        -15
+      ],
+      "max": [
+        12,
+        12,
+        23.5
+      ]
+    },
+    "size": [
+      24,
+      24,
+      38.5
+    ],
+    "volume_mm3": 3553.5173,
+    "surface_area_mm2": 5490.2548,
+    "triangles": 400,
+    "parts": [
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -11,
+            -11,
+            -15
+          ],
+          "max": [
+            11,
+            11,
+            15
+          ]
+        },
+        "volume_mm3": 480,
+        "triangles": 48
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            -9,
+            -9,
+            -13
+          ],
+          "max": [
+            9,
+            9,
+            13
+          ]
+        },
+        "volume_mm3": 2574,
+        "triangles": 32
+      },
+      {
+        "name": "hook",
+        "bbox": {
+          "min": [
+            -4,
+            -4,
+            20.5
+          ],
+          "max": [
+            4,
+            4,
+            23.5
+          ]
+        },
+        "volume_mm3": 89.5479,
+        "triangles": 128
+      },
+      {
+        "name": "top_ring",
+        "bbox": {
+          "min": [
+            -12,
+            -12,
+            14.5
+          ],
+          "max": [
+            12,
+            12,
+            17.5
+          ]
+        },
+        "volume_mm3": 409.9693,
+        "triangles": 192
+      }
+    ],
+    "checksum": "588c3810ec73bfbfdc72fd2c695028f981f1feb69d51ec9cda0d614fd0923094"
+  },
+  "seconds": 4.51
+}

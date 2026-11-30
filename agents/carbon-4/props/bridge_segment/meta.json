@@ -1,0 +1,102 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Wooden Bridge Seg",
+  "ref": "wooden-bridge-seg-9ebe429f",
+  "units": "cm",
+  "seed": 121,
+  "parts": [
+    "deck_planks",
+    "railings",
+    "support_beams"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "43428fdc63742b6dae31e760d54673389c10328f3ac3603d70a65a285b75cd94"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "3617b9a561631e892700c182a6c5c322470c25a4b64d4b7fb835d93595406b78"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -80,
+        -29.75,
+        -1.2616
+      ],
+      "max": [
+        80,
+        29.75,
+        42
+      ]
+    },
+    "size": [
+      160,
+      59.5,
+      43.2616
+    ],
+    "volume_mm3": 53406.9322,
+    "surface_area_mm2": 44669.3812,
+    "triangles": 1184,
+    "parts": [
+      {
+        "name": "deck_planks",
+        "bbox": {
+          "min": [
+            -77.454,
+            -29,
+            5.2478
+          ],
+          "max": [
+            77.454,
+            29,
+            22
+          ]
+        },
+        "volume_mm3": 23750.998,
+        "triangles": 156
+      },
+      {
+        "name": "railings",
+        "bbox": {
+          "min": [
+            -75,
+            -29.75,
+            5.8481
+          ],
+          "max": [
+            75,
+            29.75,
+            42
+          ]
+        },
+        "volume_mm3": 14724.9661,
+        "triangles": 664
+      },
+      {
+        "name": "support_beams",
+        "bbox": {
+          "min": [
+            -80,
+            -26,
+            -1.2616
+          ],
+          "max": [
+            80,
+            26,
+            19
+          ]
+        },
+        "volume_mm3": 14930.9681,
+        "triangles": 364
+      }
+    ],
+    "checksum": "eeabfa1da70dfe97cf4edc67c5630396ac2c247821f5a420ff97f46c67686081"
+  },
+  "seconds": 2.98
+}

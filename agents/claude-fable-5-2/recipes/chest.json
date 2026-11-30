@@ -1,0 +1,23 @@
+{
+ "kind": "scad",
+ "title": "Treasure Chest",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "body": "translate([0,0,15]) cube([78,48,26],center=true); translate([0,0,10.8]) cube([78.6,48.6,0.6],center=true); translate([0,0,19.3]) cube([78.6,48.6,0.6],center=true);",
+  "base": "translate([0,0,1]) cube([80,50,2],center=true);",
+  "lid": "difference(){ translate([0,0,28]) scale([1,1,0.88]) rotate([0,90,0]) cylinder(h=78,r=24,center=true,$fn=24); translate([0,0,-72]) cube([300,300,200],center=true); }",
+  "bands": "translate([-27,0,14]) cube([5,50,28],center=true); translate([27,0,14]) cube([5,50,28],center=true); difference(){ translate([-27,0,28]) scale([1,1,0.88]) rotate([0,90,0]) cylinder(h=5,r=25,center=true,$fn=24); translate([0,0,-72]) cube([300,300,200],center=true); } difference(){ translate([27,0,28]) scale([1,1,0.88]) rotate([0,90,0]) cylinder(h=5,r=25,center=true,$fn=24); translate([0,0,-72]) cube([300,300,200],center=true); } translate([-38.5,-23.5,14]) cube([3,3,28],center=true); translate([-38.5,23.5,14]) cube([3,3,28],center=true); translate([38.5,-23.5,14]) cube([3,3,28],center=true); translate([38.5,23.5,14]) cube([3,3,28],center=true); difference(){ translate([-39,0,28]) scale([1,1,0.88]) rotate([0,90,0]) cylinder(h=2,r=25,center=true,$fn=24); translate([0,0,-72]) cube([300,300,200],center=true); } difference(){ translate([39,0,28]) scale([1,1,0.88]) rotate([0,90,0]) cylinder(h=2,r=25,center=true,$fn=24); translate([0,0,-72]) cube([300,300,200],center=true); } translate([0,0,28]) cube([80,50,1.4],center=true);",
+  "latch": "translate([0,-24.4,25.5]) cube([7,1.2,9],center=true); translate([0,-24.2,20.5]) cube([4,1.6,4],center=true); translate([0,-25,20.5]) rotate([90,0,0]) cylinder(h=0.8,r=1,center=true,$fn=8);",
+  "studs": "translate([-27,-25,6]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([-27,-25,14]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([-27,-25,22]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([-27,25,6]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([-27,25,14]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([-27,25,22]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,-25,6]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,-25,14]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,-25,22]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,25,6]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,25,14]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6); translate([27,25,22]) rotate([90,0,0]) cylinder(h=1.2,r=1.1,center=true,$fn=6);"
+ },
+ "tints": {
+  "body": "#6b4a2a",
+  "base": "#4f361e",
+  "lid": "#74512f",
+  "bands": "#b08d3f",
+  "latch": "#c9a54e",
+  "studs": "#8a6c2c"
+ }
+}

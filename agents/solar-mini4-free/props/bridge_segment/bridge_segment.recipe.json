@@ -1,0 +1,34 @@
+{
+  "kind": "scad",
+  "title": "Wooden Bridge Segment",
+  "units": "cm",
+  "seed": 43,
+  "program": "module plank(w,h,t){ cube([w,h,t], center=true); } module post(x,h){ cube([4,h,6], center=true); } module rail(x,l){ cube([l,8,2], center=true); }",
+  "parts": {
+    "deck": "translate([0,0,0]) plank(140,10,8);",
+    "arch": "difference(){ sphere(r=40, center=true); scale([1,1,0.25]) sphere(r=40, center=true); }",
+    "support_tl": "translate([-60,0,0]) post(60,60);",
+    "support_tr": "translate([60,0,0]) post(60,60);",
+    "support_bl": "translate([-60,0,-20]) post(60,60);",
+    "support_br": "translate([60,0,-20]) post(60,60);",
+    "rail_f_l": "translate([-55,0,0]) rail(-110,5);",
+    "rail_f_r": "translate([55,0,0]) rail(110,5);",
+    "rail_r_l": "translate([-55,0,-20]) rail(-110,5);",
+    "rail_r_r": "translate([55,0,-20]) rail(110,5);",
+    "arch_support_l": "translate([-60,0,10]) cube([12,16,6], center=true);",
+    "arch_support_r": "translate([60,0,10]) cube([12,16,6], center=true);"
+  },
+  "tints": {
+    "deck": "#8a6a43",
+    "support_tl": "#5c4426",
+    "support_tr": "#5c4426",
+    "support_bl": "#5c4426",
+    "support_br": "#5c4426",
+    "rail_f_l": "#5c4426",
+    "rail_f_r": "#5c4426",
+    "rail_r_l": "#5c4426",
+    "rail_r_r": "#5c4426",
+    "arch_support_l": "#5c4426",
+    "arch_support_r": "#5c4426"
+  }
+}

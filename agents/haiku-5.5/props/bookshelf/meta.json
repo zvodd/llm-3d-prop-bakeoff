@@ -1,0 +1,120 @@
+{
+  "prop_id": "bookshelf",
+  "title": "Bookshelf",
+  "ref": "bookshelf-36927007",
+  "units": "cm",
+  "seed": 26,
+  "parts": [
+    "back",
+    "books",
+    "shelves",
+    "sides"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bookshelf.glb",
+      "sha256": "4f2ca04eb5a4bb1ce367c34060d778a1ea15fd8bb2c86ebb21e92b8a79381174"
+    },
+    "stl": {
+      "file": "bookshelf.stl",
+      "sha256": "1834986c97df2f003f263ec4412cdd7d6263ac48768533b1f7095270438d70de"
+    },
+    "preview": {
+      "file": "bookshelf-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40.25,
+        -15,
+        -59.25
+      ],
+      "max": [
+        40.25,
+        15,
+        120
+      ]
+    },
+    "size": [
+      80.5,
+      30,
+      179.25
+    ],
+    "volume_mm3": 63480,
+    "surface_area_mm2": 63568,
+    "triangles": 160,
+    "parts": [
+      {
+        "name": "back",
+        "bbox": {
+          "min": [
+            -40,
+            -14.5,
+            0
+          ],
+          "max": [
+            40,
+            -13.5,
+            120
+          ]
+        },
+        "volume_mm3": 9600,
+        "triangles": 12
+      },
+      {
+        "name": "books",
+        "bbox": {
+          "min": [
+            -35.5,
+            -10,
+            -25
+          ],
+          "max": [
+            -3.5,
+            10,
+            -3
+          ]
+        },
+        "volume_mm3": 11880,
+        "triangles": 76
+      },
+      {
+        "name": "shelves",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            -59.25
+          ],
+          "max": [
+            40,
+            15,
+            59.25
+          ]
+        },
+        "volume_mm3": 24000,
+        "triangles": 48
+      },
+      {
+        "name": "sides",
+        "bbox": {
+          "min": [
+            -40.25,
+            -15,
+            0
+          ],
+          "max": [
+            40.25,
+            15,
+            120
+          ]
+        },
+        "volume_mm3": 18000,
+        "triangles": 24
+      }
+    ],
+    "checksum": "8403d06ca2f1274e8446244723cccbbeb3656d149d5f18a5b6ed8e91f6ffb107"
+  },
+  "seconds": 2.65
+}

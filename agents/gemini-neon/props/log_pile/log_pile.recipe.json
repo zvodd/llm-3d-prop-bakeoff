@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Stacked Firewood Logs",
+  "units": "cm",
+  "seed": 107,
+  "program": "module log_bark(x, y, z, r, len, tilt) { translate([x, y, z]) rotate([90, tilt, 0]) cylinder(h=len, r=r, center=true, $fn=12); }\nmodule log_ends(x, y, z, r, len, tilt) { translate([x, y, z]) rotate([90, tilt, 0]) { translate([0, 0, len/2 + 0.25]) cylinder(h=0.5, r=r*0.86, center=true, $fn=12); translate([0, 0, -len/2 - 0.25]) cylinder(h=0.5, r=r*0.86, center=true, $fn=12); } }\nmodule all_bark() { log_bark(-32, 0.5, 7.2, 7.2, 39, 1); log_bark(-17.2, -1.0, 6.8, 6.8, 41, -1.5); log_bark(-2.5, 1.2, 7.5, 7.5, 38, 0.8); log_bark(12.8, -0.6, 7.0, 7.0, 40, -0.8); log_bark(27.5, 0.8, 6.8, 6.8, 39, 1.2); log_bark(-24.8, -1.2, 19.2, 6.6, 40, -1.0); log_bark(-10.0, 1.5, 19.8, 7.0, 38, 1.5); log_bark(5.2, -0.8, 19.5, 6.8, 41, -0.5); log_bark(20.0, 0.4, 19.0, 6.6, 39, 0.7); log_bark(-17.4, 0.8, 31.0, 6.4, 39, 1.2); log_bark(-2.4, -1.4, 31.6, 6.7, 40, -1.2); log_bark(12.6, 1.0, 31.0, 6.5, 38, 0.5); }\nmodule all_ends() { log_ends(-32, 0.5, 7.2, 7.2, 39, 1); log_ends(-17.2, -1.0, 6.8, 6.8, 41, -1.5); log_ends(-2.5, 1.2, 7.5, 7.5, 38, 0.8); log_ends(12.8, -0.6, 7.0, 7.0, 40, -0.8); log_ends(27.5, 0.8, 6.8, 6.8, 39, 1.2); log_ends(-24.8, -1.2, 19.2, 6.6, 40, -1.0); log_ends(-10.0, 1.5, 19.8, 7.0, 38, 1.5); log_ends(5.2, -0.8, 19.5, 6.8, 41, -0.5); log_ends(20.0, 0.4, 19.0, 6.6, 39, 0.7); log_ends(-17.4, 0.8, 31.0, 6.4, 39, 1.2); log_ends(-2.4, -1.4, 31.6, 6.7, 40, -1.2); log_ends(12.6, 1.0, 31.0, 6.5, 38, 0.5); }\nmodule sleepers() { for (sx = [-26, 26]) translate([sx, 0, 1.5]) cube([6, 34, 3], center=true); }",
+  "parts": {
+    "logs": "all_bark();",
+    "cut_ends": "all_ends();",
+    "skids": "sleepers();"
+  },
+  "tints": {
+    "logs": "#7a5a38",
+    "cut_ends": "#c9a97a",
+    "skids": "#5c4228"
+  }
+}

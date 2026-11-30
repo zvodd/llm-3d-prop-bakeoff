@@ -1,0 +1,6 @@
+{"kind":"scad","title":"Campfire Ring","units":"cm","seed":34,
+ "program":"module ring_stone(a){ rotate([0,0,a]) translate([30,0,4]) scale([1,1,0.7]) sphere(r=6,$fn=10); }",
+ "parts":{"stones":"ring_stone(0); ring_stone(40); ring_stone(80); ring_stone(120); ring_stone(160); ring_stone(200); ring_stone(240); ring_stone(280); ring_stone(320);",
+          "logs":"rotate([0,0,30]) translate([0,0,6]) rotate([0,0,0]) rotate([0,90,0]) cylinder(h=50,r=4,center=true,$fn=10); rotate([0,0,-30]) translate([0,0,6]) rotate([0,90,0]) cylinder(h=50,r=4,center=true,$fn=10);",
+          "flame":"translate([0,0,14]) cylinder(h=16,r1=7,r2=0.5,$fn=12);"},
+ "tints":{"stones":"#6f6f6a","logs":"#5a4029","flame":"#e07030"}}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "stairs",
+  "title": "Wide Stone Steps",
+  "ref": "wide-stone-steps-dcb9dc1a",
+  "units": "cm",
+  "seed": 126,
+  "parts": [
+    "cheek_walls",
+    "risers_and_core",
+    "step_treads"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "stairs.glb",
+      "sha256": "4c1053465a9adabf86b3d7ed647cb9642e98142b7e1247a8d7c59912e7aae53b"
+    },
+    "stl": {
+      "file": "stairs.stl",
+      "sha256": "889332b3b86548cd2f3f1f25c4e844e77fd3d7b5700ae212b69830bba9432e22"
+    },
+    "preview": {
+      "file": "stairs-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -40,
+        0
+      ],
+      "max": [
+        60,
+        40,
+        60
+      ]
+    },
+    "size": [
+      120,
+      80,
+      60
+    ],
+    "volume_mm3": 346800.9388,
+    "surface_area_mm2": 83678.5081,
+    "triangles": 288,
+    "parts": [
+      {
+        "name": "cheek_walls",
+        "bbox": {
+          "min": [
+            -60,
+            -40,
+            0
+          ],
+          "max": [
+            60,
+            40,
+            60
+          ]
+        },
+        "volume_mm3": 66880,
+        "triangles": 80
+      },
+      {
+        "name": "risers_and_core",
+        "bbox": {
+          "min": [
+            -49,
+            -38,
+            0
+          ],
+          "max": [
+            49,
+            38,
+            55
+          ]
+        },
+        "volume_mm3": 240660,
+        "triangles": 68
+      },
+      {
+        "name": "step_treads",
+        "bbox": {
+          "min": [
+            -49.25,
+            -39.75,
+            15
+          ],
+          "max": [
+            49.25,
+            39.75,
+            60
+          ]
+        },
+        "volume_mm3": 39260.9388,
+        "triangles": 140
+      }
+    ],
+    "checksum": "9b78721ba32c21d2fe35d7ec0f88a2cd910b34e465ddc4a8b515f8d462bb38a2"
+  },
+  "seconds": 2.62
+}

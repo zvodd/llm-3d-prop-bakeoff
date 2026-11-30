@@ -1,0 +1,25 @@
+{
+ "kind": "scad",
+ "title": "Campfire Ring",
+ "units": "cm",
+ "seed": 11,
+ "program": "module rock(a,b,c,rx,ry,rz,f){ difference(){ hull(){ translate([0,0,c*0.33]) scale([a,b,c]) rotate([rx,ry,rz]) sphere(r=1,$fn=f); translate([a*0.25,-b*0.2,c*0.2]) scale([a*0.7,b*0.75,c*0.6]) rotate([ry,rz,rx]) sphere(r=1,$fn=5); } translate([0,0,-100]) cube([600,600,200],center=true); } }",
+ "parts": {
+  "stones": "translate([22.46,17.23,0]) rotate([0,0,127.49]) rock(6.87,5.7,5.12,69,13,73,5); translate([10.47,24.82,0]) rotate([0,0,157.13]) rock(7.12,6.37,6.41,20,9,17,7); translate([-21.24,16.51,0]) rotate([0,0,232.14]) rock(8.01,5.94,4.95,25,49,38,5); translate([-26.82,0.65,0]) rotate([0,0,268.61]) rock(6.92,5.1,5.25,77,75,0,7); translate([-7.31,-25.59,0]) rotate([0,0,344.05]) rock(8.16,5.03,6.37,51,2,70,6); translate([7.93,-26.5,0]) rotate([0,0,376.66]) rock(6.71,5.07,4.95,25,15,31,6);",
+  "stones_dark": "translate([27.98,0.6,0]) rotate([0,0,91.23]) rock(7.89,6.41,6.35,67,3,59,5); translate([-8.79,25.27,0]) rotate([0,0,199.17]) rock(6.7,6.31,5.02,27,21,21,6); translate([-21.48,-16.65,0]) rotate([0,0,307.78]) rock(7.16,6.23,5.7,40,23,61,6); translate([21.57,-16.59,0]) rotate([0,0,412.44]) rock(7.49,6.16,4.77,47,37,4,6);",
+  "ash": "translate([0,0,0]) cylinder(h=1.2,r1=22,r2=22,$fn=14);",
+  "logs": "hull(){ translate([18.71,3.3,3.2]) sphere(r=3,$fn=8); translate([-3.1,-2.58,17]) sphere(r=2.6,$fn=8); } hull(){ translate([2.64,18.82,3.2]) sphere(r=3,$fn=8); translate([1.49,-3.74,17]) sphere(r=2.6,$fn=8); } hull(){ translate([-17.08,8.33,3.2]) sphere(r=3,$fn=8); translate([4.02,0.26,17]) sphere(r=2.6,$fn=8); } hull(){ translate([-13.2,-13.67,3.2]) sphere(r=3,$fn=8); translate([0.99,3.91,17]) sphere(r=2.6,$fn=8); } hull(){ translate([8.92,-16.78,3.2]) sphere(r=3,$fn=8); translate([-3.41,2.15,17]) sphere(r=2.6,$fn=8); }",
+  "embers": "translate([6,2,1.6]) scale([2.4,2,1.4]) rotate([54,14,0]) sphere(r=1,$fn=6); translate([-5,6,1.6]) scale([2.4,2,1.4]) rotate([-45,42,0]) sphere(r=1,$fn=6); translate([-3,-7,1.6]) scale([2.4,2,1.4]) rotate([-27,-49,0]) sphere(r=1,$fn=6); translate([8,-6,1.6]) scale([2.4,2,1.4]) rotate([72,-42,0]) sphere(r=1,$fn=6); translate([0,10,1.6]) scale([2.4,2,1.4]) rotate([0,70,0]) sphere(r=1,$fn=6); translate([-10,-1,1.6]) scale([2.4,2,1.4]) rotate([-90,-7,0]) sphere(r=1,$fn=6);",
+  "flame": "translate([0,0,8]) cylinder(h=6,r1=7.5,r2=6.5,$fn=8); translate([0,0,14]) cylinder(h=15.5,r1=6.5,r2=0.3,$fn=8); translate([5,3,7]) rotate([0,14,0]) cylinder(h=13,r1=3.4,r2=0.2,$fn=6); translate([-5,-3,7]) rotate([8,-14,0]) cylinder(h=11,r1=3,r2=0.2,$fn=6); translate([-2,6,7]) rotate([-14,0,0]) cylinder(h=10,r1=2.6,r2=0.2,$fn=6);",
+  "flame_core": "translate([1.5,-5.2,7]) cylinder(h=5,r1=4.6,r2=4.2,$fn=6); translate([1.5,-5.2,12]) cylinder(h=9,r1=4.2,r2=0.2,$fn=6);"
+ },
+ "tints": {
+  "stones": "#6f6f6a",
+  "stones_dark": "#5c5c57",
+  "ash": "#2a2623",
+  "logs": "#5a4029",
+  "embers": "#b8401c",
+  "flame": "#e07030",
+  "flame_core": "#f6c545"
+ }
+}

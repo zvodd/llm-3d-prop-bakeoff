@@ -1,0 +1,138 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-7d1ce111",
+  "units": "cm",
+  "seed": 20,
+  "parts": [
+    "arm",
+    "base",
+    "collar",
+    "column",
+    "lantern"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "4298fda502dd4d1820eea316382ccdb3808c5b43a88dc7291dc452a85e6ef1bf"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "543e3d9a63138b21462ff0d24d047609bd2e240f2c4fd01cc60055af7ef0d6cd"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -7,
+        -7,
+        0
+      ],
+      "max": [
+        12.7,
+        7,
+        178
+      ]
+    },
+    "size": [
+      19.7,
+      14,
+      178
+    ],
+    "volume_mm3": 7126.9372,
+    "surface_area_mm2": 4972.0054,
+    "triangles": 232,
+    "parts": [
+      {
+        "name": "arm",
+        "bbox": {
+          "min": [
+            2.2,
+            0,
+            165.9896
+          ],
+          "max": [
+            9.9075,
+            2.4,
+            178
+          ]
+        },
+        "volume_mm3": 61.9199,
+        "triangles": 24
+      },
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -7,
+            -7,
+            0
+          ],
+          "max": [
+            7,
+            7,
+            13.5
+          ]
+        },
+        "volume_mm3": 1000.8389,
+        "triangles": 92
+      },
+      {
+        "name": "collar",
+        "bbox": {
+          "min": [
+            -4.4,
+            -4.1846,
+            169
+          ],
+          "max": [
+            4.4,
+            4.1846,
+            173.4
+          ]
+        },
+        "volume_mm3": 250.3491,
+        "triangles": 36
+      },
+      {
+        "name": "column",
+        "bbox": {
+          "min": [
+            -3,
+            -2.8532,
+            13
+          ],
+          "max": [
+            3,
+            2.8532,
+            173
+          ]
+        },
+        "volume_mm3": 4232.0538,
+        "triangles": 36
+      },
+      {
+        "name": "lantern",
+        "bbox": {
+          "min": [
+            1.7,
+            -5.5,
+            157.9
+          ],
+          "max": [
+            12.7,
+            5.5,
+            174.2
+          ]
+        },
+        "volume_mm3": 1581.7754,
+        "triangles": 44
+      }
+    ],
+    "checksum": "08c19159a0e55ced652ac184d0757cb48576a2c44965febfbd5e0708a422c9fd"
+  },
+  "seconds": 13.97
+}

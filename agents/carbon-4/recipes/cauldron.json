@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Iron Cauldron",
+  "units": "cm",
+  "seed": 118,
+  "program": "module cauldron_leg(a) { rotate([0, 0, a]) hull() { translate([15, 0, 9]) sphere(r=3.2, $fn=10); translate([18.5, 0, 1.5]) cylinder(h=3, r=2.4, center=true, $fn=10); } } module bail_handle() { union() { for (sx = [-1, 1]) { translate([sx*22.2, 0, 34]) cube([4, 4, 4.5], center=true); hull() { translate([sx*22.2, 0, 35]) sphere(r=1.2, $fn=8); translate([sx*18, 8, 43]) sphere(r=1.1, $fn=8); } } hull() { translate([-18, 8, 43]) sphere(r=1.1, $fn=8); translate([-8, 12, 48]) sphere(r=1.2, $fn=8); } hull() { translate([-8, 12, 48]) sphere(r=1.2, $fn=8); translate([8, 12, 48]) sphere(r=1.2, $fn=8); } hull() { translate([8, 12, 48]) sphere(r=1.2, $fn=8); translate([18, 8, 43]) sphere(r=1.1, $fn=8); } } }",
+  "parts": {
+    "pot": "difference() { union() { translate([0, 0, 22]) scale([1, 1, 0.78]) sphere(r=24, $fn=24); translate([0, 0, 31.5]) cylinder(h=4.5, r1=21.5, r2=19.2, $fn=24); } translate([0, 0, 24]) scale([1, 1, 0.78]) sphere(r=20.8, $fn=24); translate([0, 0, 34]) cylinder(h=18, r=26, $fn=24); }",
+    "rim_and_legs": "union() { difference() { translate([0, 0, 35.5]) cylinder(h=3.8, r1=19.8, r2=22.8, $fn=24); translate([0, 0, 34]) cylinder(h=6, r=18.2, $fn=24); } for (a = [30, 150, 270]) cauldron_leg(a); }",
+    "handle": "bail_handle();"
+  },
+  "tints": {
+    "pot": "#3a3a3a",
+    "rim_and_legs": "#2d2d2d",
+    "handle": "#4c4c4c"
+  }
+}

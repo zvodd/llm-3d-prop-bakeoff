@@ -1,0 +1,84 @@
+{
+  "prop_id": "log_pile",
+  "title": "Stacked Firewood Logs",
+  "ref": "stacked-firewood-logs-bc6d6c35",
+  "units": "cm",
+  "seed": 71,
+  "parts": [
+    "ends",
+    "logs"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "log_pile.glb",
+      "sha256": "f763db6a2548b8d3f4d6d634e9b17219010eb93c60b171bbf39fcf88a8858462"
+    },
+    "stl": {
+      "file": "log_pile.stl",
+      "sha256": "c34165cdb37fbcb7f56148a6b60e1ba42e499f0155edca1385a7d26527c65a9d"
+    },
+    "preview": {
+      "file": "log_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -41.5,
+        -19.8,
+        0.3
+      ],
+      "max": [
+        41.5,
+        19.8,
+        40.5
+      ]
+    },
+    "size": [
+      83,
+      39.6,
+      40.2
+    ],
+    "volume_mm3": 72316.0115,
+    "surface_area_mm2": 28188.9115,
+    "triangles": 1958,
+    "parts": [
+      {
+        "name": "ends",
+        "bbox": {
+          "min": [
+            -41.5,
+            -19.5,
+            0.6
+          ],
+          "max": [
+            41.5,
+            19.5,
+            40.2
+          ]
+        },
+        "volume_mm3": 3802.7683,
+        "triangles": 1344
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -40,
+            -19.8,
+            0.3
+          ],
+          "max": [
+            41.4,
+            19.8,
+            40.5
+          ]
+        },
+        "volume_mm3": 68513.2432,
+        "triangles": 614
+      }
+    ],
+    "checksum": "fc4232eff5c5dc4ecf15abd3f44f6e2f7eaf163b8be97873eabda535eb396aa8"
+  },
+  "seconds": 3.27
+}

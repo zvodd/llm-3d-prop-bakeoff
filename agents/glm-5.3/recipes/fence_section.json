@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Wooden Fence Section","units":"cm","seed":18,
+ "program":"module posts(){ for(x=[-55,55]) translate([x,0,30]) cube([10,10,60],center=true); } module rails(){ for(z=[18,34,50]) translate([0,0,z]) cube([104,8,13],center=true); } module caps(){ for(x=[-55,55]) translate([x,0,60.8]) cube([11,11,1.6],center=true); }",
+ "parts":{"posts":"posts();","rails":"rails();","caps":"caps();"},
+ "tints":{"posts":"#9a7b52","rails":"#8d6f49","caps":"#a8865a"}}

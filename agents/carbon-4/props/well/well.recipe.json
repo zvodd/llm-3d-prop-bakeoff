@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Well",
+  "units": "cm",
+  "seed": 120,
+  "program": "module stone_course(z, n, r_mid, rot_off, h) { for (a = [0 : n-1]) rotate([0, 0, a * (360/n) + rot_off]) translate([r_mid, 0, z]) cube([11.5, 16.5, h], center=true); }",
+  "parts": {
+    "stone_wall": "union() { difference() { cylinder(h=35, r1=43, r2=41, $fn=16); translate([0, 0, 3]) cylinder(h=36, r=31, $fn=16); } stone_course(5, 14, 37.5, 0, 8); stone_course(14, 14, 37.0, 12.8, 8); stone_course(23, 14, 36.6, 0, 8); stone_course(32, 14, 36.2, 12.8, 7.5); difference() { translate([0, 0, 36]) cylinder(h=5, r=44, $fn=16); translate([0, 0, 34]) cylinder(h=9, r=29.5, $fn=16); } }",
+    "shaft_interior": "translate([0, 0, 2]) cylinder(h=8, r=31.2, $fn=16);",
+    "wood_frame": "union() { for (sx = [-1, 1]) { translate([sx * 35, 0, 62]) cube([7, 7, 52], center=true); hull() { translate([sx * 35, 0, 74]) cube([5, 5, 4], center=true); translate([sx * 22, 0, 86]) cube([5, 5, 4], center=true); } } translate([0, 0, 86.5]) cube([86, 8, 7], center=true); translate([0, 0, 73]) rotate([0, 90, 0]) cylinder(h=64, r=4.2, center=true, $fn=12); }",
+    "winch_and_crank": "union() { translate([0, 0, 73]) rotate([0, 90, 0]) cylinder(h=18, r=5.8, center=true, $fn=14); translate([41, 0, 73]) cube([3, 3, 14], center=true); translate([44, 0, 67]) rotate([0, 90, 0]) cylinder(h=7, r=1.6, center=true, $fn=10); translate([0, 0, 56]) cylinder(h=34, r=1.1, center=true, $fn=8); }"
+  },
+  "tints": {
+    "stone_wall": "#8a8a84",
+    "shaft_interior": "#1c2226",
+    "wood_frame": "#6b4a2a",
+    "winch_and_crank": "#4a3826"
+  }
+}

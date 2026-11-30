@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 16,
+  "program": "",
+  "parts": {
+    "case": "for(x=[-38,38]) translate([x,0,60]) cube([4,30,120],center=true); translate([0,14,60]) cube([76,2,120],center=true);",
+    "shelves": "for(z=[3,40,78,117]) translate([0,0,z]) cube([76,30,4],center=true);",
+    "books": "for(p=[[-29,6,23],[-22,7,27],[-14,8,22],[-5,9,29],[4,7,25],[12,8,27],[21,9,21],[30,7,26]]) translate([p[0],0,42+p[2]/2]) cube([p[1],18,p[2]],center=true);"
+  },
+  "tints": {
+    "case": "#6f4f2f",
+    "shelves": "#6f4f2f",
+    "books": "#9c3b3b"
+  }
+}

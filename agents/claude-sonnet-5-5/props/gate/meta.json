@@ -1,0 +1,120 @@
+{
+  "prop_id": "gate",
+  "title": "Wooden Gate",
+  "ref": "wooden-gate-c175259e",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "brace",
+    "frame",
+    "hinges",
+    "slats"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "gate.glb",
+      "sha256": "33e21f7b64db68b49808d73fe54cfb78fae0c8ef4584b204f18dde210cd34fbb"
+    },
+    "stl": {
+      "file": "gate.stl",
+      "sha256": "4e821d45d360d2e7d9db574e7190ba3c5b4d5fa2b1194bcd83460203dfb024de"
+    },
+    "preview": {
+      "file": "gate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -54,
+        -4,
+        0
+      ],
+      "max": [
+        50,
+        6,
+        70
+      ]
+    },
+    "size": [
+      104,
+      10,
+      70
+    ],
+    "volume_mm3": 33896.0005,
+    "surface_area_mm2": 21546.0002,
+    "triangles": 184,
+    "parts": [
+      {
+        "name": "brace",
+        "bbox": {
+          "min": [
+            -43.7272,
+            -2,
+            6.3839
+          ],
+          "max": [
+            43.7272,
+            2,
+            63.6161
+          ]
+        },
+        "volume_mm3": 2000.0005,
+        "triangles": 12
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -50,
+            -4,
+            0
+          ],
+          "max": [
+            50,
+            4,
+            70
+          ]
+        },
+        "volume_mm3": 17984,
+        "triangles": 64
+      },
+      {
+        "name": "hinges",
+        "bbox": {
+          "min": [
+            -54,
+            4,
+            12
+          ],
+          "max": [
+            -42,
+            6,
+            58
+          ]
+        },
+        "volume_mm3": 192,
+        "triangles": 24
+      },
+      {
+        "name": "slats",
+        "bbox": {
+          "min": [
+            -39.5,
+            -2.5,
+            7
+          ],
+          "max": [
+            39.5,
+            2.5,
+            63
+          ]
+        },
+        "volume_mm3": 13720,
+        "triangles": 84
+      }
+    ],
+    "checksum": "0ace1103e4d3ae70fc3736a98fb6cf564ea0cea2ecf93ab92d2f34ac8078f5d7"
+  },
+  "seconds": 2.71
+}

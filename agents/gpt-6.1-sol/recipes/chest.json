@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Treasure Chest",
+  "units": "cm",
+  "seed": 28,
+  "program": "module lid(){intersection(){translate([0,0,33])rotate([0,90,0])cylinder(h=80,r=25,center=true,$fn=24);translate([0,0,41.5])cube([82,52,17],center=true);}} module band(){difference(){intersection(){translate([0,0,33])rotate([0,90,0])cylinder(h=4,r=25.7,center=true,$fn=24);translate([0,0,42])cube([5,54,18],center=true);}translate([0,0,33])rotate([0,90,0])cylinder(h=6,r=24.5,center=true,$fn=24);}}",
+  "parts": {
+    "box_body": "translate([0,0,16.5])cube([80,50,33],center=true);",
+    "domed_lid": "lid();",
+    "metal_bands": "for(x=[-30,30]){translate([x,0,0])band();for(y=[-25,25])translate([x,y,16.5])cube([5,1,33],center=true);}",
+    "latch": "translate([0,-26,31])cube([8,2,14],center=true);translate([0,-27,27])rotate([90,0,0])cylinder(h=1.5,r=3,$fn=12);",
+    "hinges": "for(x=[-24,24])translate([x,25.5,33])rotate([0,90,0])cylinder(h=10,r=2,center=true,$fn=12);"
+  },
+  "tints": {
+    "box_body": "#6b4a2a",
+    "domed_lid": "#815c35",
+    "metal_bands": "#b08d3f",
+    "latch": "#c5a24e",
+    "hinges": "#b08d3f"
+  }
+}

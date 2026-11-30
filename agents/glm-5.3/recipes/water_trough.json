@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Water Trough","units":"cm","seed":29,
+ "program":"module outer(){ translate([0,0,15]) cube([100,40,30],center=true); } module cavity(){ translate([0,0,17.5]) cube([86,28,26],center=true); } module wallx(){ difference(){ outer(); cavity(); } } module battens(){ for(x=[-42,-28,-14,0,14,28,42]) { translate([x,20.2,15]) cube([5,1.2,30],center=true); translate([x,-20.2,15]) cube([5,1.2,30],center=true); } for(y=[-12,0,12]) { translate([50.2,y,15]) cube([1.2,5,30],center=true); translate([-50.2,y,15]) cube([1.2,5,30],center=true); } } module water(){ translate([0,0,7]) cube([84,26,10],center=true); } module feet(){ for(x=[-46,46]) translate([x,0,1]) cube([8,40,2],center=true); }",
+ "parts":{"walls":"wallx();","battens":"battens();","water":"water();","feet":"feet();"},
+ "tints":{"walls":"#7a5a38","battens":"#6b4c28","water":"#3f7fa0","feet":"#5c4426"}}

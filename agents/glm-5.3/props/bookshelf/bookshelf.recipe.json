@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Bookshelf","units":"cm","seed":26,
+ "program":"module sides(){ for(x=[-38.5,38.5]) translate([x,0,60]) cube([3,30,120],center=true); } module shelves(){ for(z=[3,40,77]) translate([0,0,z]) cube([74,30,3],center=true); translate([0,0,114]) cube([80,30,3],center=true); } module back(){ translate([0,-14.5,60]) cube([74,2,114],center=true); } module books(z){ translate([0,0,z+10]) for(i=[0:8]) translate([-30+i*7.4,0,0]) cube([6.2,20,19+((i*7)%9)],center=true); }",
+ "parts":{"sides":"sides();","shelves":"shelves();","back":"back();","books_a":"books(3);","books_b":"translate([2,0,0]) books(77);"},
+ "tints":{"sides":"#6f4f2f","shelves":"#7a5834","back":"#63462a","books_a":"#9c3b3b","books_b":"#3e5f8a"}}

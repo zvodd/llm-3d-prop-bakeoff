@@ -1,0 +1,84 @@
+{
+  "prop_id": "pine_tree",
+  "title": "Pine Tree",
+  "ref": "pine-tree-4264cd85",
+  "units": "cm",
+  "seed": 15,
+  "parts": [
+    "foliage",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "pine_tree.glb",
+      "sha256": "18194fd360ccec2bbef6762eb0e57cda1885902536d76e07ffa47ee673fa43e6"
+    },
+    "stl": {
+      "file": "pine_tree.stl",
+      "sha256": "59152f2a9a62f3fef9adfa2d6d7049abe1bd85bebdd94185869dfb3a0efbb8c6"
+    },
+    "preview": {
+      "file": "pine_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -15.0351,
+        -15.7569,
+        0
+      ],
+      "max": [
+        16,
+        15.7569,
+        122
+      ]
+    },
+    "size": [
+      31.0351,
+      31.5138,
+      122
+    ],
+    "volume_mm3": 23249.9579,
+    "surface_area_mm2": 8124.0885,
+    "triangles": 148,
+    "parts": [
+      {
+        "name": "foliage",
+        "bbox": {
+          "min": [
+            -15.0351,
+            -15.7569,
+            42
+          ],
+          "max": [
+            16,
+            15.7569,
+            122
+          ]
+        },
+        "volume_mm3": 18461.958,
+        "triangles": 104
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -4.5,
+            -4.5,
+            0
+          ],
+          "max": [
+            4.5,
+            4.5,
+            112
+          ]
+        },
+        "volume_mm3": 4787.9999,
+        "triangles": 44
+      }
+    ],
+    "checksum": "5c9254e4dd13f26c518040da656df0ca1ef71c2a9238d4b04e39284de8a6ef90"
+  },
+  "seconds": 7.58
+}

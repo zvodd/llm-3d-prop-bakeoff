@@ -1,0 +1,210 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-4dc79420",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "bucket",
+    "cap",
+    "crossbeam",
+    "mortar",
+    "opening",
+    "posts",
+    "rope",
+    "stones",
+    "stones_dark"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "369c2aa6a6029c1a5eb7ad48eb1db84def827952be5ccefe51669cf6a9e21a0f"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "e863bd0bf6deb87d752cbec2fe93fcdede02dcf5d1bc66bf911cd8bb23c4cfbf"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -45,
+        -39.8969,
+        0
+      ],
+      "max": [
+        45,
+        39.8969,
+        90
+      ]
+    },
+    "size": [
+      90,
+      79.7939,
+      90
+    ],
+    "volume_mm3": 161261.2252,
+    "surface_area_mm2": 77482.1845,
+    "triangles": 1660,
+    "parts": [
+      {
+        "name": "bucket",
+        "bbox": {
+          "min": [
+            -5,
+            -1.7553,
+            43
+          ],
+          "max": [
+            5,
+            7.7553,
+            51
+          ]
+        },
+        "volume_mm3": 478.0653,
+        "triangles": 36
+      },
+      {
+        "name": "cap",
+        "bbox": {
+          "min": [
+            -39.8969,
+            -39.8969,
+            40
+          ],
+          "max": [
+            39.8969,
+            39.8969,
+            43
+          ]
+        },
+        "volume_mm3": 7691.1789,
+        "triangles": 240
+      },
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -45,
+            -3.5,
+            63.4
+          ],
+          "max": [
+            45,
+            3.5,
+            90
+          ]
+        },
+        "volume_mm3": 5329.6369,
+        "triangles": 48
+      },
+      {
+        "name": "mortar",
+        "bbox": {
+          "min": [
+            -36,
+            -36,
+            0
+          ],
+          "max": [
+            36,
+            36,
+            39.5
+          ]
+        },
+        "volume_mm3": 66216.6575,
+        "triangles": 192
+      },
+      {
+        "name": "opening",
+        "bbox": {
+          "min": [
+            -27.6,
+            -27.6,
+            30
+          ],
+          "max": [
+            27.6,
+            27.6,
+            31
+          ]
+        },
+        "volume_mm3": 2365.8961,
+        "triangles": 92
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -45,
+            -3,
+            0
+          ],
+          "max": [
+            45,
+            3,
+            84
+          ]
+        },
+        "volume_mm3": 6611,
+        "triangles": 72
+      },
+      {
+        "name": "rope",
+        "bbox": {
+          "min": [
+            -7,
+            -3.2336,
+            49.567
+          ],
+          "max": [
+            7,
+            3.5196,
+            69.4
+          ]
+        },
+        "volume_mm3": 494.1887,
+        "triangles": 164
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -38.3445,
+            -39.4071,
+            0.2
+          ],
+          "max": [
+            38.8275,
+            39.4071,
+            39.4
+          ]
+        },
+        "volume_mm3": 42008.392,
+        "triangles": 488
+      },
+      {
+        "name": "stones_dark",
+        "bbox": {
+          "min": [
+            -39.4071,
+            -38.8275,
+            0.2
+          ],
+          "max": [
+            39.4071,
+            38.3445,
+            39.4
+          ]
+        },
+        "volume_mm3": 30066.2097,
+        "triangles": 328
+      }
+    ],
+    "checksum": "24da8f7353e43a44d7e32e8570c1e43bce7d4d425253713217d1ccdd2608a10d"
+  },
+  "seconds": 4.83
+}

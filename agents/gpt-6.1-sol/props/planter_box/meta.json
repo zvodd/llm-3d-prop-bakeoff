@@ -1,0 +1,156 @@
+{
+  "prop_id": "planter_box",
+  "title": "Flower Planter Box",
+  "ref": "flower-planter-box-f5281bb9",
+  "units": "cm",
+  "seed": 33,
+  "parts": [
+    "cream_petals",
+    "flower_centers",
+    "green_stems",
+    "pink_petals",
+    "soil",
+    "wooden_box"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "planter_box.glb",
+      "sha256": "8ec452d576350d2e2b317d3882e50f603713aa56d92162115be54ade1e77d1a3"
+    },
+    "stl": {
+      "file": "planter_box.stl",
+      "sha256": "9d03df089aef65a5049996d0476c0541359d5f01290d3797c7b25557cd39d158"
+    },
+    "preview": {
+      "file": "planter_box-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15,
+        0
+      ],
+      "max": [
+        40,
+        15,
+        40.2553
+      ]
+    },
+    "size": [
+      80,
+      30,
+      40.2553
+    ],
+    "volume_mm3": 27715.1943,
+    "surface_area_mm2": 19952.4895,
+    "triangles": 2568,
+    "parts": [
+      {
+        "name": "cream_petals",
+        "bbox": {
+          "min": [
+            -13.8291,
+            -1.9021,
+            29.7447
+          ],
+          "max": [
+            32.4021,
+            1.9021,
+            40.2553
+          ]
+        },
+        "volume_mm3": 286.7437,
+        "triangles": 900
+      },
+      {
+        "name": "flower_centers",
+        "bbox": {
+          "min": [
+            -28.6,
+            -2.5,
+            30.4783
+          ],
+          "max": [
+            28.6,
+            -1.5,
+            36.5217
+          ]
+        },
+        "volume_mm3": 30.0946,
+        "triangles": 144
+      },
+      {
+        "name": "green_stems",
+        "bbox": {
+          "min": [
+            -27.5856,
+            -1.0809,
+            19
+          ],
+          "max": [
+            33.6955,
+            1.0809,
+            35
+          ]
+        },
+        "volume_mm3": 151.6122,
+        "triangles": 400
+      },
+      {
+        "name": "pink_petals",
+        "bbox": {
+          "min": [
+            -31.8291,
+            -1.9021,
+            26.7447
+          ],
+          "max": [
+            14.4021,
+            1.9021,
+            37.2553
+          ]
+        },
+        "volume_mm3": 286.7437,
+        "triangles": 900
+      },
+      {
+        "name": "soil",
+        "bbox": {
+          "min": [
+            -36,
+            -10.5,
+            16.5
+          ],
+          "max": [
+            36,
+            10.5,
+            19.5
+          ]
+        },
+        "volume_mm3": 4536,
+        "triangles": 12
+      },
+      {
+        "name": "wooden_box",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            0
+          ],
+          "max": [
+            40,
+            15,
+            23
+          ]
+        },
+        "volume_mm3": 22424,
+        "triangles": 212
+      }
+    ],
+    "checksum": "fa038e2db082d63cd8c4ff1c0f9c341662199aff803658cd24279cbfb3bbd6de"
+  },
+  "seconds": 4.16
+}

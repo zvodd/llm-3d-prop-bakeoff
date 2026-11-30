@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 123,
+  "program": "module awning_stripe(x, w) { translate([x, 2, 111]) union() { rotate([14, 0, 0]) cube([w, 72, 2.4], center=true); translate([0, 35.2, -12.5]) cube([w, 2.2, 7.5], center=true); translate([0, -34.5, 5.2]) cube([w, 2.2, 5.5], center=true); } }",
+  "parts": {
+    "posts_and_frame": "union() { for (sx = [-1, 1]) { translate([sx * 62, 24, 51]) cube([6, 6, 102], center=true); translate([sx * 62, -24, 59]) cube([6, 6, 118], center=true); hull() { translate([sx * 62, 24, 101]) cube([5, 5, 3], center=true); translate([sx * 62, -24, 117]) cube([5, 5, 3], center=true); } } translate([0, 24, 99]) cube([124, 5, 5], center=true); translate([0, -24, 115]) cube([124, 5, 5], center=true); for (sx = [-1, 1]) hull() { translate([sx * 62, 24, 84]) sphere(r=2, $fn=6); translate([sx * 48, 24, 99]) sphere(r=2, $fn=6); } }",
+    "counter": "union() { for (i = [-2 : 2]) translate([0, i * 11, 52]) cube([132, 10.2, 4], center=true); for (z = [12, 25, 38]) translate([0, 23, z]) cube([120, 2.5, 11.5], center=true); for (sx = [-1, 1]) for (z = [15, 34]) translate([sx * 62, 0, z]) cube([2.5, 46, 16], center=true); translate([0, 0, 18]) cube([120, 44, 2.5], center=true); }",
+    "awning_red": "union() { awning_stripe(-60, 20); awning_stripe(-20, 20); awning_stripe(20, 20); awning_stripe(60, 20); }",
+    "awning_cream": "union() { awning_stripe(-40, 20.2); awning_stripe(0, 20.2); awning_stripe(40, 20.2); }"
+  },
+  "tints": {
+    "posts_and_frame": "#5c4426",
+    "counter": "#8f6f47",
+    "awning_red": "#c34f4f",
+    "awning_cream": "#dfd3be"
+  }
+}

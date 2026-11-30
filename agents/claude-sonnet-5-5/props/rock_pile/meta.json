@@ -1,0 +1,66 @@
+{
+  "prop_id": "rock_pile",
+  "title": "Scattered Rocks",
+  "ref": "scattered-rocks-7aca88b9",
+  "units": "cm",
+  "seed": 5,
+  "parts": [
+    "rocks"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "rock_pile.glb",
+      "sha256": "cff4ca21562e696815dc0784d9d7957946355caffcc3d325be6e8dd6c8997d7c"
+    },
+    "stl": {
+      "file": "rock_pile.stl",
+      "sha256": "b899123870ab9539bd71a95086986ae367b16475415de4375c33f55315b5978e"
+    },
+    "preview": {
+      "file": "rock_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -39.5339,
+        -42.8284,
+        0
+      ],
+      "max": [
+        41.2114,
+        26.4581,
+        24
+      ]
+    },
+    "size": [
+      80.7454,
+      69.2866,
+      24
+    ],
+    "volume_mm3": 46259.5737,
+    "surface_area_mm2": 11344.5764,
+    "triangles": 260,
+    "parts": [
+      {
+        "name": "rocks",
+        "bbox": {
+          "min": [
+            -39.5339,
+            -42.8284,
+            0
+          ],
+          "max": [
+            41.2114,
+            26.4581,
+            24
+          ]
+        },
+        "volume_mm3": 46259.5737,
+        "triangles": 260
+      }
+    ],
+    "checksum": "4af41838ed37565c89cb9e3afe2f5ca57161bbd11f319167cece00601c568827"
+  },
+  "seconds": 1.94
+}

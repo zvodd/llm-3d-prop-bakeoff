@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Large Boulder",
+  "units": "cm",
+  "seed": 31,
+  "program": "module mass(){ hull(){ translate([-24,-3,30]) rotate([0,0,12]) cube([44,44,68],center=true); translate([24,5,29]) rotate([5,0,-16]) cube([40,34,64],center=true); translate([0,-21,28]) rotate([10,0,0]) cube([50,28,62],center=true); translate([2,18,29]) rotate([-5,9,6]) cube([46,34,62],center=true); translate([0,0,32]) rotate([0,18,38]) cube([36,30,68],center=true); } }",
+  "parts": {
+    "rock": "difference(){ mass(); translate([0,0,-90]) cube([500,500,180],center=true); }",
+    "facet": "translate([9,-6,48]) rotate([0,20,10]) cube([28,24,26],center=true);"
+  },
+  "tints": {
+    "rock": "#7d7d78",
+    "facet": "#8b8b85"
+  }
+}

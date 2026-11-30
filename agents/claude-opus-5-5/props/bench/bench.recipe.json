@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Park Bench",
+ "units": "cm",
+ "seed": 7,
+ "program": "module endframe(x){ translate([x,0,0]){ translate([0,-14,11]) cube([4,4,22],center=true); translate([0,12,11]) cube([4,4,22],center=true); translate([0,-1,22]) cube([4,34,3],center=true); hull(){ translate([0,15,20]) cube([4,4,1],center=true); translate([0,19,48]) cube([4,3,2],center=true);} translate([0,-14,34]) cube([4,4,2],center=true); translate([0,-14,28]) cube([4,4,12],center=true);} }",
+ "parts": {
+  "frame": "endframe(-46); endframe(46);",
+  "seat": "for(y=[-14:7:12]) translate([0,y,24.5]) cube([100,6,2.5],center=true);",
+  "back": "for(i=[0:2]) translate([0,17+i*0.6,30+i*7]) rotate([-8,0,0]) cube([100,2.5,5.5],center=true);"
+ },
+ "tints": {
+  "frame": "#3f3f3f",
+  "seat": "#8a6a43",
+  "back": "#8a6a43"
+ }
+}

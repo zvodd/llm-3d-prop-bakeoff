@@ -1,0 +1,21 @@
+{
+ "kind": "scad",
+ "title": "Stone Well",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "wall": "difference(){ cylinder(r=40,h=45,$fn=28); translate([0,0,-1]) cylinder(r=28,h=48,$fn=28);} for(a=[0:30:330]) rotate([0,0,a]) translate([34,0,47]) cube([12,10,4],center=true);",
+  "water": "translate([0,0,18]) cylinder(r=28.5,h=2,$fn=28);",
+  "posts": "for(x=[-36,36]) translate([x,0,67]) cube([6,6,44],center=true);",
+  "beam": "translate([0,0,87]) cube([84,6,6],center=true); translate([0,0,70]) rotate([0,90,0]) cylinder(r=2,h=72,center=true,$fn=8);",
+  "roof": "for(s=[-1,1]) translate([0,s*9,86]) rotate([s*-30,0,0]) cube([90,2,22],center=true);"
+ },
+ "tints": {
+  "wall": "#8a8a84",
+  "water": "#101418",
+  "posts": "#6b4a2a",
+  "beam": "#5c3e22",
+  "roof": "#6b4a2a"
+ }
+}

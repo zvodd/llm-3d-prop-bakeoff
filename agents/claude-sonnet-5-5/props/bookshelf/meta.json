@@ -1,0 +1,84 @@
+{
+  "prop_id": "bookshelf",
+  "title": "Bookshelf",
+  "ref": "bookshelf-c17b37e2",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "books",
+    "frame"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bookshelf.glb",
+      "sha256": "1d82b9772434be3367cb7a5b99d402e8807724ef53edd661099729dbda713f76"
+    },
+    "stl": {
+      "file": "bookshelf.stl",
+      "sha256": "652adb0b393c942b1f1c726aa42842d31eefeb1982e0551eaf28a867a0ec9857"
+    },
+    "preview": {
+      "file": "bookshelf-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15,
+        0
+      ],
+      "max": [
+        40,
+        15,
+        120
+      ]
+    },
+    "size": [
+      80,
+      30,
+      120
+    ],
+    "volume_mm3": 108776,
+    "surface_area_mm2": 65644,
+    "triangles": 244,
+    "parts": [
+      {
+        "name": "books",
+        "bbox": {
+          "min": [
+            -32.5,
+            -10,
+            42
+          ],
+          "max": [
+            32.5,
+            10,
+            74
+          ]
+        },
+        "volume_mm3": 30440,
+        "triangles": 120
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            0
+          ],
+          "max": [
+            40,
+            15,
+            120
+          ]
+        },
+        "volume_mm3": 78336,
+        "triangles": 124
+      }
+    ],
+    "checksum": "062108ce37e71f3c2f97c6ac35f6586c1ddd8338d5f8db4bb57d07adc75b2cc1"
+  },
+  "seconds": 2.29
+}

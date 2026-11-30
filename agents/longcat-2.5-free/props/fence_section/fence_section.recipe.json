@@ -1,0 +1,10 @@
+{"kind":"scad","title":"Wooden Fence Section","units":"cm","seed":11,
+ "program":"",
+ "parts":{
+   "post_left":"translate([-57,0,30]) cube([6,6,60],center=true);",
+   "post_right":"translate([57,0,30]) cube([6,6,60],center=true);",
+   "rail_top":"translate([0,0,46]) cube([120,4,5],center=true);",
+   "rail_mid":"translate([0,0,30]) cube([120,4,5],center=true);",
+   "rail_bottom":"translate([0,0,14]) cube([120,4,5],center=true);"
+ },
+ "tints":{"post_left":"#9a7b52","post_right":"#9a7b52","rail_top":"#8a6a43","rail_mid":"#8a6a43","rail_bottom":"#8a6a43"}}

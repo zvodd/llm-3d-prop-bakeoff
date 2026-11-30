@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Wooden Fence Section",
+  "units": "cm",
+  "seed": 18,
+  "program": "module rail(z){ translate([0,0,z]) cube([120,4,8],center=true); }",
+  "parts": {
+    "posts": "translate([-54,0,0]) cube([8,10,60],center=true); translate([54,0,0]) cube([8,10,60],center=true);",
+    "rails": "rail(-18); rail(0); rail(18);"
+  },
+  "tints": {
+    "posts": "#8a6b45",
+    "rails": "#9a7b52"
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "kind": "scad",
+ "title": "Flower Planter Box",
+ "units": "cm",
+ "seed": 11,
+ "program": "module flower(){ for(a=[0:72:359]) rotate([0,0,a]) translate([2.3,0,0]) scale([1.5,1.05,0.45]) sphere(r=1.3,$fn=8); }",
+ "parts": {
+  "planks": "translate([0,-13.5,7.8]) cube([76,2,9.6],center=true); translate([0,-13.5,17.8]) cube([76,2,9.6],center=true); translate([0,13.5,7.8]) cube([76,2,9.6],center=true); translate([0,13.5,17.8]) cube([76,2,9.6],center=true); translate([-38,0,12.8]) cube([2,25,19.6],center=true); translate([38,0,12.8]) cube([2,25,19.6],center=true);",
+  "trim": "translate([-38.5,-13.5,12.5]) cube([3,3,22],center=true); translate([-38.5,13.5,12.5]) cube([3,3,22],center=true); translate([38.5,-13.5,12.5]) cube([3,3,22],center=true); translate([38.5,13.5,12.5]) cube([3,3,22],center=true); translate([0,-13.25,23.75]) cube([80,3.5,1.5],center=true); translate([0,13.25,23.75]) cube([80,3.5,1.5],center=true); translate([-38.25,0,23.75]) cube([3.5,23,1.5],center=true); translate([38.25,0,23.75]) cube([3.5,23,1.5],center=true); translate([-30,0,1.5]) cube([5,28,3],center=true); translate([30,0,1.5]) cube([5,28,3],center=true);",
+  "bottom": "translate([0,0,3.5]) cube([76,26,2],center=true);",
+  "soil": "translate([0,0,12.5]) cube([74.5,25.5,16],center=true); translate([-22,-5,20.3]) scale([5,4,1.2]) rotate([0,0,-22]) sphere(r=1,$fn=7); translate([8,6,20.3]) scale([5,4,1.2]) rotate([0,0,8]) sphere(r=1,$fn=7); translate([24,-6,20.3]) scale([5,4,1.2]) rotate([0,0,24]) sphere(r=1,$fn=7); translate([-8,7,20.3]) scale([5,4,1.2]) rotate([0,0,-8]) sphere(r=1,$fn=7);",
+  "stems": "hull(){translate([-30,3,20.5]) sphere(r=0.6,$fn=6); translate([-28.5,3,34]) sphere(r=0.5,$fn=6);} hull(){translate([-15,-4,20.5]) sphere(r=0.6,$fn=6); translate([-16.41,-3.49,37]) sphere(r=0.5,$fn=6);} hull(){translate([0,2,20.5]) sphere(r=0.6,$fn=6); translate([1.15,1.04,33]) sphere(r=0.5,$fn=6);} hull(){translate([15,-3,20.5]) sphere(r=0.6,$fn=6); translate([15.26,-1.52,36.5]) sphere(r=0.5,$fn=6);} hull(){translate([30,4,20.5]) sphere(r=0.6,$fn=6); translate([29.25,2.7,34.5]) sphere(r=0.5,$fn=6);}",
+  "leaves": "translate([-28.4,3,26.2]) rotate([0,-35,0]) scale([2.6,1.1,0.4]) sphere(r=1,$fn=8); translate([-31.4,3.5,28.8]) rotate([0,35,20]) scale([2.2,1,0.4]) sphere(r=1,$fn=8); translate([-13.4,-4,27.4]) rotate([0,-35,120]) scale([2.6,1.1,0.4]) sphere(r=1,$fn=8); translate([-16.4,-3.5,30.6]) rotate([0,35,140]) scale([2.2,1,0.4]) sphere(r=1,$fn=8); translate([1.6,2,25.8]) rotate([0,-35,240]) scale([2.6,1.1,0.4]) sphere(r=1,$fn=8); translate([-1.4,2.5,28.2]) rotate([0,35,260]) scale([2.2,1,0.4]) sphere(r=1,$fn=8); translate([16.6,-3,27.2]) rotate([0,-35,60]) scale([2.6,1.1,0.4]) sphere(r=1,$fn=8); translate([13.6,-2.5,30.3]) rotate([0,35,80]) scale([2.2,1,0.4]) sphere(r=1,$fn=8); translate([31.6,4,26.4]) rotate([0,-35,180]) scale([2.6,1.1,0.4]) sphere(r=1,$fn=8); translate([28.6,4.5,29.1]) rotate([0,35,200]) scale([2.2,1,0.4]) sphere(r=1,$fn=8);",
+  "flowers": "translate([-28.5,3,34]) rotate([0,-12,0]) flower(); translate([-16.41,-3.49,37]) rotate([4.1,11.28,40]) flower(); translate([1.15,1.04,33]) rotate([-7.71,-9.19,80]) flower(); translate([15.26,-1.52,36.5]) rotate([11.82,-2.08,20]) flower(); translate([29.25,2.7,34.5]) rotate([-10.39,6,60]) flower();",
+  "flower_centers": "translate([-28.5,3,34.6]) scale([1,1,0.7]) sphere(r=1.5,$fn=8); translate([-16.41,-3.49,37.6]) scale([1,1,0.7]) sphere(r=1.5,$fn=8); translate([1.15,1.04,33.6]) scale([1,1,0.7]) sphere(r=1.5,$fn=8); translate([15.26,-1.52,37.1]) scale([1,1,0.7]) sphere(r=1.5,$fn=8); translate([29.25,2.7,35.1]) scale([1,1,0.7]) sphere(r=1.5,$fn=8);"
+ },
+ "tints": {
+  "planks": "#7a5a38",
+  "trim": "#5c4426",
+  "bottom": "#5c4426",
+  "soil": "#4a3a2a",
+  "stems": "#4f7f3a",
+  "leaves": "#5d9444",
+  "flowers": "#c94f7c",
+  "flower_centers": "#f0c648"
+ }
+}

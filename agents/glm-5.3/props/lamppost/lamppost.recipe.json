@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Street Lamppost","units":"cm","seed":20,
+ "program":"module base(){ cylinder(h=5,r1=7,r2=5.5,$fn=8); translate([0,0,5]) cylinder(h=6,r=4.5,$fn=8); translate([0,0,11]) cylinder(h=2.5,r=3.8,$fn=8); } module column(){ translate([0,0,13]) cylinder(h=160,r=3,$fn=10); } module collar(){ translate([0,0,169]) cylinder(h=4.4,r=4.4,$fn=10); } module arm(){ translate([2.2,0,172]) rotate([0,45,0]) cube([8.5,2.4,2.4]); translate([7.6,0,174]) cube([1.8,1.8,4]); } module lantern(){ translate([7.2,0,166]) { cube([9.5,9.5,13],center=true); translate([0,0,-7.3]) cube([11,11,1.6],center=true); translate([0,0,7.2]) cube([11,11,2],center=true); } }",
+ "parts":{"base":"base();","column":"column();","collar":"collar();","arm":"arm();","lantern":"lantern();"},
+ "tints":{"base":"#33363b","column":"#3d4046","collar":"#2b2e33","arm":"#33363b","lantern":"#ffdf9e"}}

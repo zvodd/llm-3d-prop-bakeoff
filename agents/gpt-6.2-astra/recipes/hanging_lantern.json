@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Hanging Lantern",
+  "units": "cm",
+  "seed": 21,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule panels(){box(0,0,4,23,23,20);}\nmodule cage(){box(0,0,0,25,25,4);for(x=[-11.7,11.7]) for(y=[-11.7,11.7]) box(x,y,4,1.6,1.6,20);translate([0,0,24]) rotate([0,0,45]) cylinder(h=6,r1=21.21,r2=4,$fn=4);}\nmodule hanger(){translate([0,0,33]) rotate([90,0,0]) difference(){cylinder(h=2,r=4,center=true,$fn=20);cylinder(h=4,r=2.7,center=true,$fn=20);}limb([0,0,39],[3,0,39],.8,.8);limb([3,0,39],[2,0,36],.8,.8);}\n",
+  "parts": {
+    "panels": "panels();",
+    "cage": "cage();",
+    "hanger": "hanger();"
+  },
+  "tints": {
+    "panels": "#ffd98a",
+    "cage": "#3a3d42",
+    "hanger": "#555860"
+  }
+}

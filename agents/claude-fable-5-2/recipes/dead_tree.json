@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Dead Bare Tree",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "trunk": "difference(){ union(){ hull(){translate([0,0,0]) sphere(r=6.5,$fn=8); translate([1,1,28]) sphere(r=5,$fn=8);} hull(){translate([1,1,28]) sphere(r=5,$fn=8); translate([-2,0,52]) sphere(r=4,$fn=8);} hull(){translate([-2,0,52]) sphere(r=4,$fn=8); translate([0,-1,74]) sphere(r=3,$fn=8);} } translate([0,0,-100]) cube([600,600,200],center=true); }",
+  "roots": "difference(){ union(){ hull(){translate([0,0,6]) sphere(r=3.5,$fn=8); translate([10.34,3.76,1]) sphere(r=1.8,$fn=8);} hull(){translate([0,0,6]) sphere(r=3.5,$fn=8); translate([-8.43,7.07,1]) sphere(r=1.8,$fn=8);} hull(){translate([0,0,6]) sphere(r=3.5,$fn=8); translate([-2.85,-10.63,1]) sphere(r=1.8,$fn=8);} } translate([0,0,-100]) cube([600,600,200],center=true); }",
+  "branches": "hull(){translate([1,1,36]) sphere(r=3,$fn=8); translate([10,3,62]) sphere(r=2,$fn=8);} hull(){translate([10,3,62]) sphere(r=2,$fn=8); translate([11,5,86]) sphere(r=1,$fn=8);} hull(){translate([-2,0,50]) sphere(r=2.8,$fn=8); translate([-11,-4,74]) sphere(r=1.8,$fn=8);} hull(){translate([-11,-4,74]) sphere(r=1.8,$fn=8); translate([-9,-9,97]) sphere(r=0.9,$fn=8);} hull(){translate([0,-1,74]) sphere(r=3,$fn=8); translate([4,8,92]) sphere(r=1.8,$fn=8);} hull(){translate([4,8,92]) sphere(r=1.8,$fn=8); translate([2,11,107]) sphere(r=0.9,$fn=8);} hull(){translate([0,-1,74]) sphere(r=3,$fn=8); translate([-4,-6,96]) sphere(r=1.6,$fn=8);} hull(){translate([-4,-6,96]) sphere(r=1.6,$fn=8); translate([-2,-9,108.5]) sphere(r=0.8,$fn=8);} hull(){translate([10,3,62]) sphere(r=1.6,$fn=8); translate([13,-3,74]) sphere(r=0.7,$fn=8);} hull(){translate([-11,-4,74]) sphere(r=1.5,$fn=8); translate([-13.5,2,84]) sphere(r=0.7,$fn=8);}",
+  "knot": "translate([3.6,-3.2,24]) rotate([70,0,45]) cylinder(h=3,r1=2.6,r2=1.8,center=true,$fn=8);"
+ },
+ "tints": {
+  "trunk": "#6b5a48",
+  "roots": "#5f4f3f",
+  "branches": "#75644f",
+  "knot": "#3d3228"
+ }
+}

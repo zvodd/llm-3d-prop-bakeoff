@@ -1,0 +1,120 @@
+{
+  "prop_id": "bench",
+  "title": "Park Bench",
+  "ref": "park-bench-400b5017",
+  "units": "cm",
+  "seed": 23,
+  "parts": [
+    "backrest",
+    "end_frames",
+    "seat",
+    "supports"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bench.glb",
+      "sha256": "85af9826870f96fdd1ddc1207251072a195502b325d208df7815e9587e5ea1eb"
+    },
+    "stl": {
+      "file": "bench.stl",
+      "sha256": "248d7b65e1eb95d5f551bc810c1cc5cbe45fb37d5c663611b19ea0bb9fb4d54d"
+    },
+    "preview": {
+      "file": "bench-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -20.5,
+        0
+      ],
+      "max": [
+        50,
+        18,
+        73
+      ]
+    },
+    "size": [
+      100,
+      38.5,
+      73
+    ],
+    "volume_mm3": 28368,
+    "surface_area_mm2": 21848,
+    "triangles": 148,
+    "parts": [
+      {
+        "name": "backrest",
+        "bbox": {
+          "min": [
+            -50,
+            -20.5,
+            57
+          ],
+          "max": [
+            50,
+            -15.5,
+            73
+          ]
+        },
+        "volume_mm3": 6000,
+        "triangles": 24
+      },
+      {
+        "name": "end_frames",
+        "bbox": {
+          "min": [
+            -46,
+            -20,
+            0
+          ],
+          "max": [
+            46,
+            18,
+            64
+          ]
+        },
+        "volume_mm3": 13696,
+        "triangles": 64
+      },
+      {
+        "name": "seat",
+        "bbox": {
+          "min": [
+            -50,
+            -15,
+            42.5
+          ],
+          "max": [
+            50,
+            15,
+            45.5
+          ]
+        },
+        "volume_mm3": 7200,
+        "triangles": 48
+      },
+      {
+        "name": "supports",
+        "bbox": {
+          "min": [
+            -46,
+            -2,
+            19
+          ],
+          "max": [
+            46,
+            2,
+            23
+          ]
+        },
+        "volume_mm3": 1472,
+        "triangles": 12
+      }
+    ],
+    "checksum": "b46d513f63a3b129eb9e9a3c3d5aaea73fb25e195b9ad4d59f975dcfe177b91d"
+  },
+  "seconds": 6.63
+}

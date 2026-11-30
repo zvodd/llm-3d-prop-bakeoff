@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 116,
+  "program": "module shelf_frame() { union() { for (sx = [-1, 1]) translate([sx * 38.5, 0, 60]) cube([3, 30, 120], center=true); translate([0, 14, 60]) cube([77, 2, 118], center=true); translate([0, 0, 118.5]) cube([82, 32, 3.5], center=true); translate([0, 0, 4]) cube([77, 29, 8], center=true); } }\nmodule inner_shelves() { for (z = [34, 64, 92]) { translate([0, 0, z]) cube([74, 28, 2.8], center=true); } }\nmodule book(x, w, h, d, z, tilt) { translate([x, 2, z + h/2]) rotate([0, tilt, 0]) cube([w, d, h], center=true); }\nmodule books_red() { book(-32, 4.2, 22, 18, 65.4, 0); book(-22, 3.5, 24, 19, 65.4, 0); book(-10, 5.0, 21, 17, 65.4, 0); book(2, 3.8, 23, 18, 65.4, 0); book(14, 4.6, 20, 18, 65.4, 0); book(25, 3.5, 22, 17, 65.4, -14); book(-28, 4.4, 21, 18, 35.4, 0); book(-14, 5.2, 23, 19, 35.4, 0); }\nmodule books_alt() { book(-27.2, 4.6, 19, 17, 65.4, 0); book(-16.5, 6.2, 23, 19, 65.4, 0); book(-4.2, 5.4, 18, 16, 65.4, 0); book(7.8, 5.8, 24, 19, 65.4, 0); book(-22.5, 5.0, 24, 18, 35.4, 0); book(-8.2, 4.0, 19, 17, 35.4, 0); }",
+  "parts": {
+    "carcass": "shelf_frame();",
+    "shelves": "inner_shelves();",
+    "books_primary": "books_red();",
+    "books_secondary": "books_alt();"
+  },
+  "tints": {
+    "carcass": "#6f4f2f",
+    "shelves": "#7c5a37",
+    "books_primary": "#9c3b3b",
+    "books_secondary": "#3b5e7c"
+  }
+}

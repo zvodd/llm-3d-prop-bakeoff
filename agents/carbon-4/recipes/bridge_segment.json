@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Bridge Seg",
+  "units": "cm",
+  "seed": 121,
+  "program": "function arch_z(x) = 18 - (x * x) / 426.6; module beam_seg(x1, x2, y, z_off, w, h) { hull() { translate([x1, y, arch_z(x1) + z_off]) cube([2, w, h], center=true); translate([x2, y, arch_z(x2) + z_off]) cube([2, w, h], center=true); } } module deck_plank(x) { translate([x, 0, arch_z(x) + 2.5]) rotate([0, atan(2 * x / 426.6), 0]) cube([10.5, 58, 3], center=true); }",
+  "parts": {
+    "support_beams": "union() { for (sy = [-1, 1]) { beam_seg(-78, -52, sy*22, -2, 5.5, 6); beam_seg(-52, -26, sy*22, -2, 5.5, 6); beam_seg(-26, 0, sy*22, -2, 5.5, 6); beam_seg(0, 26, sy*22, -2, 5.5, 6); beam_seg(26, 52, sy*22, -2, 5.5, 6); beam_seg(52, 78, sy*22, -2, 5.5, 6); translate([-74, sy*22, 3]) cube([12, 8, 6], center=true); translate([74, sy*22, 3]) cube([12, 8, 6], center=true); } for (x = [-52, 0, 52]) translate([x, 0, arch_z(x)-2]) cube([5, 44, 5], center=true); }",
+    "deck_planks": "union() { for (i = [-6 : 6]) deck_plank(i * 12); }",
+    "railings": "union() { for (sy = [-1, 1]) { for (x = [-72, -36, 0, 36, 72]) translate([x, sy*27, arch_z(x) + 12]) cube([5, 5, 24], center=true); beam_seg(-74, -36, sy*27, 21, 5.5, 4); beam_seg(-36, 0, sy*27, 21, 5.5, 4); beam_seg(0, 36, sy*27, 21, 5.5, 4); beam_seg(36, 74, sy*27, 21, 5.5, 4); beam_seg(-72, -36, sy*27, 12, 3.2, 3); beam_seg(-36, 0, sy*27, 12, 3.2, 3); beam_seg(0, 36, sy*27, 12, 3.2, 3); beam_seg(36, 72, sy*27, 12, 3.2, 3); } }"
+  },
+  "tints": {
+    "support_beams": "#5c4426",
+    "deck_planks": "#8a6a43",
+    "railings": "#6b4f2d"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Pine Tree",
+  "units": "cm",
+  "seed": 15,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule trunk(){cone(0,0,0,4.4,1,101,9);}\nmodule lower(){cone(0,0,35,15,0,50,11);}\nmodule middle(){rotate([0,0,13]) cone(0,0,61,12,0,42,11);}\nmodule crown(){cone(0,0,83,9,0,37,11);}\n",
+  "parts": {
+    "trunk": "trunk();",
+    "lower": "lower();",
+    "middle": "middle();",
+    "crown": "crown();"
+  },
+  "tints": {
+    "trunk": "#5a4029",
+    "lower": "#2f5d33",
+    "middle": "#376b3c",
+    "crown": "#47794a"
+  }
+}

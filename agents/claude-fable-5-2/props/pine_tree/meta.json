@@ -1,0 +1,120 @@
+{
+  "prop_id": "pine_tree",
+  "title": "Pine Tree",
+  "ref": "pine-tree-138f96f7",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "foliage_low",
+    "foliage_mid",
+    "foliage_top",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "pine_tree.glb",
+      "sha256": "ee3864a9bb0bdb5c0f1e9b12ae1440b9a7e7c24a3afc60f9eb8d730e0f17c3e2"
+    },
+    "stl": {
+      "file": "pine_tree.stl",
+      "sha256": "53b7980274d3cf6ddea935d64552d872205862d1c6d7a4ddd46ef232b6a30f8c"
+    },
+    "preview": {
+      "file": "pine_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -15,
+        -14.2658,
+        0
+      ],
+      "max": [
+        15,
+        14.2658,
+        120
+      ]
+    },
+    "size": [
+      30,
+      28.5317,
+      120
+    ],
+    "volume_mm3": 22781.4414,
+    "surface_area_mm2": 7968.0883,
+    "triangles": 204,
+    "parts": [
+      {
+        "name": "foliage_low",
+        "bbox": {
+          "min": [
+            -15,
+            -14.2658,
+            26
+          ],
+          "max": [
+            15,
+            14.2658,
+            66
+          ]
+        },
+        "volume_mm3": 11354.0521,
+        "triangles": 36
+      },
+      {
+        "name": "foliage_mid",
+        "bbox": {
+          "min": [
+            -11.4127,
+            -12,
+            56
+          ],
+          "max": [
+            11.4127,
+            12,
+            92
+          ]
+        },
+        "volume_mm3": 6356.8974,
+        "triangles": 36
+      },
+      {
+        "name": "foliage_top",
+        "bbox": {
+          "min": [
+            -8.5,
+            -8.084,
+            84
+          ],
+          "max": [
+            8.5,
+            8.084,
+            120
+          ]
+        },
+        "volume_mm3": 2609.4139,
+        "triangles": 36
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -6.5,
+            -6.1819,
+            0
+          ],
+          "max": [
+            6.5,
+            6.1819,
+            70
+          ]
+        },
+        "volume_mm3": 2461.078,
+        "triangles": 96
+      }
+    ],
+    "checksum": "ce410a93842c345bc53b660ee7cf0a3c3128b0d9a8d4c5c38d860169947349ad"
+  },
+  "seconds": 2.76
+}

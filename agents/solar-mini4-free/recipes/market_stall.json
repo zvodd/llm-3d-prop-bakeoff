@@ -1,0 +1,31 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 67,
+  "program": "module post(h){ cube([6,h,6], center=true); } module beam(w,h,t){ cube([w,h,t], center=true); } module awning(){ for(i=[-2:2]) translate([i*5,-15,0]) cube([8,25,2], center=true); }",
+  "parts": {
+    "counter": "translate([0,0,-12]) beam(120,10,12);",
+    "post_FL": "translate([-60,0,-12]) post(120);",
+    "post_FR": "translate([60,0,-12]) post(120);",
+    "post_BL": "translate([-60,30,-12]) post(120);",
+    "post_BR": "translate([60,30,-12]) post(120);",
+    "awning": "translate([0,0,0]) awning();",
+    "counter_top": "translate([0,0,-2]) beam(120,10,2);",
+    "strip_red": "translate([0,-5,0]) cube([50,2,12], center=true);",
+    "strip_white": "translate([50,-5,0]) cube([50,2,12], center=true);",
+    "strip_red2": "translate([100,-5,0]) cube([50,2,12], center=true);"
+  },
+  "tints": {
+    "counter": "#8f6f47",
+    "counter_top": "#8f6f47",
+    "post_FL": "#8f6f47",
+    "post_FR": "#8f6f47",
+    "post_BL": "#8f6f47",
+    "post_BR": "#8f6f47",
+    "awning": "#c34f4f",
+    "strip_red": "#c34f4f",
+    "strip_white": "#c34f4f",
+    "strip_red2": "#c34f4f"
+  }
+}

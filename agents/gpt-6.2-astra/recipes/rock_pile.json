@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Scattered Rocks",
+  "units": "cm",
+  "seed": 14,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule large(){for(v=[[-15,8,29,30],[20,-19,18,18]]) translate([v[0],v[1],0]) scale([1,.76,1]) hull(){cone(0,0,0,v[2]*.8,v[2],v[3]*.35,7);cone(3,0,v[3]-1,v[2]*.48,v[2]*.4,1,5);}}\nmodule small(){for(v=[[-24,-24,14],[23,21,17],[4,32,9]]) translate([v[0],v[1],0]) scale([1,.78,1]) {cone(0,0,0,v[2]*.8,v[2],6,6);cone(0,0,6,v[2],v[2]*.45,v[2]*.6,6);}}\n",
+  "parts": {
+    "large": "large();",
+    "small": "small();"
+  },
+  "tints": {
+    "large": "#6f6f6a",
+    "small": "#898780"
+  }
+}

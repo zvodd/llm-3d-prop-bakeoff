@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 34,
+  "program": "module stripe(x){translate([x,0,0])rotate([0,90,0])linear_extrude(height=10,center=true)polygon([[0,-35],[0,35],[-16,0]]);}",
+  "parts": {
+    "counter": "translate([0,0,54])cube([140,70,6],center=true);for(x=[-59,59])for(y=[-24,24])translate([x,y,26])cube([7,7,52],center=true);",
+    "corner_posts": "for(x=[-64,64])for(y=[-29,29])translate([x,y,57])cube([5,5,114],center=true);",
+    "red_awning": "translate([0,0,104])for(i=[0:2:12])stripe(-65+i*10);",
+    "cream_awning": "translate([0,0,104])for(i=[1:2:13])stripe(-65+i*10);",
+    "valance": "for(i=[0:13])translate([-65+i*10,-34,101])cube([10,2,6],center=true);",
+    "front_boards": "for(x=[-60:12:60])translate([x,-28,31])cube([11,3,38],center=true);"
+  },
+  "tints": {
+    "counter": "#8f6f47",
+    "corner_posts": "#5c4426",
+    "red_awning": "#c34f4f",
+    "cream_awning": "#e5d7ae",
+    "valance": "#c34f4f",
+    "front_boards": "#a17f53"
+  }
+}

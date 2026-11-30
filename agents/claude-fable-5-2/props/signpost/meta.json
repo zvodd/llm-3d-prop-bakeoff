@@ -1,0 +1,138 @@
+{
+  "prop_id": "signpost",
+  "title": "Wooden Signpost",
+  "ref": "wooden-signpost-ab52a972",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "board_lower",
+    "board_upper",
+    "footing",
+    "nails",
+    "post"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "signpost.glb",
+      "sha256": "ae48d0284ce8ad45d236bb874663bbedf346c056f0ee6191e5f9b106bdf08b98"
+    },
+    "stl": {
+      "file": "signpost.stl",
+      "sha256": "938ca648434d9b16b5c39ff31dc419cd2431124c0a11a586b4190295beb70774"
+    },
+    "preview": {
+      "file": "signpost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -13.8871,
+        -6.5,
+        0
+      ],
+      "max": [
+        13.8967,
+        6.5,
+        100
+      ]
+    },
+    "size": [
+      27.7837,
+      13,
+      100
+    ],
+    "volume_mm3": 4799.0396,
+    "surface_area_mm2": 4026.9189,
+    "triangles": 176,
+    "parts": [
+      {
+        "name": "board_lower",
+        "bbox": {
+          "min": [
+            -13.8871,
+            -5,
+            57.8856
+          ],
+          "max": [
+            12.3544,
+            -3,
+            70.3237
+          ]
+        },
+        "volume_mm3": 518.84,
+        "triangles": 20
+      },
+      {
+        "name": "board_upper",
+        "bbox": {
+          "min": [
+            -12.2714,
+            -5,
+            75.8795
+          ],
+          "max": [
+            13.8967,
+            -3,
+            87.9635
+          ]
+        },
+        "volume_mm3": 518.84,
+        "triangles": 20
+      },
+      {
+        "name": "footing",
+        "bbox": {
+          "min": [
+            -6.5,
+            -6.5,
+            0
+          ],
+          "max": [
+            6.5,
+            6.5,
+            3
+          ]
+        },
+        "volume_mm3": 263.9205,
+        "triangles": 28
+      },
+      {
+        "name": "nails",
+        "bbox": {
+          "min": [
+            -2.3,
+            -5.4,
+            63.3938
+          ],
+          "max": [
+            2.3,
+            -4.6,
+            82.6062
+          ]
+        },
+        "volume_mm3": 4.0738,
+        "triangles": 80
+      },
+      {
+        "name": "post",
+        "bbox": {
+          "min": [
+            -3,
+            -3,
+            0
+          ],
+          "max": [
+            3,
+            3,
+            100
+          ]
+        },
+        "volume_mm3": 3493.3653,
+        "triangles": 28
+      }
+    ],
+    "checksum": "1862b2ec9e9dc81f5318b7b89e7de1a523fcaec8e2911f97e48a86aa2e50f816"
+  },
+  "seconds": 3.28
+}

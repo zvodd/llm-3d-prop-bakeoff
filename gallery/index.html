@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Prop Gallery — Bakeoff Review</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  { "imports": {
+      "three": "./vendor/three/build/three.module.js",
+      "three/addons/": "./vendor/three/examples/jsm/"
+  } }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>3D Prop Gallery</h1>
+      <span id="stats-pill" class="stats-pill">Loading…</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="mode-switch" role="tablist" aria-label="View mode">
+        <button id="btn-mode-gallery" class="mode-btn active" type="button">Gallery</button>
+        <button id="btn-mode-compare" class="mode-btn" type="button">Compare Mode</button>
+      </div>
+
+      <div class="agent-picker" role="group" aria-labelledby="agent-picker-label">
+        <div class="agent-picker-heading">
+          <span id="agent-picker-label">Agent pool</span>
+          <span id="agent-selection-count" aria-live="polite">Loading…</span>
+          <button id="btn-agents-all" class="mini-btn" type="button">All</button>
+          <button id="btn-agents-none" class="mini-btn" type="button">None</button>
+        </div>
+        <div id="agent-chips" class="chips"></div>
+      </div>
+
+      <div id="gallery-controls" class="gallery-controls">
+        <input
+          id="prop-search"
+          class="search-input"
+          type="search"
+          placeholder="Filter prop id…"
+          autocomplete="off"
+        />
+        <select id="sort-select" class="sort-select" aria-label="Sort order">
+          <option value="prop">Group / Sort: Prop ID</option>
+          <option value="agent">Sort: Agent</option>
+          <option value="tris-desc">Sort: Triangles (High → Low)</option>
+          <option value="tris-asc">Sort: Triangles (Low → High)</option>
+        </select>
+      </div>
+
+      <div id="compare-controls" class="compare-controls hidden">
+        <button id="btn-prev-prop" class="nav-btn" type="button" title="Previous prop (Left Arrow)">← Prev</button>
+        <select id="compare-prop-select" class="prop-select" aria-label="Select prop to compare"></select>
+        <span id="compare-counter" class="compare-counter">0 / 0</span>
+        <button id="btn-next-prop" class="nav-btn" type="button" title="Next prop (Right Arrow)">Next →</button>
+      </div>
+
+      <button id="btn-refresh" class="icon-btn" type="button" title="Refresh models list">↻ Refresh</button>
+    </div>
+  </header>
+
+  <main class="main-area">
+    <!-- Shared single WebGL canvas layer (used in Compare Mode & Modal Viewer) -->
+    <canvas id="shared-webgl-canvas" class="shared-canvas hidden"></canvas>
+
+    <!-- Gallery View -->
+    <section id="gallery-view" class="gallery-view">
+      <div id="gallery-empty" class="empty-state hidden">No matching props found.</div>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+
+    <!-- Compare View -->
+    <section id="compare-view" class="compare-view hidden">
+      <div class="compare-header">
+        <div>
+          <h2 id="compare-title" class="compare-title">—</h2>
+          <p id="compare-subtitle" class="compare-subtitle">Use ← / → arrow keys to step through props. Drag any panel to orbit.</p>
+        </div>
+      </div>
+      <div id="compare-empty" class="empty-state hidden" role="status"></div>
+      <div id="compare-panels" class="compare-panels"></div>
+    </section>
+  </main>
+
+  <!-- Single-Model Modal Viewer -->
+  <div id="viewer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-heading">
+          <h2 id="modal-title" class="modal-title">Prop</h2>
+          <span id="modal-agent-badge" class="agent-badge">agent</span>
+        </div>
+        <div class="modal-actions">
+          <button id="btn-modal-compare" class="secondary-btn" type="button" title="Compare the selected agent pool for this prop">Compare Selected Agents</button>
+          <button id="btn-modal-reset" class="secondary-btn" type="button" title="Reset camera">Reset View</button>
+          <button id="btn-modal-upfix" class="secondary-btn" type="button" title="Props are authored Z-up (OpenSCAD); rotate them upright for three.js' Y-up world">Z-up fix: on</button>
+          <button id="btn-modal-close" class="close-btn" type="button" aria-label="Close viewer (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div id="modal-viewport" class="modal-viewport">
+          <div id="modal-status" class="viewport-status hidden">Loading model…</div>
+        </div>
+        <aside class="modal-meta">
+          <dl class="meta-list">
+            <div>
+              <dt>Prop ID</dt>
+              <dd id="meta-prop">—</dd>
+            </div>
+            <div>
+              <dt>Title</dt>
+              <dd id="meta-title">—</dd>
+            </div>
+            <div>
+              <dt>Agent</dt>
+              <dd id="meta-agent">—</dd>
+            </div>
+            <div>
+              <dt>Triangles</dt>
+              <dd id="meta-triangles">—</dd>
+            </div>
+            <div>
+              <dt>Parts</dt>
+              <dd id="meta-parts">—</dd>
+            </div>
+            <div>
+              <dt>Measured Size</dt>
+              <dd id="meta-size">—</dd>
+            </div>
+          </dl>
+          <div class="meta-links" id="meta-links"></div>
+          <p class="controls-hint">Left-drag: orbit · Right-drag: pan · Scroll: zoom · Esc: close</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

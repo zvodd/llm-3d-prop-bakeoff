@@ -1,0 +1,138 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-67fcdc77",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "awning",
+    "awning_white",
+    "counter",
+    "goods",
+    "posts"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "5e1849d8d79338cd66ff91bb9d3a1b0ccc4ae3f7d78cd28205924f268db66838"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "5a75e5edbfcb81af86c540fc10e81114a4e6b02fd2274d437cf26dbcef16ce7b"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -72,
+        -40.2256,
+        0
+      ],
+      "max": [
+        68.5,
+        32.5,
+        120
+      ]
+    },
+    "size": [
+      140.5,
+      72.7256,
+      120
+    ],
+    "volume_mm3": 73927.3588,
+    "surface_area_mm2": 72721.1919,
+    "triangles": 1252,
+    "parts": [
+      {
+        "name": "awning",
+        "bbox": {
+          "min": [
+            -72,
+            -40.2256,
+            89.6541
+          ],
+          "max": [
+            64,
+            29.8041,
+            105.6751
+          ]
+        },
+        "volume_mm3": 7992.0071,
+        "triangles": 216
+      },
+      {
+        "name": "awning_white",
+        "bbox": {
+          "min": [
+            -64,
+            -40.2256,
+            89.6541
+          ],
+          "max": [
+            56,
+            29.8041,
+            105.6751
+          ]
+        },
+        "volume_mm3": 7104.0063,
+        "triangles": 192
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -66,
+            -30,
+            3
+          ],
+          "max": [
+            66,
+            6,
+            46
+          ]
+        },
+        "volume_mm3": 42768,
+        "triangles": 80
+      },
+      {
+        "name": "goods",
+        "bbox": {
+          "min": [
+            -52.5,
+            -16.2798,
+            43.0042
+          ],
+          "max": [
+            61,
+            7,
+            54
+          ]
+        },
+        "volume_mm3": 3120.6023,
+        "triangles": 684
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -68.5,
+            -32.5,
+            0
+          ],
+          "max": [
+            68.5,
+            32.5,
+            120
+          ]
+        },
+        "volume_mm3": 12942.7431,
+        "triangles": 80
+      }
+    ],
+    "checksum": "c723d51939f7c7c3eacf9fc397278da4080f1959de10e20f62692bd61fada08c"
+  },
+  "seconds": 3.3
+}

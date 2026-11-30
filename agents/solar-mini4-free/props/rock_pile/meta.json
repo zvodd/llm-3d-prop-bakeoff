@@ -1,0 +1,156 @@
+{
+  "prop_id": "rock_pile",
+  "title": "Scattered Rocks",
+  "ref": "scattered-rocks-ae726bcd",
+  "units": "cm",
+  "seed": 5,
+  "parts": [
+    "rock1",
+    "rock2",
+    "rock3",
+    "rock4",
+    "rock5",
+    "rock6"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "rock_pile.glb",
+      "sha256": "83f1ba2fb06fd277c82706a39af5e2afa336f74638e55ce6c48a3c06b303a221"
+    },
+    "stl": {
+      "file": "rock_pile.stl",
+      "sha256": "84e340669b3e1606eeb9bdd752ec2e86f1a628b3b5e88c556a652073636e4bd3"
+    },
+    "preview": {
+      "file": "rock_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -28,
+        -22.9417,
+        -4.5
+      ],
+      "max": [
+        29,
+        28.9288,
+        4.5
+      ]
+    },
+    "size": [
+      57,
+      51.8704,
+      9
+    ],
+    "volume_mm3": 5392.36,
+    "surface_area_mm2": 3095.9706,
+    "triangles": 480,
+    "parts": [
+      {
+        "name": "rock1",
+        "bbox": {
+          "min": [
+            -28,
+            -22.9417,
+            -4
+          ],
+          "max": [
+            -12,
+            -7.0583,
+            4
+          ]
+        },
+        "volume_mm3": 1227.8489,
+        "triangles": 100
+      },
+      {
+        "name": "rock2",
+        "bbox": {
+          "min": [
+            12.0818,
+            -15.9795,
+            -3.5
+          ],
+          "max": [
+            24,
+            -4.0205,
+            3.5
+          ]
+        },
+        "volume_mm3": 654.9729,
+        "triangles": 72
+      },
+      {
+        "name": "rock3",
+        "bbox": {
+          "min": [
+            -10,
+            8.0548,
+            -4.5
+          ],
+          "max": [
+            10,
+            27.9452,
+            4.5
+          ]
+        },
+        "volume_mm3": 2048.9697,
+        "triangles": 116
+      },
+      {
+        "name": "rock4",
+        "bbox": {
+          "min": [
+            -20,
+            17,
+            -3
+          ],
+          "max": [
+            -10,
+            27,
+            3
+          ]
+        },
+        "volume_mm3": 373.499,
+        "triangles": 60
+      },
+      {
+        "name": "rock5",
+        "bbox": {
+          "min": [
+            15,
+            15.0712,
+            -4
+          ],
+          "max": [
+            29,
+            28.9288,
+            4
+          ]
+        },
+        "volume_mm3": 900.7929,
+        "triangles": 84
+      },
+      {
+        "name": "rock6",
+        "bbox": {
+          "min": [
+            -5.8838,
+            6.0292,
+            -2.5
+          ],
+          "max": [
+            2,
+            13.9708,
+            2.5
+          ]
+        },
+        "volume_mm3": 186.2765,
+        "triangles": 48
+      }
+    ],
+    "checksum": "540b8322601e1859e1f732069cbe0f4c2efc56ff056981fccdd19ec2b02990f7"
+  },
+  "seconds": 3.23
+}

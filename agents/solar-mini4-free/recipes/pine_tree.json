@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Pine Tree",
+  "units": "cm",
+  "seed": 17,
+  "program": "module tier(cx,cy,topz,basez,r){ for(a=[-20:20]) translate([cx+cos(a)*r,cy+sin(a)*r,topz]) sphere(r*0.35); cylinder(h=basez-topz, r=bases, center=true); }",
+  "parts": {
+    "trunk": "translate([0,0,0]) cylinder(h=40, r1=4, r2=8, center=true);",
+    "tier1": "translate([0,0,30]) tier(0,0,20,10,16,0.35);",
+    "tier2": "translate([0,0,55]) tier(0,0,40,20,12,0.35);",
+    "tier3": "translate([0,0,80]) tier(0,0,60,40,8,0.35)"
+  },
+  "tints": {
+    "trunk": "#5a4029",
+    "tier1": "#2f5d33",
+    "tier2": "#2f5d33",
+    "tier3": "#2f5d33"
+  }
+}

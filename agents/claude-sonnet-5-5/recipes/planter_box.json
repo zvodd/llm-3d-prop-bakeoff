@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Planter Box",
+ "units": "cm",
+ "seed": 1,
+ "program": "module flower(x,y,h){ translate([x,y,20]) cylinder(r=0.8,h=h,$fn=6); translate([x,y,20+h]) sphere(r=3.5,$fn=10); }",
+ "parts": {
+  "box": "difference(){ translate([0,0,12]) cube([80,30,24],center=true); translate([0,0,15]) cube([76,26,24],center=true);}",
+  "soil": "translate([0,0,22]) cube([76,26,3],center=true);",
+  "stems": "for(i=[0:3]) translate([-27+i*18,(i%2)*6-3,22]) cylinder(r=0.8,h=10+(i%3)*2,$fn=6);",
+  "flowers": "for(i=[0:3]) translate([-27+i*18,(i%2)*6-3,34+(i%3)*2]) sphere(r=4,$fn=10);"
+ },
+ "tints": {
+  "box": "#7a5a38",
+  "soil": "#4a3a2a",
+  "stems": "#3f7a3a",
+  "flowers": "#c94f7c"
+ }
+}

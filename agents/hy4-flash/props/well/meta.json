@@ -1,0 +1,120 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-e82d9dbe",
+  "units": "cm",
+  "seed": 30,
+  "parts": [
+    "crossbeam",
+    "opening",
+    "posts",
+    "wall"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "deb6ccee53baca9d024036bc228a32006b7dbfdbb679c1dde72f8a9634b23579"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "3d94020959a9fe91e0ef306f840138d861d4a6d178fa3f343d9d561871203d5f"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -48.2455,
+        -48.2455,
+        -38.5
+      ],
+      "max": [
+        48.2455,
+        48.2455,
+        52.5
+      ]
+    },
+    "size": [
+      96.491,
+      96.491,
+      91
+    ],
+    "volume_mm3": 250136.2084,
+    "surface_area_mm2": 80365.4437,
+    "triangles": 1024,
+    "parts": [
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -48,
+            -4,
+            43.5
+          ],
+          "max": [
+            48,
+            4,
+            52.5
+          ]
+        },
+        "volume_mm3": 6912,
+        "triangles": 12
+      },
+      {
+        "name": "opening",
+        "bbox": {
+          "min": [
+            -30,
+            -29.8357,
+            40.5
+          ],
+          "max": [
+            30,
+            29.8357,
+            43.5
+          ]
+        },
+        "volume_mm3": 8420.4235,
+        "triangles": 116
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -44.5,
+            -4.5,
+            -29
+          ],
+          "max": [
+            44.5,
+            4.5,
+            45
+          ]
+        },
+        "volume_mm3": 11988,
+        "triangles": 24
+      },
+      {
+        "name": "wall",
+        "bbox": {
+          "min": [
+            -48.2455,
+            -48.2455,
+            -38.5
+          ],
+          "max": [
+            48.2455,
+            48.2455,
+            25.5
+          ]
+        },
+        "volume_mm3": 222815.7849,
+        "triangles": 872
+      }
+    ],
+    "checksum": "43aa115254d68f70ce9874515fc4071d46a0c4c6da67a52b3674dac511ea8de4"
+  },
+  "seconds": 3.98
+}

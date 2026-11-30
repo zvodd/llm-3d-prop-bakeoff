@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 231,
+  "program": "module stripe(s){ translate([s*15.8,0,0]) cube([15.8,76,2.0],center=true); } module post(x,y){ translate([x,y,55]) cube([6,6,110],center=true); } module foot(x,y){ translate([x,y,2]) cube([12,12,4],center=true); } module brace(x,s){ hull(){ translate([x,30*s,106]) cube([7,4,4],center=true); translate([x,4*s,88]) cube([7,4,4],center=true); } }",
+  "parts": {
+    "frame": "post(-65,-30); post(65,-30); post(-65,30); post(65,30); foot(-65,-30); foot(65,-30); foot(-65,30); foot(65,30); brace(-65,-1); brace(65,-1); brace(-65,1); brace(65,1); for(i=[-1,1]) translate([0,29*i,60]) cube([128,4.4,4],center=true);",
+    "counter": "translate([0,0,88]) cube([134,64,5],center=true); for(s=[-1,1]) translate([0,29*s,85.5]) cube([128,4,4],center=true); for(s=[-1,1]) translate([64*s,0,85.5]) cube([4,56,4],center=true); for(i=[-1,1]) translate([58*i,0,64]) cube([7,56,52],center=true);",
+    "awning": "translate([0,0,105]) rotate([-22,0,0]) for(s=[-4:4]) stripe(s);",
+    "trim": "translate([0,-35.2,119.3]) rotate([0,90,0]) cylinder(h=140,r=2.4,center=true,$fn=12); translate([0,35.2,90.7]) rotate([0,90,0]) cylinder(h=140,r=2.4,center=true,$fn=12);"
+  },
+  "tints": {
+    "frame": "#5c4426",
+    "counter": "#8f6f47",
+    "awning": "#c34f4f",
+    "trim": "#5c4426"
+  }
+}

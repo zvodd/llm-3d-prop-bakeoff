@@ -1,0 +1,7 @@
+{"kind":"scad","title":"Wooden Shipping Crate","units":"cm","seed":11,
+ "program":"module plank(w,h,t){ cube([w,h,t], center=true); }",
+ "parts":{"walls":"for(i=[-2:2]) translate([0,i*11,0]) plank(56,8,3); for(j=[-2:2]) translate([j*11,0,0]) plank(8,56,3);",
+          "floor":"translate([0,0,-3]) cube([60,60,3],center=true);",
+          "posts":"for(i=[-1,1]) for(j=[-1,1]) translate([28*i,28*j,4]) cube([5,5,60],center=true);",
+          "rim":"translate([0,0,30]) difference(){ cube([60,60,2],center=true); cube([52,52,4],center=true); }"},
+ "tints":{"walls":"#8a6a43","floor":"#6f5334","posts":"#5c4426","rim":"#5c4426"}}

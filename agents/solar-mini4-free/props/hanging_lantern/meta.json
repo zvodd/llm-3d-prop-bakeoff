@@ -1,0 +1,138 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-08cd1598",
+  "units": "cm",
+  "seed": 29,
+  "parts": [
+    "bottom_ribbon",
+    "frame",
+    "glass_pane",
+    "hook",
+    "top_ring"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "5f44fc57a4818447786fb780406639648a11f69606a04c8ed0d85e4fab3b390d"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "9a26c74dc69919613aac880a952930cecd5b424e0e654cc8efc79488a576aea6"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -11,
+        -10.9397,
+        -8.5
+      ],
+      "max": [
+        11,
+        10.9397,
+        38
+      ]
+    },
+    "size": [
+      22,
+      21.8795,
+      46.5
+    ],
+    "volume_mm3": 5126.4245,
+    "surface_area_mm2": 3997.952,
+    "triangles": 280,
+    "parts": [
+      {
+        "name": "bottom_ribbon",
+        "bbox": {
+          "min": [
+            -10,
+            -10,
+            -8.5
+          ],
+          "max": [
+            10,
+            10,
+            -7.5
+          ]
+        },
+        "volume_mm3": 400,
+        "triangles": 12
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -11,
+            -10.9397,
+            11
+          ],
+          "max": [
+            11,
+            10.9397,
+            19
+          ]
+        },
+        "volume_mm3": 2503.2567,
+        "triangles": 116
+      },
+      {
+        "name": "glass_pane",
+        "bbox": {
+          "min": [
+            -10,
+            -10,
+            -1.5
+          ],
+          "max": [
+            10,
+            10,
+            1.5
+          ]
+        },
+        "volume_mm3": 1200,
+        "triangles": 12
+      },
+      {
+        "name": "hook",
+        "bbox": {
+          "min": [
+            -1.8019,
+            -1.9499,
+            30
+          ],
+          "max": [
+            2,
+            1.9499,
+            38
+          ]
+        },
+        "volume_mm3": 87.5651,
+        "triangles": 24
+      },
+      {
+        "name": "top_ring",
+        "bbox": {
+          "min": [
+            -10,
+            -9.9452,
+            28.5
+          ],
+          "max": [
+            10,
+            9.9452,
+            31.5
+          ]
+        },
+        "volume_mm3": 935.6026,
+        "triangles": 116
+      }
+    ],
+    "checksum": "2d4a61a1b1219d66b9c8fcee91bf02743f74153c12f40c36ce5543aeeb1b8eca"
+  },
+  "seconds": 5.12
+}

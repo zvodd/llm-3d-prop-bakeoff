@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Bridge Seg",
+  "units": "cm",
+  "seed": 31,
+  "program": "module deckplank(x){ translate([x,0,0]) rotate([0,0,0]) cube([11,60,4],center=true); } module railpost(x){ translate([x,27,20]) cube([5,5,30],center=true); translate([x,-27,20]) cube([5,5,30],center=true); }",
+  "parts": {
+    "deck": "for(i=[-7:7]) deckplank(i*11);",
+    "beams": "translate([0,0,-8]) cube([160,8,12],center=true); translate([0,0,-8]) for(y=[-24,24]) translate([0,y,0]) cube([160,6,12],center=true);",
+    "rails": "for(x=[-70,-35,0,35,70]) railpost(x); for(y=[-1,1]) translate([0,y*27,33]) cube([160,5,5],center=true);"
+  },
+  "tints": {
+    "deck": "#8a6a43",
+    "beams": "#5c4426",
+    "rails": "#5c4426"
+  }
+}

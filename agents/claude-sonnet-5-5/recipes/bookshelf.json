@@ -1,0 +1,15 @@
+{
+ "kind": "scad",
+ "title": "Bookshelf",
+ "units": "cm",
+ "seed": 1,
+ "program": "module book(x,w,h,c){ translate([x,0,h/2]) cube([w,20,h],center=true); }",
+ "parts": {
+  "frame": "for(x=[-38,38]) translate([x,0,60]) cube([4,30,120],center=true); for(z=[2,40,78,118]) translate([0,0,z]) cube([72,30,4],center=true); translate([0,13,60]) cube([72,2,120],center=true);",
+  "books": "translate([0,0,42]) { book(-30,5,30); book(-24,4,26); book(-18,6,32); book(-11,4,28); book(-5,7,30); book(3,5,24); book(9,6,31); book(16,4,27); book(22,7,30); book(30,5,26);}"
+ },
+ "tints": {
+  "frame": "#6f4f2f",
+  "books": "#9c3b3b"
+ }
+}

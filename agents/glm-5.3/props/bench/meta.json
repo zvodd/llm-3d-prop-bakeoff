@@ -1,0 +1,102 @@
+{
+  "prop_id": "bench",
+  "title": "Park Bench",
+  "ref": "park-bench-ce7458a8",
+  "units": "cm",
+  "seed": 23,
+  "parts": [
+    "back",
+    "ends",
+    "seat"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bench.glb",
+      "sha256": "dd44491cfbdcafcba0312e5017ff962b46b763cfefb045615a59010ac696f61a"
+    },
+    "stl": {
+      "file": "bench.stl",
+      "sha256": "62976b52cb0086570aeb30175cee041e30851f4cab82c3bbd416605dd5761941"
+    },
+    "preview": {
+      "file": "bench-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -21,
+        0
+      ],
+      "max": [
+        50,
+        21,
+        48
+      ]
+    },
+    "size": [
+      100,
+      42,
+      48
+    ],
+    "volume_mm3": 20422.497,
+    "surface_area_mm2": 19736.7991,
+    "triangles": 176,
+    "parts": [
+      {
+        "name": "back",
+        "bbox": {
+          "min": [
+            -50,
+            -19.4718,
+            27.9857
+          ],
+          "max": [
+            50,
+            -11.5282,
+            46.0143
+          ]
+        },
+        "volume_mm3": 6839.9972,
+        "triangles": 36
+      },
+      {
+        "name": "ends",
+        "bbox": {
+          "min": [
+            -47,
+            -18,
+            0
+          ],
+          "max": [
+            47,
+            17,
+            48
+          ]
+        },
+        "volume_mm3": 2182.5,
+        "triangles": 80
+      },
+      {
+        "name": "seat",
+        "bbox": {
+          "min": [
+            -50,
+            -21,
+            22
+          ],
+          "max": [
+            50,
+            21,
+            25
+          ]
+        },
+        "volume_mm3": 11399.9999,
+        "triangles": 60
+      }
+    ],
+    "checksum": "3b7e014a34bc80540ed3ef5c98111ba730516d861906a13bb339193d630caf89"
+  },
+  "seconds": 10.89
+}

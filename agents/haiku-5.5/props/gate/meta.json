@@ -1,0 +1,102 @@
+{
+  "prop_id": "gate",
+  "title": "Wooden Gate",
+  "ref": "wooden-gate-a813e663",
+  "units": "cm",
+  "seed": 19,
+  "parts": [
+    "brace",
+    "frame",
+    "slats"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "gate.glb",
+      "sha256": "81c949519b11da0c0d38872a3ebd37fda1c3de463b7ebac4fdaff16b5e78a488"
+    },
+    "stl": {
+      "file": "gate.stl",
+      "sha256": "a60dda291730bb14326c7dbde9c17f7ab82b9839487041ceb25a8797096ff20f"
+    },
+    "preview": {
+      "file": "gate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -2,
+        0
+      ],
+      "max": [
+        50,
+        2,
+        70
+      ]
+    },
+    "size": [
+      100,
+      4,
+      70
+    ],
+    "volume_mm3": 15119.8721,
+    "surface_area_mm2": 15012.8819,
+    "triangles": 176,
+    "parts": [
+      {
+        "name": "brace",
+        "bbox": {
+          "min": [
+            -46,
+            -2,
+            4
+          ],
+          "max": [
+            46,
+            2,
+            66
+          ]
+        },
+        "volume_mm3": 2543.8721,
+        "triangles": 44
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -50,
+            -2,
+            0
+          ],
+          "max": [
+            50,
+            2,
+            70
+          ]
+        },
+        "volume_mm3": 5184,
+        "triangles": 48
+      },
+      {
+        "name": "slats",
+        "bbox": {
+          "min": [
+            -38,
+            -2,
+            2
+          ],
+          "max": [
+            38,
+            2,
+            68
+          ]
+        },
+        "volume_mm3": 7392,
+        "triangles": 84
+      }
+    ],
+    "checksum": "fd5368c923e42f9f2bf418256843482f2fc5800ac91dacfaf0c1817f47c221e9"
+  },
+  "seconds": 2.54
+}

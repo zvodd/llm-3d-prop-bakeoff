@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Well",
+  "units": "cm",
+  "seed": 30,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule blocks(){for(j=[0:3]) for(i=[0:11]) rotate([0,0,i*30+j*15]) rotate_extrude(angle=29,$fn=48) polygon([[31,j*10],[44,j*10],[44,j*10+9.8],[31,j*10+9.8]]);}\nmodule coping(){for(i=[0:11]) rotate([0,0,i*30]) rotate_extrude(angle=29,$fn=48) polygon([[30,40],[45,40],[45,46],[30,46]]);}\nmodule opening(){cone(0,0,0,31.5,31.5,1,36);}\nmodule timbers(){for(x=[-37,37]) box(x,0,43,7,8,42);box(0,0,82,84,10,8);}\n",
+  "parts": {
+    "blocks": "blocks();",
+    "coping": "coping();",
+    "opening": "opening();",
+    "timbers": "timbers();"
+  },
+  "tints": {
+    "blocks": "#8a8a84",
+    "coping": "#a39f91",
+    "opening": "#302e2a",
+    "timbers": "#6b4a2a"
+  }
+}

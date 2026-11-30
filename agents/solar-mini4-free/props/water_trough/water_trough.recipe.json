@@ -1,0 +1,27 @@
+{
+  "kind": "scad",
+  "title": "Water Trough",
+  "units": "cm",
+  "seed": 59,
+  "program": "module plank(w,h,t){ cube([w,h,t], center=true); } module support(d){ cylinder(h=6, r=d/2, center=true); }",
+  "parts": {
+    "bottom": "translate([0,0,-15]) plank(100,12,4);",
+    "side_left": "translate([-50,0,-15]) plank(12,12,40);",
+    "side_right": "translate([50,0,-15]) plank(12,12,40);",
+    "front_plank": "translate([-30,0,0]) plank(60,12,3);",
+    "back_plank": "translate([-20,0,0]) plank(40,12,3);",
+    "support_left": "translate([-40,0,-15]) support(12);",
+    "support_right": "translate([40,0,-15]) support(12);",
+    "inner_cavity": "difference(){ translate([0,0,-15]) plank(100,12,40); translate([-30,0,0]) plank(60,12,3); translate([-20,0,0]) plank(40,12,3); }"
+  },
+  "tints": {
+    "bottom": "#7a5a38",
+    "side_left": "#7a5a38",
+    "side_right": "#7a5a38",
+    "front_plank": "#7a5a38",
+    "back_plank": "#7a5a38",
+    "support_left": "#3f3f3f",
+    "support_right": "#3f3f3f",
+    "inner_cavity": "#3f7fa0"
+  }
+}

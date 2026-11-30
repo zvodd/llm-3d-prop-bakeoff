@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Wooden Bridge Seg",
+ "units": "cm",
+ "seed": 7,
+ "program": "function ah(x)=12*(1-pow(x/80,2)); module deck(){ for(x=[-76:6:76]) translate([x,0,ah(x)+12]) rotate([0,-atan(-2*12*x/6400),0]) cube([5.2,52,2.5],center=true); }",
+ "parts": {
+  "deck": "deck();",
+  "beams": "for(y=[-20,20]) for(x=[-76:8:68]) hull(){ translate([x,y,ah(x)+9]) cube([1,6,4],center=true); translate([x+8,y,ah(x+8)+9]) cube([1,6,4],center=true);} for(x=[-74,74]) for(y=[-20,20]) translate([x,y,5]) cube([6,6,10],center=true); translate([0,0,1]) for(y=[-20,20]) hull(){ translate([-74,y,4]) cube([2,4,2],center=true); translate([0,y,ah(0)+5]) cube([2,4,2],center=true); translate([74,y,4]) cube([2,4,2],center=true);}",
+  "rail": "for(s=[-1,1]) for(x=[-72:24:72]) translate([x,s*27,ah(x)+13]) cube([4,4,24]); for(s=[-1,1]) for(x=[-72:12:60]) hull(){ translate([x+2,s*27+2,ah(x)+36]) cube([1,4,3],center=true); translate([x+14,s*27+2,ah(x+12)+36]) cube([1,4,3],center=true);}"
+ },
+ "tints": {
+  "deck": "#8a6a43",
+  "beams": "#6f5334",
+  "rail": "#5c4426"
+ }
+}

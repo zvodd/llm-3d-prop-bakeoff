@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Lamppost",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "base": "cylinder(r1=9,r2=5,h=14,$fn=12); translate([0,0,14]) cylinder(r=7,h=3,$fn=12);",
+  "post": "translate([0,0,17]) cylinder(r=2.5,h=140,$fn=10); translate([0,0,60]) cylinder(r=4,h=3,$fn=10);",
+  "arm": "translate([0,0,157]) cylinder(r=3,h=3,$fn=10); translate([0,0,157]) rotate([0,90,0]) translate([0,0,0]) cylinder(r=1.5,h=0.01,$fn=6); translate([-1.5,-1.5,157]) cube([9,3,3]); translate([6,0,150]) cylinder(r=0.8,h=8,$fn=6);",
+  "lantern": "translate([6,0,146]) cube([9,9,12],center=true); translate([6,0,153]) cylinder(r1=7,r2=1,h=8,$fn=4);"
+ },
+ "tints": {
+  "base": "#33363b",
+  "post": "#33363b",
+  "arm": "#2a2d31",
+  "lantern": "#ffdf9e"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Gate",
+  "units": "cm",
+  "seed": 19,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule frame(){for(x=[-46,46]) box(x,0,0,8,8,70);for(z=[3,59]) box(0,0,z,86,8,8);}\nmodule pickets(){for(i=[-3:3]) box(i*12,1,9,10,4,53);}\nmodule brace(){link([-42,-3.5,9],[42,-3.5,60],8,3);}\nmodule hardware(){for(z=[8,57]) box(-38,-4.5,z,21,1.5,4);box(41,-4.5,43,10,2,3);}\n",
+  "parts": {
+    "frame": "frame();",
+    "pickets": "pickets();",
+    "brace": "brace();",
+    "hardware": "hardware();"
+  },
+  "tints": {
+    "frame": "#8f6f47",
+    "pickets": "#a48359",
+    "brace": "#8f6f47",
+    "hardware": "#3f3f3f"
+  }
+}

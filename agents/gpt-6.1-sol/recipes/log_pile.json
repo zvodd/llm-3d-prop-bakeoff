@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Stacked Firewood Logs",
+  "units": "cm",
+  "seed": 18,
+  "program": "module logs(r,depth){for(i=[0:2])translate([-27+i*27,0,12])rotate([90,0,0])cylinder(h=depth,r=r,center=true,$fn=12);for(i=[0:1])translate([-13.5+i*27,1,30])rotate([90,0,0])cylinder(h=depth,r=r,center=true,$fn=12);} ",
+  "parts": {
+    "bark": "logs(12,40);",
+    "cut_ends": "logs(10.5,40.4);",
+    "heartwood": "logs(5.5,40.6);"
+  },
+  "tints": {
+    "bark": "#5c4229",
+    "cut_ends": "#c9a97a",
+    "heartwood": "#a78151"
+  }
+}

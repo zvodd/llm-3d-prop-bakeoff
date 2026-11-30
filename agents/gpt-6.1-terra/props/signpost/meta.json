@@ -1,0 +1,84 @@
+{
+  "prop_id": "signpost",
+  "title": "Wooden Signpost",
+  "ref": "wooden-signpost-3c6929af",
+  "units": "cm",
+  "seed": 12,
+  "parts": [
+    "boards",
+    "post"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "signpost.glb",
+      "sha256": "df3b2f935f2b03d8e7b2de6828bfe3daef840f28c0171b7bce9bfecdd209db1e"
+    },
+    "stl": {
+      "file": "signpost.stl",
+      "sha256": "dfc153b4f4648183ab86da4bfba49b3b5c36036d7b042ec78ef70680c3495911"
+    },
+    "preview": {
+      "file": "signpost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -17,
+        -2.5,
+        0
+      ],
+      "max": [
+        17,
+        2.5,
+        100
+      ]
+    },
+    "size": [
+      34,
+      5,
+      100
+    ],
+    "volume_mm3": 4260.789,
+    "surface_area_mm2": 3681.9645,
+    "triangles": 60,
+    "parts": [
+      {
+        "name": "boards",
+        "bbox": {
+          "min": [
+            -17,
+            -1.5,
+            52
+          ],
+          "max": [
+            17,
+            1.5,
+            83
+          ]
+        },
+        "volume_mm3": 1760.789,
+        "triangles": 48
+      },
+      {
+        "name": "post",
+        "bbox": {
+          "min": [
+            -2.5,
+            -2.5,
+            0
+          ],
+          "max": [
+            2.5,
+            2.5,
+            100
+          ]
+        },
+        "volume_mm3": 2500,
+        "triangles": 12
+      }
+    ],
+    "checksum": "8f70e3c62a97895bbd611234f3e0cfe33cdc5b0929eea20870306f84f45cfd19"
+  },
+  "seconds": 2.1
+}

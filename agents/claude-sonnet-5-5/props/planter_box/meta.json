@@ -1,0 +1,120 @@
+{
+  "prop_id": "planter_box",
+  "title": "Planter Box",
+  "ref": "planter-box-0930ba90",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "box",
+    "flowers",
+    "soil",
+    "stems"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "planter_box.glb",
+      "sha256": "6c8bc5327d7a9eb8d96559bc0cf5a3aef9285ffa3adf6d4442279824508e42ad"
+    },
+    "stl": {
+      "file": "planter_box.stl",
+      "sha256": "2ad8f95b8787d4528b5f6c80fb6706398f51d411dc2304b03c825ec4411ed085"
+    },
+    "preview": {
+      "file": "planter_box-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15,
+        0
+      ],
+      "max": [
+        40,
+        15,
+        41.8042
+      ]
+    },
+    "size": [
+      80,
+      30,
+      41.8042
+    ],
+    "volume_mm3": 23016.9912,
+    "surface_area_mm2": 19902.8665,
+    "triangles": 504,
+    "parts": [
+      {
+        "name": "box",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            0
+          ],
+          "max": [
+            40,
+            15,
+            24
+          ]
+        },
+        "volume_mm3": 16104,
+        "triangles": 28
+      },
+      {
+        "name": "flowers",
+        "bbox": {
+          "min": [
+            -31,
+            -6.8042,
+            30.1958
+          ],
+          "max": [
+            31,
+            6.8042,
+            41.8042
+          ]
+        },
+        "volume_mm3": 908.5039,
+        "triangles": 384
+      },
+      {
+        "name": "soil",
+        "bbox": {
+          "min": [
+            -38,
+            -13,
+            20.5
+          ],
+          "max": [
+            38,
+            13,
+            23.5
+          ]
+        },
+        "volume_mm3": 5928,
+        "triangles": 12
+      },
+      {
+        "name": "stems",
+        "bbox": {
+          "min": [
+            -27.8,
+            -3.6928,
+            22
+          ],
+          "max": [
+            27.8,
+            3.6928,
+            36
+          ]
+        },
+        "volume_mm3": 76.4873,
+        "triangles": 80
+      }
+    ],
+    "checksum": "e685a59ecf6442c1bb46d926c3c630487815e248e0dca0957d880e83aee71828"
+  },
+  "seconds": 3.02
+}

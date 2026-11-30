@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Flower Planter Box",
+  "units": "cm",
+  "seed": 122,
+  "program": "module stem_and_leaves(x, y, h, tx, ty) { translate([x, y, 20]) union() { hull() { sphere(r=1.0, $fn=8); translate([tx, ty, h]) sphere(r=0.85, $fn=8); } rotate([15, -25, 30]) translate([2.5, 0, h*0.45]) scale([2.8, 1.3, 0.45]) sphere(r=1, $fn=8); rotate([-15, 25, -140]) translate([2.5, 0, h*0.6]) scale([2.6, 1.2, 0.45]) sphere(r=1, $fn=8); } } module blossom(x, y, z, rx, ry, s) { translate([x, y, z]) rotate([rx, ry, 0]) scale([s, s, s]) union() { for (a = [0 : 4]) rotate([0, 0, a * 72]) translate([2.4, 0, 0]) rotate([0, -18, 0]) scale([1.4, 1.0, 0.55]) sphere(r=1.4, $fn=10); translate([0, 0, 0.6]) sphere(r=1.4, $fn=10); } }",
+  "parts": {
+    "planter_wood": "union() { for (sx = [-1, 1]) for (sy = [-1, 1]) translate([sx * 37, sy * 12, 11.5]) cube([5, 5, 23], center=true); translate([0, 0, 4]) cube([74, 24, 2.5], center=true); for (z = [8, 15.5]) { for (sy = [-1, 1]) translate([0, sy * 12.2, z]) cube([74, 2.6, 6.8], center=true); for (sx = [-1, 1]) translate([sx * 37.2, 0, z]) cube([2.6, 24, 6.8], center=true); } difference() { translate([0, 0, 21.8]) cube([80, 30, 2.6], center=true); translate([0, 0, 21.8]) cube([71, 21, 4], center=true); } }",
+    "soil": "union() { translate([0, 0, 12.5]) cube([71.5, 21.5, 16], center=true); translate([0, 0, 20.5]) scale([34, 9.8, 2.2]) sphere(r=1, $fn=16); }",
+    "stems": "union() { stem_and_leaves(-24, -2, 15, -2, 1); stem_and_leaves(-11, 3, 18, 1, 2); stem_and_leaves(2, -3, 16, 0, -2); stem_and_leaves(14, 2, 17.5, 2, 1); stem_and_leaves(26, -1, 14, 2, -1); }",
+    "flowers": "union() { blossom(-26, -1, 35.5, 10, -12, 1.05); blossom(-10, 5, 38.5, -12, 8, 1.15); blossom(2, -5, 36.5, 14, 5, 1.0); blossom(16, 3, 38.0, -8, 12, 1.1); blossom(28, -2, 34.5, 10, 14, 0.95); }"
+  },
+  "tints": {
+    "planter_wood": "#7a5a38",
+    "soil": "#4a3a2a",
+    "stems": "#3d6e38",
+    "flowers": "#c94f7c"
+  }
+}

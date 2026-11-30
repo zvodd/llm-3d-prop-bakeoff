@@ -1,0 +1,156 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-9a70183f",
+  "units": "cm",
+  "seed": 33,
+  "parts": [
+    "aprons",
+    "counter",
+    "posts",
+    "ridge",
+    "roof",
+    "skirting"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "f1837ae054253903a05a793842532806ef33847c3fe394407f80ab2f3178116b"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "f10a03b669d4e67dfcfa688d495f43844d35d096bdb14b198f56ed2f71ab70b8"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -70,
+        -37,
+        0
+      ],
+      "max": [
+        70,
+        37,
+        120.5
+      ]
+    },
+    "size": [
+      140,
+      74,
+      120.5
+    ],
+    "volume_mm3": 160469.7976,
+    "surface_area_mm2": 91026.9995,
+    "triangles": 360,
+    "parts": [
+      {
+        "name": "aprons",
+        "bbox": {
+          "min": [
+            -61,
+            -32,
+            45
+          ],
+          "max": [
+            61,
+            32,
+            53
+          ]
+        },
+        "volume_mm3": 7808,
+        "triangles": 24
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -70,
+            -35,
+            39
+          ],
+          "max": [
+            70,
+            35,
+            45
+          ]
+        },
+        "volume_mm3": 58800,
+        "triangles": 12
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -69,
+            -34,
+            0
+          ],
+          "max": [
+            69,
+            34,
+            120
+          ]
+        },
+        "volume_mm3": 30720,
+        "triangles": 48
+      },
+      {
+        "name": "ridge",
+        "bbox": {
+          "min": [
+            -70,
+            -4,
+            115.5
+          ],
+          "max": [
+            70,
+            4,
+            120.5
+          ]
+        },
+        "volume_mm3": 5600,
+        "triangles": 12
+      },
+      {
+        "name": "roof",
+        "bbox": {
+          "min": [
+            -68.35,
+            -37,
+            114.5
+          ],
+          "max": [
+            68.35,
+            37,
+            119
+          ]
+        },
+        "volume_mm3": 30613.7976,
+        "triangles": 252
+      },
+      {
+        "name": "skirting",
+        "bbox": {
+          "min": [
+            -68,
+            -33,
+            37.5
+          ],
+          "max": [
+            68,
+            33,
+            40.5
+          ]
+        },
+        "volume_mm3": 26928,
+        "triangles": 12
+      }
+    ],
+    "checksum": "64c63ac0e6d86ab15d3bde635fa224e4147994a63b8f8da601742d89610312b7"
+  },
+  "seconds": 15.51
+}

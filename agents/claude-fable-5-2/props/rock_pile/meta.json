@@ -1,0 +1,102 @@
+{
+  "prop_id": "rock_pile",
+  "title": "Scattered Rocks",
+  "ref": "scattered-rocks-7aba087d",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "rocks_large",
+    "rocks_mid",
+    "rocks_small"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "rock_pile.glb",
+      "sha256": "d70a551f1d2d3c29d7b5bbe77713728fde018ef670f414c5d5a47f8f98787d14"
+    },
+    "stl": {
+      "file": "rock_pile.stl",
+      "sha256": "3968c80b2d33ba072794af5276cd0912addd17bca0eb856c6e823e9f1704e89c"
+    },
+    "preview": {
+      "file": "rock_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -38.5033,
+        -38.7418,
+        0
+      ],
+      "max": [
+        38.7064,
+        32.0429,
+        27.3719
+      ]
+    },
+    "size": [
+      77.2098,
+      70.7846,
+      27.3719
+    ],
+    "volume_mm3": 51760.8925,
+    "surface_area_mm2": 12963.5627,
+    "triangles": 340,
+    "parts": [
+      {
+        "name": "rocks_large",
+        "bbox": {
+          "min": [
+            -35.8835,
+            -32.7914,
+            0
+          ],
+          "max": [
+            32.9192,
+            27.6138,
+            27.3719
+          ]
+        },
+        "volume_mm3": 35130.5205,
+        "triangles": 106
+      },
+      {
+        "name": "rocks_mid",
+        "bbox": {
+          "min": [
+            -33.5754,
+            -35.4052,
+            0
+          ],
+          "max": [
+            33.9694,
+            32.0429,
+            17.5372
+          ]
+        },
+        "volume_mm3": 14224.3006,
+        "triangles": 98
+      },
+      {
+        "name": "rocks_small",
+        "bbox": {
+          "min": [
+            -38.5033,
+            -38.7418,
+            0
+          ],
+          "max": [
+            38.7064,
+            6.5568,
+            10.0899
+          ]
+        },
+        "volume_mm3": 2406.0714,
+        "triangles": 136
+      }
+    ],
+    "checksum": "67ac2e6a67eda1fe2ecfb8eca94f28db6f6ceb894368c6a17445cc2deaff5b60"
+  },
+  "seconds": 2.84
+}

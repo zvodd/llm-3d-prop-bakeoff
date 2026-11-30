@@ -1,0 +1,15 @@
+{
+  "name": "proj_props_bakeoff",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "scadify": "^0.1.0",
+    "three": "^0.187.0"
+  }
+}

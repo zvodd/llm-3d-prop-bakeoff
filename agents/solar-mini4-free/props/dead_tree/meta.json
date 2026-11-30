@@ -1,0 +1,138 @@
+{
+  "prop_id": "dead_tree",
+  "title": "Dead Bare Tree",
+  "ref": "dead-bare-tree-73efc783",
+  "units": "cm",
+  "seed": 21,
+  "parts": [
+    "branch1",
+    "branch2",
+    "branch3",
+    "branch4",
+    "trunk"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "dead_tree.glb",
+      "sha256": "fc0722e2cbf177a5166e6b14fc5db28f25078de473dbb706d5b20c6b2d080379"
+    },
+    "stl": {
+      "file": "dead_tree.stl",
+      "sha256": "e9ee2fb330ef1d9c9f69d678b675c897a2e99c53d1b58be16ffa88d5ff5895cb"
+    },
+    "preview": {
+      "file": "dead_tree-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -12.5827,
+        -9.9452,
+        -25
+      ],
+      "max": [
+        12.1997,
+        9.9452,
+        62.1222
+      ]
+    },
+    "size": [
+      24.7824,
+      19.8904,
+      87.1222
+    ],
+    "volume_mm3": 13367.8671,
+    "surface_area_mm2": 5267.9685,
+    "triangles": 280,
+    "parts": [
+      {
+        "name": "branch1",
+        "bbox": {
+          "min": [
+            -9.5776,
+            -3.9708,
+            22.1801
+          ],
+          "max": [
+            10.5992,
+            3.9708,
+            62.1222
+          ]
+        },
+        "volume_mm3": 1490.2123,
+        "triangles": 48
+      },
+      {
+        "name": "branch2",
+        "bbox": {
+          "min": [
+            -10.4394,
+            -3.4644,
+            21.1259
+          ],
+          "max": [
+            9.6616,
+            3.4644,
+            55.3396
+          ]
+        },
+        "volume_mm3": 945.3329,
+        "triangles": 40
+      },
+      {
+        "name": "branch3",
+        "bbox": {
+          "min": [
+            -2.3889,
+            -3.4644,
+            32.5251
+          ],
+          "max": [
+            2.8284,
+            3.4644,
+            37.7282
+          ]
+        },
+        "volume_mm3": 31.4698,
+        "triangles": 40
+      },
+      {
+        "name": "branch4",
+        "bbox": {
+          "min": [
+            -12.5827,
+            -2.8532,
+            19.1363
+          ],
+          "max": [
+            12.1997,
+            2.8532,
+            47.1851
+          ]
+        },
+        "volume_mm3": 713.1793,
+        "triangles": 36
+      },
+      {
+        "name": "trunk",
+        "bbox": {
+          "min": [
+            -10,
+            -9.9452,
+            -25
+          ],
+          "max": [
+            10,
+            9.9452,
+            25
+          ]
+        },
+        "volume_mm3": 10187.6728,
+        "triangles": 116
+      }
+    ],
+    "checksum": "36e1ce031c5a9168e048eb3b721abcaa899acb172844aa45c7bd6f9b12aea09a"
+  },
+  "seconds": 2.88
+}

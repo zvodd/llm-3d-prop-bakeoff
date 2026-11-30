@@ -1,0 +1,27 @@
+{
+ "kind": "scad",
+ "title": "Market Stall",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "posts": "translate([-64,-29,50.5]) cube([5,5,101],center=true); translate([64,-29,50.5]) cube([5,5,101],center=true); translate([-64,29,58]) cube([5,5,116],center=true); translate([64,29,58]) cube([5,5,116],center=true); hull(){translate([-64,-30,101.2]) cube([3.4,3.4,3.4],center=true); translate([-64,30,115.2]) cube([3.4,3.4,3.4],center=true);} hull(){translate([64,-30,101.2]) cube([3.4,3.4,3.4],center=true); translate([64,30,115.2]) cube([3.4,3.4,3.4],center=true);} translate([0,-29,99.2]) cube([126,3,3.4],center=true); translate([0,29,113.7]) cube([126,3,3.4],center=true);",
+  "counter": "translate([0,-24,52]) cube([134,13.3,4],center=true); translate([0,-10.3,52]) cube([134,13.3,4],center=true); translate([0,3.4,52]) cube([134,13.3,4],center=true); translate([0,17.1,52]) cube([134,13.3,4],center=true);",
+  "panels": "translate([-54,-27,29]) cube([13.4,2,40],center=true); translate([-40.5,-27,29]) cube([13.4,2,40],center=true); translate([-27,-27,29]) cube([13.4,2,40],center=true); translate([-13.5,-27,29]) cube([13.4,2,40],center=true); translate([0,-27,29]) cube([13.4,2,40],center=true); translate([13.5,-27,29]) cube([13.4,2,40],center=true); translate([27,-27,29]) cube([13.4,2,40],center=true); translate([40.5,-27,29]) cube([13.4,2,40],center=true); translate([54,-27,29]) cube([13.4,2,40],center=true); translate([-63,-2,29]) cube([2,46,40],center=true); translate([63,-2,29]) cube([2,46,40],center=true);",
+  "frame": "translate([0,-27.5,7]) cube([124,3,4],center=true); translate([0,-27.5,48]) cube([124,3,4],center=true); translate([0,26,48]) cube([124,3,4],center=true); translate([0,-4,23]) cube([124,40,2],center=true);",
+  "awning_red": "translate([-65,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-65,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([-45,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-45,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([-25,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-25,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([-5,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-5,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([15,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([15,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([35,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([35,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([55,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([55,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); }",
+  "awning_white": "translate([-55,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-55,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([-35,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-35,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([-15,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([-15,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([5,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([5,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([25,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([25,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([45,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([45,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); } translate([65,0,110.5]) rotate([12.88,0,0]) cube([10,71.6,1.6],center=true); translate([65,-34.6,98.4]) hull(){ cube([10,0.8,6],center=true); translate([0,0,-4.5]) cube([5,0.8,1],center=true); }",
+  "goods": "translate([-40,-4,58.5]) cube([22,16,9],center=true); translate([38,2,58]) rotate([0,0,8]) cube([20,15,8],center=true); translate([-46,-8,64]) sphere(r=3.6,$fn=8); translate([-46,0,64]) sphere(r=3.6,$fn=8); translate([-40,-8,64]) sphere(r=3.6,$fn=8); translate([-40,0,64]) sphere(r=3.6,$fn=8); translate([-34,-8,64]) sphere(r=3.6,$fn=8); translate([-34,0,64]) sphere(r=3.6,$fn=8);",
+  "produce": "translate([32.5,-1.6,63]) sphere(r=3.3,$fn=8); translate([32.5,5.6,63]) sphere(r=3.3,$fn=8); translate([38,-1.6,63]) sphere(r=3.3,$fn=8); translate([38,5.6,63]) sphere(r=3.3,$fn=8); translate([43.5,-1.6,63]) sphere(r=3.3,$fn=8); translate([43.5,5.6,63]) sphere(r=3.3,$fn=8); translate([2,0,54]) cylinder(h=9,r1=6,r2=7.5,$fn=10);"
+ },
+ "tints": {
+  "posts": "#5c4426",
+  "counter": "#8f6f47",
+  "panels": "#84653f",
+  "frame": "#5c4426",
+  "awning_red": "#c34f4f",
+  "awning_white": "#efe6d2",
+  "goods": "#9a7b52",
+  "produce": "#d98a2b"
+ }
+}

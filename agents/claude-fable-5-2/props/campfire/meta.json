@@ -1,0 +1,174 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire Ring",
+  "ref": "campfire-ring-2c002e0c",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "ash",
+    "embers",
+    "flame",
+    "flame_core",
+    "logs",
+    "stones",
+    "stones_dark"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "7e30a5bb213a8b81ce2e9f51b265f46aa1038b1406847768c27f572f98696a82"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "1531e3d62b758771e2066c8ecfdfc32994cf6bfdbfbc4eda4a002ea13b3692a9"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -31.8086,
+        -31.3879,
+        0
+      ],
+      "max": [
+        33.9628,
+        31.5013,
+        29.5
+      ]
+    },
+    "size": [
+      65.7714,
+      62.8892,
+      29.5
+    ],
+    "volume_mm3": 11750.9404,
+    "surface_area_mm2": 10320.249,
+    "triangles": 1736,
+    "parts": [
+      {
+        "name": "ash",
+        "bbox": {
+          "min": [
+            -22,
+            -21.4484,
+            0
+          ],
+          "max": [
+            22,
+            21.4484,
+            1.2
+          ]
+        },
+        "volume_mm3": 1763.9978,
+        "triangles": 52
+      },
+      {
+        "name": "embers",
+        "bbox": {
+          "min": [
+            -12.3821,
+            -8.558,
+            0.2747
+          ],
+          "max": [
+            10.2145,
+            11.7321,
+            2.9253
+          ]
+        },
+        "volume_mm3": 105.84,
+        "triangles": 192
+      },
+      {
+        "name": "flame",
+        "bbox": {
+          "min": [
+            -7.9109,
+            -7.5,
+            6.1775
+          ],
+          "max": [
+            8.339,
+            8.5873,
+            29.5
+          ]
+        },
+        "volume_mm3": 1678.3706,
+        "triangles": 176
+      },
+      {
+        "name": "flame_core",
+        "bbox": {
+          "min": [
+            -3.1,
+            -9.1837,
+            7
+          ],
+          "max": [
+            6.1,
+            -1.2163,
+            21
+          ]
+        },
+        "volume_mm3": 396.0161,
+        "triangles": 32
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -19.8516,
+            -19.5516,
+            0.4284
+          ],
+          "max": [
+            21.4816,
+            21.5916,
+            19.4021
+          ]
+        },
+        "volume_mm3": 2846.1805,
+        "triangles": 758
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -31.8086,
+            -31.3879,
+            0
+          ],
+          "max": [
+            27.2244,
+            31.2728,
+            8.505
+          ]
+        },
+        "volume_mm3": 2904.5054,
+        "triangles": 332
+      },
+      {
+        "name": "stones_dark",
+        "bbox": {
+          "min": [
+            -27.4018,
+            -23.3851,
+            0
+          ],
+          "max": [
+            33.9628,
+            31.5013,
+            7.5443
+          ]
+        },
+        "volume_mm3": 2056.03,
+        "triangles": 194
+      }
+    ],
+    "checksum": "131e510d08f26c66c89d026de0a59928827e9daa9043a31482b76b91faafb91f"
+  },
+  "seconds": 4.89
+}

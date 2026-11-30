@@ -1,0 +1,120 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-675251f3",
+  "units": "cm",
+  "seed": 20,
+  "parts": [
+    "bracket",
+    "case",
+    "light",
+    "pedestal"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "c3f31ea5f78f6b4dc122e7300052d9c7d10cacacca1f806e1f16f051aed18952"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "47405a2baba2c11114e17a13e35f156595c43fa6d762999cc1fae9fe4ea99264"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -10,
+        -5,
+        0
+      ],
+      "max": [
+        10.8083,
+        5,
+        180
+      ]
+    },
+    "size": [
+      20.8083,
+      10,
+      180
+    ],
+    "volume_mm3": 4008.3698,
+    "surface_area_mm2": 3762.5323,
+    "triangles": 476,
+    "parts": [
+      {
+        "name": "bracket",
+        "bbox": {
+          "min": [
+            -6.1087,
+            -1.1087,
+            168.2609
+          ],
+          "max": [
+            6.9239,
+            1.1087,
+            175.9239
+          ]
+        },
+        "volume_mm3": 54.5831,
+        "triangles": 124
+      },
+      {
+        "name": "case",
+        "bbox": {
+          "min": [
+            1.1917,
+            -4.8083,
+            152
+          ],
+          "max": [
+            10.8083,
+            4.8083,
+            170
+          ]
+        },
+        "volume_mm3": 292.3867,
+        "triangles": 104
+      },
+      {
+        "name": "light",
+        "bbox": {
+          "min": [
+            2.5,
+            -3.5,
+            154
+          ],
+          "max": [
+            9.5,
+            3.5,
+            166
+          ]
+        },
+        "volume_mm3": 588,
+        "triangles": 12
+      },
+      {
+        "name": "pedestal",
+        "bbox": {
+          "min": [
+            -10,
+            -5,
+            0
+          ],
+          "max": [
+            0,
+            5,
+            180
+          ]
+        },
+        "volume_mm3": 3073.4,
+        "triangles": 236
+      }
+    ],
+    "checksum": "85120192818a5116f428ab529525e1d99573dd9cd4dcb1e09cd518372467b3c7"
+  },
+  "seconds": 3.25
+}

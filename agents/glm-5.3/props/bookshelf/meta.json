@@ -1,0 +1,138 @@
+{
+  "prop_id": "bookshelf",
+  "title": "Bookshelf",
+  "ref": "bookshelf-86611917",
+  "units": "cm",
+  "seed": 26,
+  "parts": [
+    "back",
+    "books_a",
+    "books_b",
+    "shelves",
+    "sides"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bookshelf.glb",
+      "sha256": "22ccbaafdcc3158c1c7406069bccf11eabb00281a8f92441f8f8e8016a7f83d3"
+    },
+    "stl": {
+      "file": "bookshelf.stl",
+      "sha256": "4b8956951cd539848b20f0b0fc99335071eaa1e324f92104b0a577e2f61a1194"
+    },
+    "preview": {
+      "file": "bookshelf-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15.5,
+        -0.5
+      ],
+      "max": [
+        40,
+        15,
+        120
+      ]
+    },
+    "size": [
+      80,
+      30.5,
+      120.5
+    ],
+    "volume_mm3": 116987.9973,
+    "surface_area_mm2": 80633.5995,
+    "triangles": 300,
+    "parts": [
+      {
+        "name": "back",
+        "bbox": {
+          "min": [
+            -37,
+            -15.5,
+            3
+          ],
+          "max": [
+            37,
+            -13.5,
+            117
+          ]
+        },
+        "volume_mm3": 16872,
+        "triangles": 12
+      },
+      {
+        "name": "books_a",
+        "bbox": {
+          "min": [
+            -33.1,
+            -10,
+            -0.5
+          ],
+          "max": [
+            32.3,
+            10,
+            26.5
+          ]
+        },
+        "volume_mm3": 25667.9984,
+        "triangles": 108
+      },
+      {
+        "name": "books_b",
+        "bbox": {
+          "min": [
+            -31.1,
+            -10,
+            73.5
+          ],
+          "max": [
+            34.3,
+            10,
+            100.5
+          ]
+        },
+        "volume_mm3": 25667.9989,
+        "triangles": 108
+      },
+      {
+        "name": "shelves",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            1.5
+          ],
+          "max": [
+            40,
+            15,
+            115.5
+          ]
+        },
+        "volume_mm3": 27180,
+        "triangles": 48
+      },
+      {
+        "name": "sides",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            0
+          ],
+          "max": [
+            40,
+            15,
+            120
+          ]
+        },
+        "volume_mm3": 21600,
+        "triangles": 24
+      }
+    ],
+    "checksum": "c01eea21bcb740d661bb58a233ebf91929ed597a404e8ead2ed08c1631c2eeae"
+  },
+  "seconds": 12.9
+}

@@ -1,0 +1,15 @@
+{
+ "kind": "scad",
+ "title": "Dead Bare Tree",
+ "units": "cm",
+ "seed": 7,
+ "program": "module br(z,rx,rz,l,r){ translate([0,0,z]) rotate([0,0,rz]) rotate([rx,0,0]) cylinder(r1=r,r2=r*0.3,h=l,$fn=8); }",
+ "parts": {
+  "trunk": "cylinder(r1=9,r2=6,h=45,$fn=10); translate([0,0,45]) rotate([6,0,0]) cylinder(r1=6,r2=3,h=35,$fn=10); translate([0,2,78]) rotate([-8,0,0]) cylinder(r1=3,r2=0.8,h=32,$fn=8);",
+  "branches": "br(35,50,0,40,3); br(55,-55,40,36,2.8); br(70,55,150,34,2.5); br(80,-45,-80,28,2);"
+ },
+ "tints": {
+  "trunk": "#6b5a48",
+  "branches": "#5c4c3c"
+ }
+}

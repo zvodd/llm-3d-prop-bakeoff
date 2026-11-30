@@ -1,0 +1,15 @@
+{
+ "kind": "scad",
+ "title": "Large Boulder",
+ "units": "cm",
+ "seed": 11,
+ "program": "module boulder(){ scale([1,1.12,1.02]) difference(){ hull(){ translate([0,0,22]) scale([46,36,44]) rotate([20,30,10]) sphere(r=1,$fn=7); translate([-24,8,16]) scale([26,30,30]) rotate([50,10,70]) sphere(r=1,$fn=6); translate([26,-8,12]) scale([24,28,26]) rotate([15,65,30]) sphere(r=1,$fn=5); translate([8,12,40]) scale([28,24,30]) rotate([70,25,45]) sphere(r=1,$fn=6); translate([-10,-18,10]) scale([30,20,22]) rotate([35,80,5]) sphere(r=1,$fn=5); } translate([0,0,-100]) cube([600,600,200],center=true); } } module chip(a,b,c){ difference(){ translate([0,0,c*0.3]) scale([a,b,c]) rotate([30,20,10]) sphere(r=1,$fn=6); translate([0,0,-100]) cube([600,600,200],center=true); } }",
+ "parts": {
+  "rock": "boulder();",
+  "base_shadow": "translate([2,0,0]) scale([0.9,0.9,0.12]) boulder();"
+ },
+ "tints": {
+  "rock": "#7d7d78",
+  "base_shadow": "#5f5f5a"
+ }
+}

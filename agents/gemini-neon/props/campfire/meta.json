@@ -1,0 +1,138 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire Ring",
+  "ref": "campfire-ring-4b6e981a",
+  "units": "cm",
+  "seed": 124,
+  "parts": [
+    "ashes",
+    "flame",
+    "flame_core",
+    "logs",
+    "stones"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "6aa7da4052b9db9f1cc6e0581890ce08d0f1b396f66ba7e5c621d7852e45e024"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "5fd9c61aa8ad1837d42fbdfb730521a4d445fb30f6cabef44b9ef81ea0761362"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -38.9823,
+        -38.5292,
+        -2.4861
+      ],
+      "max": [
+        37.2,
+        40.3074,
+        30
+      ]
+    },
+    "size": [
+      76.1823,
+      78.8366,
+      32.4861
+    ],
+    "volume_mm3": 31471.8473,
+    "surface_area_mm2": 17335.6146,
+    "triangles": 1036,
+    "parts": [
+      {
+        "name": "ashes",
+        "bbox": {
+          "min": [
+            -26,
+            -25.605,
+            0
+          ],
+          "max": [
+            26,
+            25.605,
+            3
+          ]
+        },
+        "volume_mm3": 6242.5518,
+        "triangles": 68
+      },
+      {
+        "name": "flame",
+        "bbox": {
+          "min": [
+            -10.5,
+            -10.5,
+            4.3985
+          ],
+          "max": [
+            11.358,
+            10.5,
+            30
+          ]
+        },
+        "volume_mm3": 2854.3403,
+        "triangles": 108
+      },
+      {
+        "name": "flame_core",
+        "bbox": {
+          "min": [
+            -5.8563,
+            -6.337,
+            8
+          ],
+          "max": [
+            6.5,
+            6.337,
+            23
+          ]
+        },
+        "volume_mm3": 625.9538,
+        "triangles": 24
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -23.182,
+            -21.5423,
+            -2.4861
+          ],
+          "max": [
+            23.7483,
+            24.1983,
+            15.4861
+          ]
+        },
+        "volume_mm3": 5512.911,
+        "triangles": 340
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -38.9823,
+            -38.5292,
+            0
+          ],
+          "max": [
+            37.2,
+            40.3074,
+            10.6834
+          ]
+        },
+        "volume_mm3": 16236.0903,
+        "triangles": 496
+      }
+    ],
+    "checksum": "a756378070d6b850d324b718e2f0221fc0354323176681296c48008542cc47c9"
+  },
+  "seconds": 3.62
+}

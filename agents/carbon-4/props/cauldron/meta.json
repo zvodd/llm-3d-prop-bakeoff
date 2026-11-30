@@ -1,0 +1,102 @@
+{
+  "prop_id": "cauldron",
+  "title": "Iron Cauldron",
+  "ref": "iron-cauldron-7ce3cc71",
+  "units": "cm",
+  "seed": 118,
+  "parts": [
+    "handle",
+    "pot",
+    "rim_and_legs"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "cauldron.glb",
+      "sha256": "e400c78dfa4a210dd3f2cf490a687a734b8198c691f406afc030c89d1744b359"
+    },
+    "stl": {
+      "file": "cauldron.stl",
+      "sha256": "167bc700f7a50588626a7c3dd41eca7d3602972fc3093052e312ebe5338ba4c4"
+    },
+    "preview": {
+      "file": "cauldron-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -24.2,
+        -23.7947,
+        0
+      ],
+      "max": [
+        24.2,
+        23.7947,
+        49.1087
+      ]
+    },
+    "size": [
+      48.4,
+      47.5894,
+      49.1087
+    ],
+    "volume_mm3": 17496.4047,
+    "surface_area_mm2": 12326.2557,
+    "triangles": 1730,
+    "parts": [
+      {
+        "name": "handle",
+        "bbox": {
+          "min": [
+            -24.2,
+            -2,
+            31.75
+          ],
+          "max": [
+            24.2,
+            13.1087,
+            49.1087
+          ]
+        },
+        "volume_mm3": 367.9615,
+        "triangles": 248
+      },
+      {
+        "name": "pot",
+        "bbox": {
+          "min": [
+            -23.7947,
+            -23.7947,
+            3.4402
+          ],
+          "max": [
+            23.7947,
+            23.7947,
+            34
+          ]
+        },
+        "volume_mm3": 14796.7235,
+        "triangles": 1008
+      },
+      {
+        "name": "rim_and_legs",
+        "bbox": {
+          "min": [
+            -22.8,
+            -22.8,
+            0
+          ],
+          "max": [
+            22.8,
+            22.8,
+            39.3
+          ]
+        },
+        "volume_mm3": 2331.7197,
+        "triangles": 474
+      }
+    ],
+    "checksum": "43e8dc18e2394b1da58df09c6afad6b6ecdb52a4bb8b6162d40634f13a7fe798"
+  },
+  "seconds": 6.21
+}

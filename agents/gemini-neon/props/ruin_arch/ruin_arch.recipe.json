@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Ruin Arch",
+  "units": "cm",
+  "seed": 125,
+  "program": "module intact_pillar() { union() { translate([-22, 0, 5]) cube([20, 26, 10], center=true); translate([-22, 0, 17]) cube([16.5, 22, 13], center=true); translate([-21.5, 0.5, 31]) cube([16, 21.5, 14], center=true); translate([-22.2, -0.4, 45]) cube([16.2, 22, 13], center=true); translate([-21.8, 0, 57.5]) cube([18.5, 24, 10], center=true); } }\nmodule broken_pillar() { union() { translate([22, 0, 5]) cube([20, 26, 10], center=true); translate([22, 0, 17]) cube([16.5, 22, 13], center=true); translate([22.4, -0.5, 31]) cube([16, 21, 13], center=true); difference() { translate([21.5, 0.5, 42]) cube([15, 20, 10], center=true); translate([27, 4, 48]) rotate([18, 32, 0]) cube([18, 22, 14], center=true); } } }\nmodule broken_arch_lintel() { union() { translate([-17, 0, 67]) rotate([0, 14, 0]) cube([14, 21, 12], center=true); translate([-7, 0, 74]) rotate([0, 6, 0]) cube([15, 20.5, 11], center=true); difference() { translate([6, 0, 74.5]) rotate([0, -10, 0]) cube([14, 20, 11], center=true); translate([13, -3, 76]) rotate([12, 35, 10]) cube([14, 26, 16], center=true); } } }\nmodule fallen_rubble() { union() { translate([24, 15, 5]) rotate([10, -15, 25]) cube([13, 11, 9], center=true); translate([12, -13, 3.5]) rotate([-8, 12, 48]) cube([10, 9, 7], center=true); translate([33, -6, 3]) rotate([5, 20, 15]) cube([8, 8, 6], center=true); } }",
+  "parts": {
+    "pillar_intact": "intact_pillar();",
+    "pillar_broken": "broken_pillar();",
+    "arch_top": "broken_arch_lintel();",
+    "rubble": "fallen_rubble();"
+  },
+  "tints": {
+    "pillar_intact": "#8d8a80",
+    "pillar_broken": "#858278",
+    "arch_top": "#949187",
+    "rubble": "#78756c"
+  }
+}

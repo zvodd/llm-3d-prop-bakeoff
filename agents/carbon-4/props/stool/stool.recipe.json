@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Stool",
+  "units": "cm",
+  "seed": 115,
+  "program": "module splayed_leg(a) { rotate([0, 0, a]) hull() { translate([12.2, 0, 1.2]) cylinder(h=2.4, r=1.8, center=true, $fn=12); translate([7.2, 0, 45.5]) cylinder(h=2.0, r=2.3, center=true, $fn=12); } } module rung(a, z, r_dist) { rotate([0, 0, a]) hull() { translate([r_dist, 0, z]) sphere(r=1.35, $fn=10); rotate([0, 0, 90]) translate([r_dist, 0, z]) sphere(r=1.35, $fn=10); } }",
+  "parts": {
+    "seat": "difference() { union() { translate([0, 0, 45.2]) cylinder(h=2.0, r1=13.5, r2=14.8, $fn=24); translate([0, 0, 47.2]) cylinder(h=2.0, r=14.8, $fn=24); translate([0, 0, 49.2]) cylinder(h=0.8, r1=14.8, r2=13.8, $fn=24); } for (y = [-6.5, 0, 6.5]) translate([0, y, 50]) cube([30, 0.5, 0.8], center=true); }",
+    "legs": "difference() { union() { for (a = [45, 135, 225, 315]) splayed_leg(a); } translate([0, 0, -5]) cube([40, 40, 10], center=true); }",
+    "rungs": "union() { rung(45, 16, 10.6); rung(225, 16, 10.6); rung(135, 22, 10.0); rung(315, 22, 10.0); }"
+  },
+  "tints": {
+    "seat": "#8a6a43",
+    "legs": "#745836",
+    "rungs": "#664c2e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "scad",
+  "title": "Stone Well",
+  "units": "cm",
+  "seed": 31,
+  "program": "module stone(a,z){rotate([0,0,a])translate([0,0,z])rotate_extrude(angle=28,$fn=48)translate([31,0])square([14,10]);}",
+  "parts": {
+    "stone_courses": "for(k=[0:3])for(i=[0:11])stone(i*30+(k%2)*15,k*10);",
+    "coping": "for(i=[0:11])rotate([0,0,i*30])translate([0,0,40])rotate_extrude(angle=29,$fn=48)translate([29,0])square([16,5]);",
+    "dark_water": "translate([0,0,4])cylinder(h=1,r=30,$fn=48);",
+    "timber_posts": "for(x=[-37,37])translate([x,0,62])cube([7,8,50],center=true);",
+    "crossbeam": "translate([0,0,86])cube([86,10,8],center=true);",
+    "spindle": "translate([0,0,68])rotate([0,90,0])cylinder(h=80,r=3,center=true,$fn=12);",
+    "rope": "translate([0,0,24])cylinder(h=44,r=0.7,$fn=8);"
+  },
+  "tints": {
+    "stone_courses": "#8a8a84",
+    "coping": "#a09f94",
+    "dark_water": "#263a3a",
+    "timber_posts": "#6b4a2a",
+    "crossbeam": "#785533",
+    "spindle": "#58402b",
+    "rope": "#b7a075"
+  }
+}

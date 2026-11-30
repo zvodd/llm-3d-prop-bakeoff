@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Barrel",
+  "units": "cm",
+  "seed": 102,
+  "program": "module stave_profile(r_mid, r_end, h, w) { hull() { translate([r_end, 0, 2]) cube([3.2, w, 4], center=true); translate([r_mid, 0, h*0.32]) cube([3.4, w*1.12, 4], center=true); translate([r_mid, 0, h*0.68]) cube([3.4, w*1.12, 4], center=true); translate([r_end, 0, h-2]) cube([3.2, w, 4], center=true); } }\nmodule barrel_staves() { for (i = [0:15]) { rotate([0, 0, i * 22.5]) stave_profile(23.5, 19.2, 80, 7.3); } }\nmodule hoop_ring(r, z, h) { difference() { translate([0, 0, z]) cylinder(h=h, r=r+1.0, center=true, $fn=32); translate([0, 0, z]) cylinder(h=h+2, r=r-0.6, center=true, $fn=32); } }\nmodule end_cap(z) { translate([0, 0, z]) cylinder(h=3, r=19.2, center=true, $fn=28); }\nmodule bung_plug() { translate([24.6, 0, 40]) rotate([0, 90, 0]) cylinder(h=2.5, r=2.0, center=true, $fn=16); }",
+  "parts": {
+    "staves": "barrel_staves();",
+    "ends": "end_cap(4); end_cap(76);",
+    "hoops": "hoop_ring(21.6, 11, 4.2); hoop_ring(24.8, 28, 3.8); hoop_ring(24.8, 52, 3.8); hoop_ring(21.6, 69, 4.2);",
+    "bung": "bung_plug();"
+  },
+  "tints": {
+    "staves": "#7d5a34",
+    "ends": "#6b4c2a",
+    "hoops": "#4a4a4a",
+    "bung": "#5c3f22"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-a0dfbd82",
+  "units": "cm",
+  "seed": 21,
+  "parts": [
+    "cage",
+    "hanger",
+    "panels"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "a27f80d3747fb5f9655bc8f25bc9eb880e7653e1498ed5185a89a18e29b1c300"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "4c7321776e4d3348028fdf693ccef9079187a9e764ff7eba508155829a0023f2"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -14.9977,
+        -14.9977,
+        0
+      ],
+      "max": [
+        14.9977,
+        14.9977,
+        39.7391
+      ]
+    },
+    "size": [
+      29.9955,
+      29.9955,
+      39.7391
+    ],
+    "volume_mm3": 15552.3152,
+    "surface_area_mm2": 7105.2474,
+    "triangles": 378,
+    "parts": [
+      {
+        "name": "cage",
+        "bbox": {
+          "min": [
+            -14.9977,
+            -14.9977,
+            0
+          ],
+          "max": [
+            14.9977,
+            14.9977,
+            30
+          ]
+        },
+        "volume_mm3": 4907.6165,
+        "triangles": 96
+      },
+      {
+        "name": "hanger",
+        "bbox": {
+          "min": [
+            -4,
+            -1,
+            29
+          ],
+          "max": [
+            4,
+            1,
+            39.7391
+          ]
+        },
+        "volume_mm3": 64.6986,
+        "triangles": 270
+      },
+      {
+        "name": "panels",
+        "bbox": {
+          "min": [
+            -11.5,
+            -11.5,
+            4
+          ],
+          "max": [
+            11.5,
+            11.5,
+            24
+          ]
+        },
+        "volume_mm3": 10580,
+        "triangles": 12
+      }
+    ],
+    "checksum": "cc60ae0a4d79b6d01c9dd9d5f07cdf67422e17df1492f63da0406f4900bb1d71"
+  },
+  "seconds": 3.08
+}

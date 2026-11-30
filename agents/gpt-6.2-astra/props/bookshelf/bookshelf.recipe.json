@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 26,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule carcass(){for(x=[-37.5,37.5]) box(x,0,0,5,30,120);box(0,13,3,71,3,114);box(0,0,116,80,30,4);}\nmodule shelves(){for(z=[5,43,81]) box(0,0,z,72,29,4);}\nmodule volumes(){for(v=[[-28,6,22],[-12,8,27],[5,6,20],[21,8,25]]) box(v[0],-2,47,v[1],17,v[2]);}\nmodule bindings(){for(v=[[-21,6,25],[-3,8,23],[13,7,24]]) box(v[0],-1,47,v[1],16,v[2]);}\nmodule gilt(){for(v=[[-28,6],[-12,8],[5,6],[21,8]]) for(z=[50,63]) box(v[0],-10.55,z,v[1]-.6,.3,.8);}\n",
+  "parts": {
+    "carcass": "carcass();",
+    "shelves": "shelves();",
+    "volumes": "volumes();",
+    "bindings": "bindings();",
+    "gilt": "gilt();"
+  },
+  "tints": {
+    "carcass": "#6f4f2f",
+    "shelves": "#8b6845",
+    "volumes": "#9c3b3b",
+    "bindings": "#415b56",
+    "gilt": "#c09958"
+  }
+}

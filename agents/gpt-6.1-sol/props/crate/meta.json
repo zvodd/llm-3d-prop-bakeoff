@@ -1,0 +1,156 @@
+{
+  "prop_id": "crate",
+  "title": "Wooden Shipping Crate",
+  "ref": "wooden-shipping-crate-3fb4bd4e",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "corner_posts",
+    "floor",
+    "lid_planks",
+    "nails",
+    "raised_rim",
+    "slatted_walls"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "crate.glb",
+      "sha256": "471d761cbbc6bb0da232e2dc1966ada0322fa70f223ace920df2bf2ad4e8ec6a"
+    },
+    "stl": {
+      "file": "crate.stl",
+      "sha256": "2186d44fec05312717f8e9f486be36402b18fb8776651e9f91d5b2eed9a0402b"
+    },
+    "preview": {
+      "file": "crate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -30,
+        -30.6,
+        0
+      ],
+      "max": [
+        30,
+        30,
+        60
+      ]
+    },
+    "size": [
+      60,
+      60.6,
+      60
+    ],
+    "volume_mm3": 65300.3156,
+    "surface_area_mm2": 50009.435,
+    "triangles": 672,
+    "parts": [
+      {
+        "name": "corner_posts",
+        "bbox": {
+          "min": [
+            -29.5,
+            -29.5,
+            0
+          ],
+          "max": [
+            29.5,
+            29.5,
+            58
+          ]
+        },
+        "volume_mm3": 11368,
+        "triangles": 48
+      },
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -28,
+            -28,
+            0
+          ],
+          "max": [
+            28,
+            28,
+            4
+          ]
+        },
+        "volume_mm3": 12544,
+        "triangles": 12
+      },
+      {
+        "name": "lid_planks",
+        "bbox": {
+          "min": [
+            -27,
+            -29.5,
+            53
+          ],
+          "max": [
+            27,
+            29.5,
+            57
+          ]
+        },
+        "volume_mm3": 11880,
+        "triangles": 60
+      },
+      {
+        "name": "nails",
+        "bbox": {
+          "min": [
+            -26.7,
+            -30.6,
+            8.3
+          ],
+          "max": [
+            26.7,
+            -30,
+            49.7
+          ]
+        },
+        "volume_mm3": 8.3156,
+        "triangles": 280
+      },
+      {
+        "name": "raised_rim",
+        "bbox": {
+          "min": [
+            -30,
+            -30,
+            55
+          ],
+          "max": [
+            30,
+            30,
+            60
+          ]
+        },
+        "volume_mm3": 5500,
+        "triangles": 32
+      },
+      {
+        "name": "slatted_walls",
+        "bbox": {
+          "min": [
+            -29.5,
+            -29.5,
+            5
+          ],
+          "max": [
+            29.5,
+            29.5,
+            53
+          ]
+        },
+        "volume_mm3": 24000,
+        "triangles": 240
+      }
+    ],
+    "checksum": "057873ee5c7ac1bc98e36fef041d3055c140957f190b1c9252be8c7a1e0f1246"
+  },
+  "seconds": 3.66
+}

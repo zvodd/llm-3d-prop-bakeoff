@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Gate",
+  "units": "cm",
+  "seed": 109,
+  "program": "module picket(x, h) { translate([x, 2.2, 0]) union() { translate([0, 0, (h-5)/2 + 3]) cube([7.2, 2.2, h-5], center=true); hull() { translate([0, 0, h-2]) cube([7.2, 2.2, 0.5], center=true); translate([0, 0, h+2]) cube([1.2, 2.2, 0.5], center=true); } } } module strap_hinge(z) { translate([-46, 3.6, z]) union() { translate([11, 0, 0]) cube([22, 1.2, 4], center=true); translate([-2.5, -1.5, 0]) cylinder(h=7, r=1.8, center=true, $fn=10); for (dx = [6, 13, 19]) translate([dx, 0.8, 0]) sphere(r=0.9, $fn=8); } }",
+  "parts": {
+    "frame": "union() { for (sx = [-1, 1]) translate([sx*46, -0.5, 34]) cube([7, 5, 68], center=true); translate([0, -0.5, 13]) cube([86, 4.2, 7], center=true); translate([0, -0.5, 55]) cube([86, 4.2, 7], center=true); hull() { translate([-41, -0.5, 16]) cube([5, 3.8, 5], center=true); translate([41, -0.5, 52]) cube([5, 3.8, 5], center=true); } }",
+    "slats": "union() { picket(-35, 63); picket(-25, 65.5); picket(-15, 67); picket(-5, 68); picket(5, 68); picket(15, 67); picket(25, 65.5); picket(35, 63); }",
+    "hardware": "union() { strap_hinge(13); strap_hinge(55); translate([43, 3.6, 36]) cube([10, 1.2, 4.5], center=true); translate([47, 4.4, 36]) cube([4, 2.8, 2.2], center=true); translate([41, 4.8, 38]) rotate([90, 0, 0]) cylinder(h=3, r=1.2, center=true, $fn=8); }"
+  },
+  "tints": {
+    "frame": "#7a5d39",
+    "slats": "#8f6f47",
+    "hardware": "#3f3f3f"
+  }
+}

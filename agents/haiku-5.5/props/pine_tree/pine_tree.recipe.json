@@ -1,0 +1,7 @@
+{"kind":"scad","title":"Pine Tree","units":"cm","seed":15,
+ "program":"module tier(z,r,h){ translate([0,0,z]) cylinder(h=h,r1=r,r2=0,$fn=16); }",
+ "parts":{"trunk":"translate([0,0,15]) cylinder(h=30,r1=4,r2=2.5,$fn=12);",
+          "foliage_low":"tier(25,15,35);",
+          "foliage_mid":"tier(48,11,30);",
+          "foliage_top":"tier(68,7,28);"},
+ "tints":{"trunk":"#5a4029","foliage_low":"#2f5d33","foliage_mid":"#2f5d33","foliage_top":"#2f5d33"}}

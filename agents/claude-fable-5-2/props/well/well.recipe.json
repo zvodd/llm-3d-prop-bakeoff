@@ -1,0 +1,29 @@
+{
+ "kind": "scad",
+ "title": "Stone Well",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "stones": "rotate([0,0,0]) translate([32.5,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,30]) translate([32.5,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,60]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,90]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,150]) translate([33,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,180]) translate([32.5,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,210]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,240]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,330]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,45]) translate([32.5,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,75]) translate([33.6,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,135]) translate([33,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,225]) translate([33,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,255]) translate([33.6,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,315]) translate([32.5,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,345]) translate([33,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,0]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,60]) translate([33,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,90]) translate([33,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,120]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,150]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,330]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,75]) translate([33.6,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,105]) translate([32.5,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,165]) translate([32.5,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,195]) translate([32.5,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,225]) translate([32.5,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,285]) translate([32.5,0,34.8]) cube([10,16.4,9.2],center=true);",
+  "stones_dark": "rotate([0,0,120]) translate([32.5,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,270]) translate([33.6,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,300]) translate([32.5,0,4.8]) cube([10,16.4,9.2],center=true); rotate([0,0,15]) translate([32.5,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,105]) translate([32.5,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,165]) translate([33.6,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,195]) translate([33,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,285]) translate([32.5,0,14.8]) cube([10,16.4,9.2],center=true); rotate([0,0,30]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,180]) translate([33,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,210]) translate([32.5,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,240]) translate([33.6,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,270]) translate([32.5,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,300]) translate([33,0,24.8]) cube([10,16.4,9.2],center=true); rotate([0,0,15]) translate([33.6,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,45]) translate([33.6,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,135]) translate([33.6,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,255]) translate([33,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,315]) translate([33.6,0,34.8]) cube([10,16.4,9.2],center=true); rotate([0,0,345]) translate([33,0,34.8]) cube([10,16.4,9.2],center=true);",
+  "mortar": "difference(){ cylinder(h=39.5,r=36,$fn=24); translate([0,0,-1]) cylinder(h=50,r=27.5,$fn=24); }",
+  "cap": "rotate([0,0,15]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,45]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,75]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,105]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,135]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,165]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,195]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,225]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,255]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,285]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,315]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true); rotate([0,0,345]) translate([32.5,0,41.5]) cube([13,17.2,3],center=true);",
+  "opening": "translate([0,0,30]) cylinder(h=1,r1=27.6,r2=27.6,$fn=24);",
+  "posts": "translate([-42,0,42]) cube([6,6,84],center=true); translate([42,0,42]) cube([6,6,84],center=true); hull(){translate([-40,0,70]) cube([3,4,3],center=true); translate([-28,0,82]) cube([3,4,3],center=true);} hull(){translate([40,0,70]) cube([3,4,3],center=true); translate([28,0,82]) cube([3,4,3],center=true);}",
+  "crossbeam": "translate([0,0,87]) cube([90,7,6],center=true); translate([0,0,66]) rotate([0,90,0]) cylinder(h=78,r=2.6,center=true,$fn=10);",
+  "rope": "translate([0,0,66]) rotate([0,90,0]) cylinder(h=14,r=3.4,center=true,$fn=10); translate([0,3,52]) cylinder(h=14,r1=0.6,r2=0.6,$fn=6); hull(){translate([-4,3,50]) sphere(r=0.5,$fn=6); translate([0,3,54]) sphere(r=0.5,$fn=6);} hull(){translate([0,3,54]) sphere(r=0.5,$fn=6); translate([4,3,50]) sphere(r=0.5,$fn=6);}",
+  "bucket": "translate([0,3,43]) cylinder(h=8,r1=4,r2=5,$fn=10);"
+ },
+ "tints": {
+  "stones": "#8a8a84",
+  "stones_dark": "#77776f",
+  "mortar": "#5e5e58",
+  "cap": "#9a9a93",
+  "opening": "#0e1418",
+  "posts": "#6b4a2a",
+  "crossbeam": "#5c3f23",
+  "rope": "#b59b6a",
+  "bucket": "#7a5a38"
+ }
+}

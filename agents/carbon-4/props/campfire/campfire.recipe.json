@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Campfire Ring",
+  "units": "cm",
+  "seed": 124,
+  "program": "module ring_stone(a, dist, sx, sy, sz, rz) { rotate([0, 0, a]) translate([dist, 0, 0]) difference() { translate([0, 0, sz * 0.45]) rotate([8, -10, rz]) scale([sx, sy, sz]) sphere(r=1, $fn=6); translate([0, 0, -10]) cube([30, 30, 20], center=true); } } module fire_log(a, tilt, len, r) { rotate([0, 0, a]) translate([0, 0, 7]) rotate([tilt, 0, 0]) cylinder(h=len, r=r, center=true, $fn=9); }",
+  "parts": {
+    "stones": "union() { ring_stone(0, 27, 7.5, 6.5, 8.0, 15); ring_stone(36, 26.5, 6.8, 7.2, 7.2, -20); ring_stone(72, 27.5, 7.8, 6.0, 8.5, 30); ring_stone(108, 26, 6.5, 6.8, 7.0, -10); ring_stone(144, 27, 7.4, 6.4, 8.2, 25); ring_stone(180, 26.5, 7.0, 7.0, 7.5, -35); ring_stone(216, 27.5, 7.6, 6.2, 8.4, 12); ring_stone(252, 26, 6.6, 7.2, 7.2, -18); ring_stone(288, 27, 7.5, 6.5, 8.0, 22); ring_stone(324, 26.5, 6.8, 6.8, 7.6, -28); }",
+    "ash_bed": "difference() { scale([23, 23, 3.5]) sphere(r=1, $fn=16); translate([0, 0, -10]) cube([60, 60, 20], center=true); }",
+    "logs": "difference() { union() { fire_log(15, 72, 36, 3.6); fire_log(105, 68, 35, 3.5); fire_log(195, 74, 34, 3.4); fire_log(285, 70, 36, 3.5); } translate([0, 0, -10]) cube([60, 60, 20], center=true); }",
+    "flame": "union() { hull() { translate([0, 0, 9]) sphere(r=6.8, $fn=8); translate([-1, 1, 29]) sphere(r=1.1, $fn=6); } hull() { translate([3.5, -2, 8]) sphere(r=4.5, $fn=7); translate([5, -3, 22]) sphere(r=0.9, $fn=6); } hull() { translate([-3.5, -2.5, 8]) sphere(r=4.2, $fn=7); translate([-5, -3, 20]) sphere(r=0.9, $fn=6); } hull() { translate([0, 3.8, 8]) sphere(r=4.0, $fn=7); translate([1, 5, 21]) sphere(r=0.9, $fn=6); } }"
+  },
+  "tints": {
+    "stones": "#6f6f6a",
+    "ash_bed": "#383431",
+    "logs": "#5a4029",
+    "flame": "#e07030"
+  }
+}

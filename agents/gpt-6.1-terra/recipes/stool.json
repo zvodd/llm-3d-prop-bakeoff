@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Stool",
+  "units": "cm",
+  "seed": 15,
+  "program": "",
+  "parts": {
+    "seat": "translate([0,0,47]) cylinder(h=3,r=15,$fn=20);",
+    "legs": "for(a=[45,135,225,315]) rotate([0,0,a]) translate([8,0,23]) rotate([0,-8,0]) cube([4,4,46],center=true);",
+    "braces": "translate([0,0,17]) difference(){ cylinder(h=3,r=11,$fn=16); translate([0,0,-1]) cylinder(h=5,r=8,$fn=16); }"
+  },
+  "tints": {
+    "seat": "#8a6a43",
+    "legs": "#8a6a43",
+    "braces": "#8a6a43"
+  }
+}

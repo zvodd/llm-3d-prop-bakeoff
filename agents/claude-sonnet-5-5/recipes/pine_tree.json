@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Pine Tree",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "trunk": "cylinder(r1=5,r2=2,h=80,$fn=12);",
+  "tier1": "translate([0,0,20]) cylinder(r1=15,r2=0.5,h=40,$fn=16);",
+  "tier2": "translate([0,0,52]) cylinder(r1=12,r2=0.5,h=36,$fn=16);",
+  "tier3": "translate([0,0,82]) cylinder(r1=8.5,r2=0.3,h=38,$fn=16);"
+ },
+ "tints": {
+  "trunk": "#5a4029",
+  "tier1": "#2f5d33",
+  "tier2": "#35683a",
+  "tier3": "#3b7240"
+ }
+}

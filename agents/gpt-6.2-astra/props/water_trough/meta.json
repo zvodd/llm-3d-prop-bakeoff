@@ -1,0 +1,102 @@
+{
+  "prop_id": "water_trough",
+  "title": "Water Trough",
+  "ref": "water-trough-da48ff3e",
+  "units": "cm",
+  "seed": 29,
+  "parts": [
+    "boards",
+    "feet",
+    "water"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "water_trough.glb",
+      "sha256": "8313bf3b7babd873179343f48b8afcd5554bbaa84e08f6d631702b1d3006550f"
+    },
+    "stl": {
+      "file": "water_trough.stl",
+      "sha256": "66e4cc97e2df8f90dee999b141fc9417dbbdd66457098f436d0214df8b58e77a"
+    },
+    "preview": {
+      "file": "water_trough-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -20,
+        0
+      ],
+      "max": [
+        50,
+        20,
+        29.8
+      ]
+    },
+    "size": [
+      100,
+      40,
+      29.8
+    ],
+    "volume_mm3": 75088.4783,
+    "surface_area_mm2": 36726.4792,
+    "triangles": 200,
+    "parts": [
+      {
+        "name": "boards",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            2
+          ],
+          "max": [
+            50,
+            20,
+            29.8
+          ]
+        },
+        "volume_mm3": 37222.3986,
+        "triangles": 164
+      },
+      {
+        "name": "feet",
+        "bbox": {
+          "min": [
+            -39.5,
+            -20,
+            0
+          ],
+          "max": [
+            39.5,
+            20,
+            4
+          ]
+        },
+        "volume_mm3": 2240,
+        "triangles": 24
+      },
+      {
+        "name": "water",
+        "bbox": {
+          "min": [
+            -46.1,
+            -16.1,
+            5
+          ],
+          "max": [
+            46.1,
+            16.1,
+            17
+          ]
+        },
+        "volume_mm3": 35626.0797,
+        "triangles": 12
+      }
+    ],
+    "checksum": "d6e7f34e7380e4b1bb69995da6c195f06dc3a2b6aee0588b68a36774b23c919f"
+  },
+  "seconds": 2.79
+}

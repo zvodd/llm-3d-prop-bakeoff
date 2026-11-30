@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Stool",
+  "units": "cm",
+  "seed": 151,
+  "program": "function lx(az,r)=r*cos(az); function ly(az,r)=r*sin(az); module splayleg(az){ hull(){ translate([lx(az,5.6),ly(az,5.6),45]) sphere(r=1.9,$fn=10); translate([lx(az,11),ly(az,11),1.9]) sphere(r=1.9,$fn=10); } } module stretcher(a,b){ hull(){ translate([lx(a,9.05),ly(a,9.05),16]) sphere(r=1.35,$fn=10); translate([lx(b,9.05),ly(b,9.05),16]) sphere(r=1.35,$fn=10); } }",
+  "parts": {
+    "seat": "translate([0,0,48]) cylinder(h=4,r=15,center=true,$fn=28); translate([0,0,45.6]) cylinder(h=1.6,r=14.2,center=true,$fn=28);",
+    "legs": "splayleg(90); splayleg(210); splayleg(330);",
+    "stretchers": "stretcher(90,210); stretcher(210,330); stretcher(330,450);"
+  },
+  "tints": {
+    "seat": "#8a6a43",
+    "legs": "#7d5f3c",
+    "stretchers": "#755836"
+  }
+}

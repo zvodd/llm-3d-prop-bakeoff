@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Fence Section",
+  "units": "cm",
+  "seed": 19,
+  "program": "",
+  "parts": {
+    "posts": "for(x=[-55,55])translate([x,0,30])cube([10,10,60],center=true);",
+    "three_rails": "for(z=[14,32,50])translate([0,0,z])cube([110,6,7],center=true);",
+    "post_caps": "for(x=[-55,55])translate([x,0,59])rotate([0,0,45])cylinder(h=1,r1=7,r2=6,$fn=4);",
+    "nails": "for(x=[-55,55])for(z=[14,32,50])translate([x,-5.1,z])rotate([90,0,0])cylinder(h=0.4,r=0.8,$fn=8);"
+  },
+  "tints": {
+    "posts": "#876842",
+    "three_rails": "#9a7b52",
+    "post_caps": "#ae8d60",
+    "nails": "#494644"
+  }
+}

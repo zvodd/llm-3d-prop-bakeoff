@@ -1,0 +1,102 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-0b587e5a",
+  "units": "cm",
+  "seed": 111,
+  "parts": [
+    "frame",
+    "glass",
+    "ring_and_hook"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "b9249d0c837b829e07efafe9e88a716ab59983db01c8e8a651751919f9a1c8b6"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "004a5147af1fea174ba2c39720008fcdf0a7e9c9756035dd3afc079ad4ba4633"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -14.8,
+        -12.8172,
+        0
+      ],
+      "max": [
+        14.8,
+        12.8172,
+        40.9239
+      ]
+    },
+    "size": [
+      29.6,
+      25.6344,
+      40.9239
+    ],
+    "volume_mm3": 8420.5089,
+    "surface_area_mm2": 5114.7901,
+    "triangles": 1012,
+    "parts": [
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -14.8,
+            -12.8172,
+            0
+          ],
+          "max": [
+            14.8,
+            12.8172,
+            32.8
+          ]
+        },
+        "volume_mm3": 3420.2941,
+        "triangles": 616
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            -11.2,
+            -9.6995,
+            4
+          ],
+          "max": [
+            11.2,
+            9.6995,
+            22.2
+          ]
+        },
+        "volume_mm3": 4935.292,
+        "triangles": 20
+      },
+      {
+        "name": "ring_and_hook",
+        "bbox": {
+          "min": [
+            -4.1239,
+            -1.0163,
+            31
+          ],
+          "max": [
+            3.7391,
+            1.0163,
+            40.9239
+          ]
+        },
+        "volume_mm3": 64.9228,
+        "triangles": 376
+      }
+    ],
+    "checksum": "49251011dcf4cf11e19c687f3f720b781777c5475e4153be9034fcd3b5477909"
+  },
+  "seconds": 8.05
+}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire Ring",
+  "ref": "campfire-ring-4ffc093c",
+  "units": "cm",
+  "seed": 24,
+  "parts": [
+    "flames",
+    "logs",
+    "stones"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "cdb66051d8772ea82dbc3dce9ecd6e647f71510f123acfb4da7898f391b77b93"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "17f5768717bc9ce08197dd7309dc2990fcc1b5d21d2ed8a48ff071be02ff9e12"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -35.391,
+        -35.391,
+        0.3806
+      ],
+      "max": [
+        35.391,
+        35.391,
+        30
+      ]
+    },
+    "size": [
+      70.7821,
+      70.7821,
+      29.6194
+    ],
+    "volume_mm3": 11295.4711,
+    "surface_area_mm2": 6346.5362,
+    "triangles": 628,
+    "parts": [
+      {
+        "name": "flames",
+        "bbox": {
+          "min": [
+            -8,
+            -8,
+            8
+          ],
+          "max": [
+            10,
+            8,
+            30
+          ]
+        },
+        "volume_mm3": 1454.5251,
+        "triangles": 36
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -17.5392,
+            -17.5392,
+            2
+          ],
+          "max": [
+            17.5392,
+            17.5392,
+            10
+          ]
+        },
+        "volume_mm3": 3641.1777,
+        "triangles": 112
+      },
+      {
+        "name": "stones",
+        "bbox": {
+          "min": [
+            -35.391,
+            -35.391,
+            0.3806
+          ],
+          "max": [
+            35.391,
+            35.391,
+            9.6194
+          ]
+        },
+        "volume_mm3": 6199.7683,
+        "triangles": 480
+      }
+    ],
+    "checksum": "5589ed69fda48758b03694a8becb5881a526163104782223a52245ed668594fe"
+  },
+  "seconds": 2.77
+}

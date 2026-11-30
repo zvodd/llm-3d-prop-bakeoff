@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Park Bench",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "frame": "translate([-46,-16,18]) cube([4,4,36],center=true); translate([-46,17,25]) cube([4,4,50],center=true); translate([-46,0.5,21.5]) cube([4,34,3],center=true); translate([-46,-0.5,37.5]) cube([4,37,3],center=true); translate([-46,0.5,7.25]) cube([4,30,2.5],center=true); translate([46,-16,18]) cube([4,4,36],center=true); translate([46,17,25]) cube([4,4,50],center=true); translate([46,0.5,21.5]) cube([4,34,3],center=true); translate([46,-0.5,37.5]) cube([4,37,3],center=true); translate([46,0.5,7.25]) cube([4,30,2.5],center=true);",
+  "seat": "translate([0,-13.8,24.25]) cube([96,6.6,2.5],center=true); translate([0,-6.3,24.25]) cube([96,6.6,2.5],center=true); translate([0,1.2,24.25]) cube([96,6.6,2.5],center=true); translate([0,8.7,24.25]) cube([96,6.6,2.5],center=true); translate([0,-13,21.5]) cube([88,3,3],center=true); translate([0,9,21.5]) cube([88,3,3],center=true);",
+  "backrest": "translate([0,14.2,31.7]) rotate([-6,0,0]) cube([96,2.5,6.4],center=true); translate([0,14.2,39.4]) rotate([-6,0,0]) cube([96,2.5,6.4],center=true); translate([0,14.2,46.6]) rotate([-6,0,0]) cube([96,2.5,6.4],center=true);",
+  "bolts": "translate([-46,12.7,31.7]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6); translate([-46,12.7,39.4]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6); translate([-46,12.7,46.6]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6); translate([46,12.7,31.7]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6); translate([46,12.7,39.4]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6); translate([46,12.7,46.6]) rotate([90,0,0]) cylinder(h=1,r=0.9,center=true,$fn=6);"
+ },
+ "tints": {
+  "frame": "#3f3f3f",
+  "seat": "#8a6a43",
+  "backrest": "#93714a",
+  "bolts": "#1f1f1f"
+ }
+}

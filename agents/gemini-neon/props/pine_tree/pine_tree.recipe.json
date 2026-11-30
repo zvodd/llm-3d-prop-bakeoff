@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Pine Tree",
+  "units": "cm",
+  "seed": 105,
+  "program": "module pine_trunk() { union() { cylinder(h=10, r1=8.5, r2=6.0, $fn=10); translate([0, 0, 8]) cylinder(h=82, r1=6.0, r2=2.2, $fn=10); for (a = [0, 72, 144, 216, 288]) { rotate([0, 0, a]) hull() { translate([5, 0, 5]) sphere(r=2.8, $fn=8); translate([10.5, 0, 1.5]) sphere(r=1.8, $fn=8); } } } }\nmodule pine_tier(r_bot, r_top, h, z, sides) { translate([0, 0, z]) union() { cylinder(h=h, r1=r_bot, r2=r_top, $fn=sides); for (i = [0:sides-1]) { rotate([0, 0, i * (360/sides)]) translate([r_bot * 0.72, 0, 3]) rotate([0, 28, 0]) cylinder(h=h*0.42, r1=r_bot*0.26, r2=0.8, $fn=6); } } }",
+  "parts": {
+    "trunk": "pine_trunk();",
+    "foliage_low": "pine_tier(24, 5, 42, 26, 9);",
+    "foliage_mid": "rotate([0, 0, 20]) pine_tier(19.5, 3.5, 38, 56, 9);",
+    "foliage_top": "rotate([0, 0, 40]) pine_tier(14.5, 0.6, 36, 84, 8);"
+  },
+  "tints": {
+    "trunk": "#5a4029",
+    "foliage_low": "#28502c",
+    "foliage_mid": "#2f5d33",
+    "foliage_top": "#386b3c"
+  }
+}

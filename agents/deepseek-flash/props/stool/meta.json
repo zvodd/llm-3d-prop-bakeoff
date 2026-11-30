@@ -1,0 +1,102 @@
+{
+  "prop_id": "stool",
+  "title": "Wooden Stool",
+  "ref": "wooden-stool-350d159a",
+  "units": "cm",
+  "seed": 151,
+  "parts": [
+    "legs",
+    "seat",
+    "stretchers"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "stool.glb",
+      "sha256": "a358ca3392751e23a5aa5a44952ec3a843699dfdbd297276b3ee677d42d828f1"
+    },
+    "stl": {
+      "file": "stool.stl",
+      "sha256": "ebd7e30ea8a4e27ac85a69a4a5b0e7b921b4d94d34633eda3732198a37264391"
+    },
+    "preview": {
+      "file": "stool-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -15,
+        -15,
+        0.093
+      ],
+      "max": [
+        15,
+        15,
+        50
+      ]
+    },
+    "size": [
+      30,
+      30,
+      49.907
+    ],
+    "volume_mm3": 5243.1524,
+    "surface_area_mm2": 3908.9801,
+    "triangles": 758,
+    "parts": [
+      {
+        "name": "legs",
+        "bbox": {
+          "min": [
+            -11.4263,
+            -7.307,
+            0.093
+          ],
+          "max": [
+            11.4263,
+            12.807,
+            46.807
+          ]
+        },
+        "volume_mm3": 1444.836,
+        "triangles": 348
+      },
+      {
+        "name": "seat",
+        "bbox": {
+          "min": [
+            -15,
+            -15,
+            44.8
+          ],
+          "max": [
+            15,
+            15,
+            50
+          ]
+        },
+        "volume_mm3": 3557.5655,
+        "triangles": 220
+      },
+      {
+        "name": "stretchers",
+        "bbox": {
+          "min": [
+            -9.1875,
+            -5.8089,
+            14.7161
+          ],
+          "max": [
+            9.1875,
+            10.3339,
+            17.2839
+          ]
+        },
+        "volume_mm3": 240.751,
+        "triangles": 190
+      }
+    ],
+    "checksum": "583f660397e3c0f1a8cddae3978a21dbdf853c8dd7526a3a4b8875e1f799fd0a"
+  },
+  "seconds": 2.69
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Table",
+  "units": "cm",
+  "seed": 14,
+  "program": "",
+  "parts": {
+    "top": "translate([0,0,67]) cube([120,70,6],center=true);",
+    "legs": "for(x=[-53,53]) for(y=[-28,28]) translate([x,y,32]) cube([7,7,64],center=true);",
+    "apron": "for(y=[-29,29]) translate([0,y,58]) cube([106,3,12],center=true); for(x=[-54,54]) translate([x,0,58]) cube([3,58,12],center=true);"
+  },
+  "tints": {
+    "top": "#7f5f3a",
+    "legs": "#7f5f3a",
+    "apron": "#7f5f3a"
+  }
+}

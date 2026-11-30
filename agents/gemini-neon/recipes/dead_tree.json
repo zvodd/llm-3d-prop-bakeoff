@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Dead Bare Tree",
+  "units": "cm",
+  "seed": 106,
+  "program": "module limb_seg(p1, r1, p2, r2) { hull() { translate(p1) sphere(r=r1, $fn=8); translate(p2) sphere(r=r2, $fn=8); } }\nmodule gnarled_trunk() { union() { limb_seg([0,0,0], 9.0, [2,-1,22], 6.4); limb_seg([2,-1,22], 6.4, [-3,2,46], 5.0); limb_seg([-3,2,46], 5.0, [1,-2,72], 3.8); limb_seg([1,-2,72], 3.8, [-2,1,92], 2.2); limb_seg([-2,1,92], 2.2, [0,3,108], 0.9); } }\nmodule roots() { union() { limb_seg([0,0,4], 5.0, [13,6,0.5], 2.0); limb_seg([0,0,4], 5.0, [-12,9,0.5], 2.2); limb_seg([0,0,4], 5.0, [-6,-13,0.5], 1.9); limb_seg([0,0,4], 5.0, [10,-10,0.5], 1.8); } }\nmodule main_branches() { union() { limb_seg([-2,1,44], 3.6, [14,10,64], 2.0); limb_seg([14,10,64], 2.0, [22,14,80], 0.9); limb_seg([14,10,64], 1.8, [18,2,75], 0.8); limb_seg([0,-1,58], 3.2, [-16,-9,76], 1.8); limb_seg([-16,-9,76], 1.8, [-23,-12,92], 0.8); limb_seg([-16,-9,76], 1.5, [-18,-18,84], 0.7); limb_seg([1,-1,72], 2.6, [-10,14,90], 1.5); limb_seg([-10,14,90], 1.5, [-15,19,104], 0.7); limb_seg([-1,0,82], 2.0, [11,-12,98], 1.1); limb_seg([11,-12,98], 1.1, [16,-16,108], 0.6); } }",
+  "parts": {
+    "trunk": "gnarled_trunk();",
+    "roots": "roots();",
+    "branches": "main_branches();"
+  },
+  "tints": {
+    "trunk": "#6b5a48",
+    "roots": "#594a3a",
+    "branches": "#766452"
+  }
+}

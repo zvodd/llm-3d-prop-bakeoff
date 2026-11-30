@@ -1,0 +1,102 @@
+{
+  "prop_id": "log_pile",
+  "title": "Stacked Firewood Logs",
+  "ref": "stacked-firewood-logs-6c4d297c",
+  "units": "cm",
+  "seed": 18,
+  "parts": [
+    "bark",
+    "cut_ends",
+    "heartwood"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "log_pile.glb",
+      "sha256": "bc9872b2d5fe75f7d06b197bc9c26d60f24ad6d2aee06110cf10a81b341b5383"
+    },
+    "stl": {
+      "file": "log_pile.stl",
+      "sha256": "f274766f36a73637154a8643f0960ba950c4709c087f58068a30ba57d9516dff"
+    },
+    "preview": {
+      "file": "log_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -39,
+        -20.3,
+        0
+      ],
+      "max": [
+        39,
+        21.3,
+        42
+      ]
+    },
+    "size": [
+      78,
+      41.6,
+      42
+    ],
+    "volume_mm3": 170981.4893,
+    "surface_area_mm2": 41516.8182,
+    "triangles": 708,
+    "parts": [
+      {
+        "name": "bark",
+        "bbox": {
+          "min": [
+            -39,
+            -20,
+            0
+          ],
+          "max": [
+            39,
+            21,
+            42
+          ]
+        },
+        "volume_mm3": 85747.7377,
+        "triangles": 268
+      },
+      {
+        "name": "cut_ends",
+        "bbox": {
+          "min": [
+            -37.5,
+            -20.2,
+            1.5
+          ],
+          "max": [
+            37.5,
+            21.2,
+            40.5
+          ]
+        },
+        "volume_mm3": 66811.503,
+        "triangles": 220
+      },
+      {
+        "name": "heartwood",
+        "bbox": {
+          "min": [
+            -32.5,
+            -20.3,
+            6.5
+          ],
+          "max": [
+            32.5,
+            21.3,
+            35.5
+          ]
+        },
+        "volume_mm3": 18422.2486,
+        "triangles": 220
+      }
+    ],
+    "checksum": "6a8faafcde79aa05dcab3cdbef5981863d06f1944566e950bcbcc78c7f93644e"
+  },
+  "seconds": 2.74
+}

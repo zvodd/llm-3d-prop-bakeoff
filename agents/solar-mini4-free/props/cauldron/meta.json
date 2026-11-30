@@ -1,0 +1,174 @@
+{
+  "prop_id": "cauldron",
+  "title": "Iron Cauldron",
+  "ref": "iron-cauldron-93ee5163",
+  "units": "cm",
+  "seed": 53,
+  "parts": [
+    "handle",
+    "leg_BL",
+    "leg_BR",
+    "leg_FL",
+    "leg_FR",
+    "pot",
+    "rim"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "cauldron.glb",
+      "sha256": "ac7fde07a5b3badfad7aaa8370bce927ef1fe7ec39bef6c5a5697bcedb9b9f70"
+    },
+    "stl": {
+      "file": "cauldron.stl",
+      "sha256": "3b70a6443c17980c02c9824a6bda5f560fce44ee0101eeac047dc092073ab7c0"
+    },
+    "preview": {
+      "file": "cauldron-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -22.5,
+        -21.8795,
+        -30
+      ],
+      "max": [
+        22.5,
+        21.8795,
+        21
+      ]
+    },
+    "size": [
+      45,
+      43.759,
+      51
+    ],
+    "volume_mm3": 63272.755,
+    "surface_area_mm2": 14140.4387,
+    "triangles": 380,
+    "parts": [
+      {
+        "name": "handle",
+        "bbox": {
+          "min": [
+            -7.9854,
+            4.0146,
+            -15
+          ],
+          "max": [
+            7.9854,
+            19.9854,
+            15
+          ]
+        },
+        "volume_mm3": 4604.4334,
+        "triangles": 100
+      },
+      {
+        "name": "leg_BL",
+        "bbox": {
+          "min": [
+            -22.5,
+            10,
+            -3
+          ],
+          "max": [
+            -15.5,
+            14,
+            13
+          ]
+        },
+        "volume_mm3": 448,
+        "triangles": 12
+      },
+      {
+        "name": "leg_BR",
+        "bbox": {
+          "min": [
+            15.5,
+            10,
+            -3
+          ],
+          "max": [
+            22.5,
+            14,
+            13
+          ]
+        },
+        "volume_mm3": 448,
+        "triangles": 12
+      },
+      {
+        "name": "leg_FL",
+        "bbox": {
+          "min": [
+            -22.5,
+            -14,
+            -17
+          ],
+          "max": [
+            -15.5,
+            -10,
+            -1
+          ]
+        },
+        "volume_mm3": 448,
+        "triangles": 12
+      },
+      {
+        "name": "leg_FR",
+        "bbox": {
+          "min": [
+            15.5,
+            -14,
+            -17
+          ],
+          "max": [
+            22.5,
+            -10,
+            -1
+          ]
+        },
+        "volume_mm3": 448,
+        "triangles": 12
+      },
+      {
+        "name": "pot",
+        "bbox": {
+          "min": [
+            -22,
+            -21.8795,
+            -30
+          ],
+          "max": [
+            22,
+            21.8795,
+            10
+          ]
+        },
+        "volume_mm3": 50065.1346,
+        "triangles": 116
+      },
+      {
+        "name": "rim",
+        "bbox": {
+          "min": [
+            -22,
+            -21.8795,
+            15
+          ],
+          "max": [
+            22,
+            21.8795,
+            21
+          ]
+        },
+        "volume_mm3": 6811.187,
+        "triangles": 116
+      }
+    ],
+    "checksum": "526a516f2a2fbaa43836d9981ebfc039184842f581b6551b85be67f9323b7d78"
+  },
+  "seconds": 3.38
+}

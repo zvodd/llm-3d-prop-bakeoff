@@ -1,0 +1,14 @@
+{"kind":"scad","title":"Market Stall","units":"cm","seed":11,
+ "program":"module awning_strip(x,w){ translate([x,0,130]) rotate([0,8,0]) cube([w,74,3],center=true); }",
+ "parts":{
+   "counter_top":"translate([0,0,60]) cube([140,66,5],center=true);",
+   "counter_front":"translate([0,-30,42]) cube([136,5,34],center=true);",
+   "counter_back":"translate([0,30,42]) cube([136,5,34],center=true);",
+   "post_fl":"translate([-66,-28,56]) cube([6,6,80],center=true);",
+   "post_fr":"translate([66,-28,56]) cube([6,6,80],center=true);",
+   "post_bl":"translate([-66,28,56]) cube([6,6,80],center=true);",
+   "post_br":"translate([66,28,56]) cube([6,6,80],center=true);",
+   "awning_a":"for(i=[0:4]) awning_strip(-56+i*28,28);",
+   "awning_valance":"translate([0,-36,122]) cube([140,6,14],center=true);"
+ },
+ "tints":{"counter_top":"#8f6f47","counter_front":"#7f5f3a","counter_back":"#7f5f3a","post_fl":"#5c4426","post_fr":"#5c4426","post_bl":"#5c4426","post_br":"#5c4426","awning_a":"#c34f4f","awning_valance":"#c34f4f"}}

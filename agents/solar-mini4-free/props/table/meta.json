@@ -1,0 +1,138 @@
+{
+  "prop_id": "table",
+  "title": "Wooden Table",
+  "ref": "wooden-table-6a31d6b4",
+  "units": "cm",
+  "seed": 37,
+  "parts": [
+    "leg_bl",
+    "leg_br",
+    "leg_tl",
+    "leg_tr",
+    "top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "table.glb",
+      "sha256": "e44dc400358a5a3f9e951f45c85d18c6ea8966632f1f077ecc63fd3cc29c8dfc"
+    },
+    "stl": {
+      "file": "table.stl",
+      "sha256": "477642ad45fdd8181180deee3f683ec9fa7786b9c7b6dd61297c0adcfd84fc03"
+    },
+    "preview": {
+      "file": "table-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -35,
+        -3
+      ],
+      "max": [
+        60,
+        35,
+        3
+      ]
+    },
+    "size": [
+      120,
+      70,
+      6
+    ],
+    "volume_mm3": 34464,
+    "surface_area_mm2": 19184,
+    "triangles": 60,
+    "parts": [
+      {
+        "name": "leg_bl",
+        "bbox": {
+          "min": [
+            -48,
+            22,
+            -3
+          ],
+          "max": [
+            -42,
+            28,
+            3
+          ]
+        },
+        "volume_mm3": 216,
+        "triangles": 12
+      },
+      {
+        "name": "leg_br",
+        "bbox": {
+          "min": [
+            42,
+            22,
+            -3
+          ],
+          "max": [
+            48,
+            28,
+            3
+          ]
+        },
+        "volume_mm3": 216,
+        "triangles": 12
+      },
+      {
+        "name": "leg_tl",
+        "bbox": {
+          "min": [
+            -48,
+            -28,
+            -3
+          ],
+          "max": [
+            -42,
+            -22,
+            3
+          ]
+        },
+        "volume_mm3": 216,
+        "triangles": 12
+      },
+      {
+        "name": "leg_tr",
+        "bbox": {
+          "min": [
+            42,
+            -28,
+            -3
+          ],
+          "max": [
+            48,
+            -22,
+            3
+          ]
+        },
+        "volume_mm3": 216,
+        "triangles": 12
+      },
+      {
+        "name": "top",
+        "bbox": {
+          "min": [
+            -60,
+            -35,
+            -2
+          ],
+          "max": [
+            60,
+            35,
+            2
+          ]
+        },
+        "volume_mm3": 33600,
+        "triangles": 12
+      }
+    ],
+    "checksum": "67a54fa31437ad39faab4d852851db67452abc2e13bc63385411552bfabee03e"
+  },
+  "seconds": 4.81
+}

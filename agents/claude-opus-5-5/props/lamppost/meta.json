@@ -1,0 +1,102 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-0c4ddf57",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "arm",
+    "glass",
+    "post"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "a7a3b781d17084c70194934e6344d716764ff8e39b10f817130a0d10c9d33ccd"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "12ff1f2544e85f86e67f8b0258222987e2ace7ee167956eaf87589bc8508d10c"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -10,
+        -10,
+        0
+      ],
+      "max": [
+        13,
+        10,
+        169.8978
+      ]
+    },
+    "size": [
+      23,
+      20,
+      169.8978
+    ],
+    "volume_mm3": 5184.8665,
+    "surface_area_mm2": 4315.4749,
+    "triangles": 576,
+    "parts": [
+      {
+        "name": "arm",
+        "bbox": {
+          "min": [
+            -0.5657,
+            -6,
+            144.25
+          ],
+          "max": [
+            13,
+            6,
+            166
+          ]
+        },
+        "volume_mm3": 398.745,
+        "triangles": 272
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            3.8,
+            -3.2,
+            145.7
+          ],
+          "max": [
+            10.2,
+            3.2,
+            157.3
+          ]
+        },
+        "volume_mm3": 475.1362,
+        "triangles": 12
+      },
+      {
+        "name": "post",
+        "bbox": {
+          "min": [
+            -10,
+            -10,
+            0
+          ],
+          "max": [
+            10,
+            10,
+            169.8978
+          ]
+        },
+        "volume_mm3": 4310.9853,
+        "triangles": 292
+      }
+    ],
+    "checksum": "c442cbab9f1bc6716351b1af07c057e86cb298d753d866b1ccfeb572bb393826"
+  },
+  "seconds": 2.59
+}

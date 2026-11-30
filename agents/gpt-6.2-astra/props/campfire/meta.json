@@ -1,0 +1,120 @@
+{
+  "prop_id": "campfire",
+  "title": "Campfire Ring",
+  "ref": "campfire-ring-0612564e",
+  "units": "cm",
+  "seed": 34,
+  "parts": [
+    "embers",
+    "flames",
+    "logs",
+    "ring"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "campfire.glb",
+      "sha256": "4b902abfff5b1eff5dd8cd0d0b87a72d546cd9fd1838a86e5be46d2e9100436d"
+    },
+    "stl": {
+      "file": "campfire.stl",
+      "sha256": "452d969ac7d2ad74aefc09659b32a4547715781ee38d43a341e49f1f41198315"
+    },
+    "preview": {
+      "file": "campfire-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -34.8,
+        -34.8,
+        0
+      ],
+      "max": [
+        34.8,
+        34.8,
+        30
+      ]
+    },
+    "size": [
+      69.6,
+      69.6,
+      30
+    ],
+    "volume_mm3": 20846.5356,
+    "surface_area_mm2": 10605.6427,
+    "triangles": 868,
+    "parts": [
+      {
+        "name": "embers",
+        "bbox": {
+          "min": [
+            -5.5048,
+            -10.8746,
+            9
+          ],
+          "max": [
+            4,
+            -1.1254,
+            23
+          ]
+        },
+        "volume_mm3": 451.2722,
+        "triangles": 38
+      },
+      {
+        "name": "flames",
+        "bbox": {
+          "min": [
+            -12.2078,
+            -8.7744,
+            8
+          ],
+          "max": [
+            12,
+            9.8746,
+            30
+          ]
+        },
+        "volume_mm3": 2996.8293,
+        "triangles": 150
+      },
+      {
+        "name": "logs",
+        "bbox": {
+          "min": [
+            -18.9355,
+            -16.8934,
+            1.5
+          ],
+          "max": [
+            18.9355,
+            16.8934,
+            14.2286
+          ]
+        },
+        "volume_mm3": 4707.4589,
+        "triangles": 104
+      },
+      {
+        "name": "ring",
+        "bbox": {
+          "min": [
+            -34.8,
+            -34.8,
+            0
+          ],
+          "max": [
+            34.8,
+            34.8,
+            11
+          ]
+        },
+        "volume_mm3": 12690.9753,
+        "triangles": 576
+      }
+    ],
+    "checksum": "879ae7912b1d8286bc502fc30a59a3390901aeef5ff019a48b38d59c4db4f88a"
+  },
+  "seconds": 3.36
+}

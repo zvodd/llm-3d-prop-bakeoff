@@ -1,0 +1,156 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-17981180",
+  "units": "cm",
+  "seed": 30,
+  "parts": [
+    "axle",
+    "beam",
+    "braces",
+    "cap",
+    "posts",
+    "ring"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "c4d387b856ac61e79cb997e76ee09ea9035d68ebc713f77696bb9ffa6123d739"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "b1c8493478069217e09fd75dfeb45f6339addfb42404255a118f6eba8fde4f5d"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -45,
+        -45,
+        0
+      ],
+      "max": [
+        45,
+        45,
+        89.5
+      ]
+    },
+    "size": [
+      90,
+      90,
+      89.5
+    ],
+    "volume_mm3": 129482.4505,
+    "surface_area_mm2": 41255.3578,
+    "triangles": 572,
+    "parts": [
+      {
+        "name": "axle",
+        "bbox": {
+          "min": [
+            -30,
+            -3,
+            75
+          ],
+          "max": [
+            30,
+            3,
+            81
+          ]
+        },
+        "volume_mm3": 1619.9999,
+        "triangles": 44
+      },
+      {
+        "name": "beam",
+        "bbox": {
+          "min": [
+            -41,
+            -3.5,
+            82.5
+          ],
+          "max": [
+            41,
+            3.5,
+            89.5
+          ]
+        },
+        "volume_mm3": 4018,
+        "triangles": 12
+      },
+      {
+        "name": "braces",
+        "bbox": {
+          "min": [
+            -25.9675,
+            -2.5,
+            42.9445
+          ],
+          "max": [
+            25.9675,
+            2.5,
+            85.0555
+          ]
+        },
+        "volume_mm3": 2971.1741,
+        "triangles": 44
+      },
+      {
+        "name": "cap",
+        "bbox": {
+          "min": [
+            -45,
+            -45,
+            36
+          ],
+          "max": [
+            45,
+            45,
+            42
+          ]
+        },
+        "volume_mm3": 18710.4502,
+        "triangles": 224
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -37.5,
+            -3.5,
+            37
+          ],
+          "max": [
+            37.5,
+            3.5,
+            85
+          ]
+        },
+        "volume_mm3": 4704,
+        "triangles": 24
+      },
+      {
+        "name": "ring",
+        "bbox": {
+          "min": [
+            -45,
+            -45,
+            0
+          ],
+          "max": [
+            45,
+            45,
+            36
+          ]
+        },
+        "volume_mm3": 97458.8263,
+        "triangles": 224
+      }
+    ],
+    "checksum": "b9288152293ed60a1b81c88ce42779b75636ac8821fc405d698851368a55ed18"
+  },
+  "seconds": 17.55
+}

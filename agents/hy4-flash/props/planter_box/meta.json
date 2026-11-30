@@ -1,0 +1,102 @@
+{
+  "prop_id": "planter_box",
+  "title": "Flower Planter Box",
+  "ref": "flower-planter-box-7aa59c61",
+  "units": "cm",
+  "seed": 32,
+  "parts": [
+    "box",
+    "flowers",
+    "soil"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "planter_box.glb",
+      "sha256": "fbea436925884a3e75778ef39e88833cf4275eff30560563440b653ae91274d9"
+    },
+    "stl": {
+      "file": "planter_box.stl",
+      "sha256": "b58107ee9d705ea535d40d7cd8a6d5cec811af240f7c89bdd75f603e2528c853"
+    },
+    "preview": {
+      "file": "planter_box-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -15,
+        -17
+      ],
+      "max": [
+        40,
+        15,
+        20.9039
+      ]
+    },
+    "size": [
+      80,
+      30,
+      37.9039
+    ],
+    "volume_mm3": 61848.301,
+    "surface_area_mm2": 25842.4006,
+    "triangles": 1328,
+    "parts": [
+      {
+        "name": "box",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            -17
+          ],
+          "max": [
+            40,
+            15,
+            17
+          ]
+        },
+        "volume_mm3": 27792,
+        "triangles": 188
+      },
+      {
+        "name": "flowers",
+        "bbox": {
+          "min": [
+            -28.9039,
+            -10.9039,
+            0
+          ],
+          "max": [
+            30.9039,
+            10.9039,
+            20.9039
+          ]
+        },
+        "volume_mm3": 2088.301,
+        "triangles": 1128
+      },
+      {
+        "name": "soil",
+        "bbox": {
+          "min": [
+            -37,
+            -12,
+            -11
+          ],
+          "max": [
+            37,
+            12,
+            7
+          ]
+        },
+        "volume_mm3": 31968,
+        "triangles": 12
+      }
+    ],
+    "checksum": "ce98ff2cd2aa79886753b0dbafa88a364690ae3b224248a13f5d3522f4b3e3c5"
+  },
+  "seconds": 3.98
+}

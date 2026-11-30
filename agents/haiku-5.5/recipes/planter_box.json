@@ -1,0 +1,6 @@
+{"kind":"scad","title":"Flower Planter Box","units":"cm","seed":32,
+ "program":"module stem(x,y,h){ translate([x,y,20+h/2]) cylinder(h=h,r=0.8,$fn=6); translate([x,y,20+h]) sphere(r=3,$fn=8); }",
+ "parts":{"box":"difference(){ translate([0,0,20]) cube([80,30,40],center=true); translate([0,0,24]) cube([76,26,40],center=true); }",
+          "soil":"translate([0,0,37]) cube([76,26,2],center=true);",
+          "flowers":"stem(-28,0,14); stem(-14,4,18); stem(2,-3,12); stem(16,3,16); stem(30,-2,13);"},
+ "tints":{"box":"#7a5a38","soil":"#4a3a2a","flowers":"#c94f7c"}}

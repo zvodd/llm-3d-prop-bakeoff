@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Iron Cauldron",
+  "units": "cm",
+  "seed": 28,
+  "program": "module bowl(){ difference(){ sphere(r=23); translate([0,0,10]) cube([60,60,40],center=true); } } module leg(x,y){ translate([x,y,-22]) cylinder(r1=4,r2=3,h=14,center=true); }",
+  "parts": {
+    "pot": "bowl();",
+    "rim": "translate([0,0,10]) difference(){ cylinder(r=24,h=4,center=true); cylinder(r=20,h=6,center=true); }",
+    "legs": "leg(-13,-13); leg(13,-13); leg(0,15);",
+    "handle": "translate([0,0,20]) difference(){ cylinder(r=22,h=3,center=true); cylinder(r=19,h=5,center=true); }"
+  },
+  "tints": {
+    "pot": "#3a3a3a",
+    "rim": "#444444",
+    "legs": "#333333",
+    "handle": "#4a4a4a"
+  }
+}

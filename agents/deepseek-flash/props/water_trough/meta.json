@@ -1,0 +1,192 @@
+{
+  "prop_id": "water_trough",
+  "title": "Water Trough",
+  "ref": "water-trough-ac59e4ec",
+  "units": "cm",
+  "seed": 191,
+  "parts": [
+    "back",
+    "bands",
+    "corners",
+    "ends",
+    "floor",
+    "front",
+    "rim",
+    "water"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "water_trough.glb",
+      "sha256": "0c57bad7123a859b87a33034d4a57b9d6e67b56e99cb6e12af80e7faebe091e5"
+    },
+    "stl": {
+      "file": "water_trough.stl",
+      "sha256": "02616e73886ecbf115bc119ec0f5331364b248182735ed4d23333c3653c55cac"
+    },
+    "preview": {
+      "file": "water_trough-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -20.5,
+        0
+      ],
+      "max": [
+        50,
+        20.5,
+        30.5
+      ]
+    },
+    "size": [
+      100,
+      41,
+      30.5
+    ],
+    "volume_mm3": 53766.2391,
+    "surface_area_mm2": 42496.9598,
+    "triangles": 328,
+    "parts": [
+      {
+        "name": "back",
+        "bbox": {
+          "min": [
+            -50,
+            16.6,
+            0.6
+          ],
+          "max": [
+            50,
+            20,
+            29.4
+          ]
+        },
+        "volume_mm3": 9791.9988,
+        "triangles": 28
+      },
+      {
+        "name": "bands",
+        "bbox": {
+          "min": [
+            -46,
+            -20.5,
+            12.7
+          ],
+          "max": [
+            46,
+            20.5,
+            15.3
+          ]
+        },
+        "volume_mm3": 1444.5599,
+        "triangles": 96
+      },
+      {
+        "name": "corners",
+        "bbox": {
+          "min": [
+            -49.25,
+            -19.35,
+            0.5
+          ],
+          "max": [
+            49.25,
+            19.35,
+            29.5
+          ]
+        },
+        "volume_mm3": 3509,
+        "triangles": 48
+      },
+      {
+        "name": "ends",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0.6
+          ],
+          "max": [
+            50,
+            20,
+            29.4
+          ]
+        },
+        "volume_mm3": 7833.6034,
+        "triangles": 56
+      },
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            3.4
+          ]
+        },
+        "volume_mm3": 13600.0004,
+        "triangles": 12
+      },
+      {
+        "name": "front",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0.6
+          ],
+          "max": [
+            50,
+            -16.6,
+            29.4
+          ]
+        },
+        "volume_mm3": 9791.9988,
+        "triangles": 28
+      },
+      {
+        "name": "rim",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            27.5
+          ],
+          "max": [
+            50,
+            20,
+            30.5
+          ]
+        },
+        "volume_mm3": 2717.2801,
+        "triangles": 48
+      },
+      {
+        "name": "water",
+        "bbox": {
+          "min": [
+            -45.5,
+            -15.5,
+            19.5
+          ],
+          "max": [
+            45.5,
+            15.5,
+            21.3
+          ]
+        },
+        "volume_mm3": 5077.7978,
+        "triangles": 12
+      }
+    ],
+    "checksum": "b9bcfc43c02f2eae0a6f21423133293bfd781639ad9d1c75d86daa32411bb205"
+  },
+  "seconds": 7.76
+}

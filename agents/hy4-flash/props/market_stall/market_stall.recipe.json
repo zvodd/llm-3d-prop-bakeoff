@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 33,
+  "program": "module stripe(x){ translate([x,0,0]) cube([14,74,3],center=true); } module post(x,y){ translate([x,y,30]) cube([7,7,120],center=true); }",
+  "parts": {
+    "counter": "translate([0,-5,25]) cube([140,60,6],center=true);",
+    "posts": "post(-64,-28); post(64,-28); post(-64,28); post(64,28);",
+    "awning": "for(i=[-4:4]) stripe(i*15.5);",
+    "awningside": "translate([0,-36,101]) cube([140,3,10],center=true); translate([0,36,101]) cube([140,3,10],center=true);"
+  },
+  "tints": {
+    "counter": "#8f6f47",
+    "posts": "#5c4426",
+    "awning": "#c34f4f",
+    "awningside": "#a83b3b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Wooden Gate",
+  "units": "cm",
+  "seed": 20,
+  "program": "module beam(a,b,w,d){hull(){translate(a)cube([w,d,w],center=true);translate(b)cube([w,d,w],center=true);}}",
+  "parts": {
+    "frame": "for(x=[-46,46])translate([x,0,35])cube([8,8,70],center=true);for(z=[5,65])translate([0,0,z])cube([92,8,8],center=true);",
+    "slats": "for(x=[-35:14:35])translate([x,0,35])cube([10,4,54],center=true);",
+    "diagonal_brace": "beam([-41,-4,10],[41,-4,60],6,3);",
+    "iron_hinges": "for(z=[14,56])translate([-38,-5,z])cube([23,2,5],center=true);",
+    "latch": "translate([35,-5,35])cube([17,2,4],center=true);"
+  },
+  "tints": {
+    "frame": "#705333",
+    "slats": "#8f6f47",
+    "diagonal_brace": "#a17d50",
+    "iron_hinges": "#3f3f3f",
+    "latch": "#3f3f3f"
+  }
+}

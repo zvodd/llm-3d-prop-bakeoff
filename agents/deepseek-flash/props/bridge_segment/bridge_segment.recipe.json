@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Bridge Segment",
+  "units": "cm",
+  "seed": 211,
+  "program": "function zc(x)=20-18*pow(x/78,2); function bz(x)=max(zc(x)-2.4,2.6); module plank(x){ translate([x,0,zc(x)]) cube([7.4,50,3.6],center=true); } module beam(x,s){ translate([x,22*s,bz(x)]) cube([16,4.2,5],center=true); } module post(x){ for(s=[-1,1]) hull(){ translate([x,26*s,zc(x)+1.2]) cube([5.4,5.4,7],center=true); translate([x,26*s,zc(x)+17]) cube([4.8,4.8,7],center=true); } } module rail(x0,x1,s,zoff){ hull(){ translate([x0,26*s,zc(x0)+zoff]) cube([4.6,4.0,3.4],center=true); translate([x1,26*s,zc(x1)+zoff]) cube([4.6,4.0,3.4],center=true); } }",
+  "parts": {
+    "deck": "for(i=[-5:5]) plank(i*15.2);",
+    "beams": "for(i=[-5:5]) for(s=[-1,1]) beam(i*15.2,s); for(k=[-2:2]) translate([k*30,0,bz(k*30)-1.6]) cube([5,44,4],center=true);",
+    "posts": "post(-72); post(-36); post(0); post(36); post(72);",
+    "rails": "for(s=[-1,1]) { rail(-72,-36,s,13.5); rail(-36,0,s,13.5); rail(0,36,s,13.5); rail(36,72,s,13.5); rail(-72,-36,s,16.5); rail(-36,0,s,16.5); rail(0,36,s,16.5); rail(36,72,s,16.5); }"
+  },
+  "tints": {
+    "deck": "#8a6a43",
+    "beams": "#6d5132",
+    "posts": "#5c4426",
+    "rails": "#5c4426"
+  }
+}

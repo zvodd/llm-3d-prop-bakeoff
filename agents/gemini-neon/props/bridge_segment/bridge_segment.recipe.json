@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Bridge Seg",
+  "units": "cm",
+  "seed": 121,
+  "program": "function arch_z(x) = 4 + 14 * (1 - (x / 76) * (x / 76));\nfunction arch_ang(x) = -20 * (x / 76);\nmodule deck_planks() { for (i = [-7:7]) { translate([i * 10.2, 0, arch_z(i * 10.2) + 2]) rotate([0, -arch_ang(i * 10.2), 0]) cube([8.6, 56, 3.2], center=true); } }\nmodule arch_beams() { for (sy = [-22, 0, 22]) { for (i = [-7:6]) { hull() { translate([i * 10.5, sy, arch_z(i * 10.5) - 2]) cube([4, 6, 6], center=true); translate([(i + 1) * 10.5, sy, arch_z((i + 1) * 10.5) - 2]) cube([4, 6, 6], center=true); } } } }\nmodule rail_posts() { for (sy = [-27, 27]) { for (x = [-72, -36, 0, 36, 72]) { translate([x, sy, arch_z(x) + 12]) cube([5.5, 5.5, 24], center=true); } } }\nmodule top_rails() { for (sy = [-27, 27]) { for (i = [-2:1]) { hull() { translate([i * 36, sy, arch_z(i * 36) + 23]) cube([5, 5.5, 4], center=true); translate([(i + 1) * 36, sy, arch_z((i + 1) * 36) + 23]) cube([5, 5.5, 4], center=true); } hull() { translate([i * 36, sy, arch_z(i * 36) + 12]) cube([4, 3.5, 3], center=true); translate([(i + 1) * 36, sy, arch_z((i + 1) * 36) + 12]) cube([4, 3.5, 3], center=true); } } } }",
+  "parts": {
+    "deck": "deck_planks();",
+    "beams": "arch_beams();",
+    "posts": "rail_posts();",
+    "railings": "top_rails();"
+  },
+  "tints": {
+    "deck": "#8a6a43",
+    "beams": "#6a4f30",
+    "posts": "#5c4426",
+    "railings": "#5c4426"
+  }
+}

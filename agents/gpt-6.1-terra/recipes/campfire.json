@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Campfire Ring",
+  "units": "cm",
+  "seed": 24,
+  "program": "",
+  "parts": {
+    "stones": "for(a=[0:45:315]) rotate([0,0,a]) translate([28,0,5]) scale([8,6,5]) sphere(r=1,$fn=8);",
+    "logs": "for(a=[45,-45]) rotate([0,0,a]) translate([0,0,6]) rotate([0,90,0]) cylinder(h=42,r=4,center=true,$fn=10);",
+    "flames": "translate([0,0,8]) cylinder(h=22,r1=8,r2=0,$fn=8); translate([5,0,8]) cylinder(h=15,r1=5,r2=0,$fn=7);"
+  },
+  "tints": {
+    "stones": "#6f6f6a",
+    "logs": "#5a4029",
+    "flames": "#e07030"
+  }
+}

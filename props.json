@@ -1,0 +1,33 @@
+{
+  "pack": "environmental-props",
+  "units": "cm",
+  "note": "26 varied environment props, mixed indoor + outdoor. Every agent builds ALL of these. Recipes should use units:\"cm\"; dims below are the intended real-world size in cm (scadify normalizes the export to metres at 1:1).",
+  "props": [
+    {"id": "crate",         "title": "Wooden Shipping Crate",  "dims": "60x60x60 cm",  "hint": "slatted plank walls with visible gaps, solid corner posts, slightly raised lid rim", "palette": {"wood": "#8a6a43", "trim": "#5c4426"}},
+    {"id": "barrel",        "title": "Wooden Barrel",          "dims": "50x50x80 cm",  "hint": "bulged staves, two dark metal hoops, flat top and bottom", "palette": {"wood": "#7d5a34", "metal": "#4a4a4a"}},
+    {"id": "boulder",       "title": "Large Boulder",          "dims": "100x80x70 cm", "hint": "one chunky irregular rock, flat underside so it sits, faceted silhouette", "palette": {"stone": "#7d7d78"}},
+    {"id": "rock_pile",     "title": "Scattered Rocks",        "dims": "80x80x30 cm",  "hint": "4-6 small rocks of different sizes grouped together", "palette": {"stone": "#6f6f6a"}},
+    {"id": "pine_tree",     "title": "Pine Tree",              "dims": "30x30x120 cm", "hint": "tapered trunk plus 3 stacked conical foliage tiers", "palette": {"trunk": "#5a4029", "foliage": "#2f5d33"}},
+    {"id": "dead_tree",     "title": "Dead Bare Tree",         "dims": "30x30x110 cm", "hint": "gnarled trunk with 3-4 bare angled branches, no foliage", "palette": {"bark": "#6b5a48"}},
+    {"id": "log_pile",      "title": "Stacked Firewood Logs",  "dims": "80x40x40 cm",  "hint": "stacked cylinders in two rows, ends facing out, slightly uneven", "palette": {"wood": "#7a5a38", "end": "#c9a97a"}},
+    {"id": "fence_section", "title": "Wooden Fence Section",   "dims": "120x10x60 cm", "hint": "two posts with three horizontal rails between them", "palette": {"wood": "#9a7b52"}},
+    {"id": "gate",          "title": "Wooden Gate",            "dims": "100x10x70 cm", "hint": "frame with vertical slats and a diagonal brace", "palette": {"wood": "#8f6f47", "iron": "#3f3f3f"}},
+    {"id": "lamppost",      "title": "Street Lamppost",        "dims": "20x20x180 cm", "hint": "slim post, decorative base, arm at top holding a lantern box", "palette": {"iron": "#33363b", "glass": "#ffdf9e"}},
+    {"id": "hanging_lantern","title": "Hanging Lantern",       "dims": "30x30x40 cm",  "hint": "metal frame, glass panels, top ring and hook", "palette": {"metal": "#3a3d42", "glass": "#ffd98a"}},
+    {"id": "signpost",      "title": "Wooden Signpost",        "dims": "30x10x100 cm", "hint": "vertical post with two arrow boards pointing different ways", "palette": {"wood": "#8b6b43", "board": "#a8865a"}},
+    {"id": "bench",         "title": "Park Bench",             "dims": "100x40x50 cm", "hint": "slatted seat, slatted backrest, two end frames/legs", "palette": {"wood": "#8a6a43", "frame": "#3f3f3f"}},
+    {"id": "table",         "title": "Wooden Table",           "dims": "120x70x70 cm", "hint": "thick top slab on four square legs", "palette": {"wood": "#7f5f3a"}},
+    {"id": "stool",         "title": "Wooden Stool",           "dims": "30x30x50 cm",  "hint": "round or square seat on three or four splayed legs", "palette": {"wood": "#8a6a43"}},
+    {"id": "bookshelf",     "title": "Bookshelf",              "dims": "80x30x120 cm", "hint": "side panels, three shelves, a row of varied-width books on one shelf", "palette": {"wood": "#6f4f2f", "books": "#9c3b3b"}},
+    {"id": "chest",         "title": "Treasure Chest",         "dims": "80x50x50 cm",  "hint": "box body, hinged domed lid, metal corner bands and latch", "palette": {"wood": "#6b4a2a", "metal": "#b08d3f"}},
+    {"id": "cauldron",      "title": "Iron Cauldron",          "dims": "50x50x50 cm",  "hint": "rounded pot on three short legs with a rim and a handle", "palette": {"iron": "#3a3a3a"}},
+    {"id": "water_trough",  "title": "Water Trough",           "dims": "100x40x30 cm", "hint": "open-topped hollow box, plank sides, visible inner cavity", "palette": {"wood": "#7a5a38", "water": "#3f7fa0"}},
+    {"id": "well",          "title": "Stone Well",             "dims": "90x90x90 cm",  "hint": "circular stone wall with a dark opening, two posts and a crossbeam on top", "palette": {"stone": "#8a8a84", "wood": "#6b4a2a"}},
+    {"id": "bridge_segment", "title": "Wooden Bridge Seg",     "dims": "160x60x40 cm", "hint": "arched plank deck with side railings and support beams", "palette": {"wood": "#8a6a43", "rail": "#5c4426"}},
+    {"id": "planter_box",   "title": "Flower Planter Box",     "dims": "80x30x40 cm",  "hint": "trough box with soil surface and 3-5 simple flowers on stems", "palette": {"wood": "#7a5a38", "soil": "#4a3a2a", "flower": "#c94f7c"}},
+    {"id": "market_stall",  "title": "Market Stall",           "dims": "140x70x120 cm","hint": "counter table with four posts and a striped awning roof", "palette": {"wood": "#8f6f47", "awning": "#c34f4f", "post": "#5c4426"}},
+    {"id": "campfire",      "title": "Campfire Ring",          "dims": "70x70x30 cm",  "hint": "ring of small stones around crossed logs and a small flame cone", "palette": {"stone": "#6f6f6a", "log": "#5a4029", "flame": "#e07030"}},
+    {"id": "ruin_arch",     "title": "Stone Ruin Arch",        "dims": "60x30x80 cm",  "hint": "two weathered pillars with a rough arch/lintel across the top, one side broken", "palette": {"stone": "#8d8a80"}},
+    {"id": "stairs",        "title": "Wide Stone Steps",       "dims": "120x80x60 cm", "hint": "three broad stone steps rising, chunky solid blocks", "palette": {"stone": "#87857d"}}
+  ]
+}

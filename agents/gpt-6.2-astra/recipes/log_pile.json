@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Stacked Firewood Logs",
+  "units": "cm",
+  "seed": 17,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule bark(){for(v=[[-20,10,39],[0,10,40],[20,10,38],[-10,27.5,40],[10,27.5,39]]) translate([v[0],0,v[1]]) rotate([90,0,0]) scale([1.32,1,1]) cylinder(h=v[2],r=9.8,center=true,$fn=11);}\nmodule endgrain(){for(v=[[-20,10,39],[0,10,40],[20,10,38],[-10,27.5,40],[10,27.5,39]]) translate([v[0],0,v[1]]) rotate([90,0,0]) for(s=[-1,1]) translate([0,0,s*v[2]/2]) scale([1.32,1,1]) cylinder(h=.35,r=8.7,center=true,$fn=11);}\n",
+  "parts": {
+    "bark": "bark();",
+    "endgrain": "endgrain();"
+  },
+  "tints": {
+    "bark": "#7a5a38",
+    "endgrain": "#c9a97a"
+  }
+}

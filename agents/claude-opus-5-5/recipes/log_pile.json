@@ -1,0 +1,15 @@
+{
+ "kind": "scad",
+ "title": "Stacked Firewood Logs",
+ "units": "cm",
+ "seed": 7,
+ "program": "module log(x,z,rr,l){ translate([x,0,z]) rotate([90,0,0]) cylinder(h=l,r=rr,$fn=12,center=true); } module logend(x,z,rr,l){ for(s=[-1,1]) translate([x,s*l/2,z]) rotate([90,0,0]) cylinder(h=0.6,r=rr*0.85,$fn=12,center=true); }",
+ "parts": {
+  "logs": "for(i=[0:4]) log(-32+i*16,8,8-(i%2)*0.6,38+(i%3)); for(i=[0:3]) log(-24+i*16,22,7.6-(i%2)*0.5,36+(i%2)*2); for(i=[0:2]) log(-16+i*16,35,6.5,37);",
+  "ends": "for(i=[0:4]) logend(-32+i*16,8,8-(i%2)*0.6,38.6+(i%3)); for(i=[0:3]) logend(-24+i*16,22,7.6-(i%2)*0.5,36.6+(i%2)*2); for(i=[0:2]) logend(-16+i*16,35,6.5,37.6);"
+ },
+ "tints": {
+  "logs": "#7a5a38",
+  "ends": "#c9a97a"
+ }
+}

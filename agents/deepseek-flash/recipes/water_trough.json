@@ -1,0 +1,27 @@
+{
+  "kind": "scad",
+  "title": "Water Trough",
+  "units": "cm",
+  "seed": 191,
+  "program": "module plankside(len,span,y){ for(k=[0:2]) translate([0,y,5.4+k*9.6]) cube([span,len,9.6],center=true); } module endplanks(s){ for(k=[0:2]) translate([48.3*s,0,5.4+k*9.6]) cube([3.4,40,9.6],center=true); }",
+  "parts": {
+    "front": "plankside(3.4,100,-18.3);",
+    "back": "plankside(3.4,100,18.3);",
+    "ends": "endplanks(-1); endplanks(1);",
+    "corners": "for(i=[-1,1]) for(j=[-1,1]) translate([46.5*i,16.6*j,15]) cube([5.5,5.5,29],center=true);",
+    "floor": "translate([0,0,1.7]) cube([100,40,3.4],center=true);",
+    "rim": "for(s=[-1,1]) translate([0,18.3*s,29.0]) cube([100,3.4,3.0],center=true); for(s=[-1,1]) translate([48.3*s,0,29.0]) cube([3.4,40,3.0],center=true);",
+    "bands": "for(s=[-1,1]) translate([30*s,0,14]) cube([3.0,40,2.6],center=true); for(s=[-1,1]) translate([0,19.6*s,14]) cube([92,1.8,2.6],center=true);",
+    "water": "translate([0,0,20.4]) cube([91,31,1.8],center=true);"
+  },
+  "tints": {
+    "front": "#7a5a38",
+    "back": "#725336",
+    "ends": "#6d4f33",
+    "corners": "#5f452c",
+    "floor": "#54402a",
+    "rim": "#86643e",
+    "bands": "#4a4a4a",
+    "water": "#3f7fa0"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "prop_id": "cauldron",
+  "title": "Iron Cauldron",
+  "ref": "iron-cauldron-82e8ff58",
+  "units": "cm",
+  "seed": 28,
+  "parts": [
+    "bail",
+    "bowl",
+    "feet",
+    "lip"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "cauldron.glb",
+      "sha256": "12757e8de1d29d1ba81ef366bc80cacc77c51b7b1b063cdc0c092719958f0eb7"
+    },
+    "stl": {
+      "file": "cauldron.stl",
+      "sha256": "1ce4aaf504f293a93cca84eb61eeabe3bcecc3b88eb70b7250eba9f32ad4341a"
+    },
+    "preview": {
+      "file": "cauldron-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -24,
+        -24,
+        0
+      ],
+      "max": [
+        24,
+        24,
+        50
+      ]
+    },
+    "size": [
+      48,
+      48,
+      50
+    ],
+    "volume_mm3": 11900.3043,
+    "surface_area_mm2": 11952.9495,
+    "triangles": 1248,
+    "parts": [
+      {
+        "name": "bail",
+        "bbox": {
+          "min": [
+            -22,
+            -1,
+            28
+          ],
+          "max": [
+            22,
+            1,
+            50
+          ]
+        },
+        "volume_mm3": 199.454,
+        "triangles": 164
+      },
+      {
+        "name": "bowl",
+        "bbox": {
+          "min": [
+            -24,
+            -24,
+            6
+          ],
+          "max": [
+            24,
+            24,
+            37
+          ]
+        },
+        "volume_mm3": 10350.4525,
+        "triangles": 768
+      },
+      {
+        "name": "feet",
+        "bbox": {
+          "min": [
+            -9.7321,
+            -14.8564,
+            0
+          ],
+          "max": [
+            16,
+            14.8564,
+            9.2
+          ]
+        },
+        "volume_mm3": 456,
+        "triangles": 60
+      },
+      {
+        "name": "lip",
+        "bbox": {
+          "min": [
+            -20.8,
+            -20.8,
+            35
+          ],
+          "max": [
+            20.8,
+            20.8,
+            37.5
+          ]
+        },
+        "volume_mm3": 894.3979,
+        "triangles": 256
+      }
+    ],
+    "checksum": "a885c8edc626d876b7449961c19daa7c0c85b771ba19106bcb4bdd1b4561d2f7"
+  },
+  "seconds": 3.3
+}

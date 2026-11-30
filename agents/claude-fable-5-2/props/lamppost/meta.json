@@ -1,0 +1,138 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-fee05f3a",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "arm",
+    "base",
+    "glass",
+    "lantern_frame",
+    "post"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "2af747b91ff59502ddb5d06cd45cad36bdbe0e547767ca3d60c16d4b849a027b"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "cf9c28eff98fd7e5554e5e7a96bb657bc7ab89f8a4df07c805f7de96717223f8"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -10,
+        -10,
+        0
+      ],
+      "max": [
+        10.1087,
+        10,
+        180
+      ]
+    },
+    "size": [
+      20.1087,
+      20,
+      180
+    ],
+    "volume_mm3": 5725.5988,
+    "surface_area_mm2": 4622.3543,
+    "triangles": 776,
+    "parts": [
+      {
+        "name": "arm",
+        "bbox": {
+          "min": [
+            -0.75,
+            -1.1087,
+            157.4
+          ],
+          "max": [
+            10.1087,
+            1.1087,
+            170.1087
+          ]
+        },
+        "volume_mm3": 53.3787,
+        "triangles": 148
+      },
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -10,
+            -10,
+            0
+          ],
+          "max": [
+            10,
+            10,
+            61.5
+          ]
+        },
+        "volume_mm3": 2773.3086,
+        "triangles": 184
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            3.1,
+            -2.9,
+            147.4
+          ],
+          "max": [
+            8.9,
+            2.9,
+            159
+          ]
+        },
+        "volume_mm3": 390.2242,
+        "triangles": 12
+      },
+      {
+        "name": "lantern_frame",
+        "bbox": {
+          "min": [
+            2.0402,
+            -3.9598,
+            143.5
+          ],
+          "max": [
+            9.9598,
+            3.9598,
+            165
+          ]
+        },
+        "volume_mm3": 299.2053,
+        "triangles": 168
+      },
+      {
+        "name": "post",
+        "bbox": {
+          "min": [
+            -2.8,
+            -2.663,
+            28
+          ],
+          "max": [
+            2.8,
+            2.663,
+            180
+          ]
+        },
+        "volume_mm3": 2209.482,
+        "triangles": 264
+      }
+    ],
+    "checksum": "969bbe892a5c5f0eb965033eb52e00f561f99c29c9209f618a42e26124b0de56"
+  },
+  "seconds": 3.19
+}

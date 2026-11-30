@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Shipping Crate",
+  "units": "cm",
+  "seed": 11,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule slats(){for(i=[0:4]) for(s=[-1,1]) {box(0,27*s,4+i*10,50,4,9);box(27*s,0,4+i*10,4,50,9);}}\nmodule posts(){for(i=[-26,26]) for(j=[-26,26]) box(i,j,0,8,8,60);}\nmodule lid(){for(i=[-2:2]) box(i*10,0,54,9.7,50,4);}\nmodule rims(){for(z=[0,54]) for(s=[-1,1]) {box(0,s*28,z,60,4,6);box(s*28,0,z,4,52,6);}}\n",
+  "parts": {
+    "slats": "slats();",
+    "posts": "posts();",
+    "lid": "lid();",
+    "rims": "rims();"
+  },
+  "tints": {
+    "slats": "#8a6a43",
+    "posts": "#5c4426",
+    "lid": "#99754e",
+    "rims": "#5c4426"
+  }
+}

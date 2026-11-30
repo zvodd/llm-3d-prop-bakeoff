@@ -1,0 +1,156 @@
+{
+  "prop_id": "water_trough",
+  "title": "Water Trough",
+  "ref": "water-trough-f4eb0c03",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "end_left",
+    "end_right",
+    "floor",
+    "side_left",
+    "side_right",
+    "water"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "water_trough.glb",
+      "sha256": "7357e9bf34f82d71d0a28b824fcab4c3a9bbbb5682b6beef114eb6920a89aded"
+    },
+    "stl": {
+      "file": "water_trough.stl",
+      "sha256": "fcf419488741806336b8944c4400136621a6856d367dc236403fbaf3ec43464c"
+    },
+    "preview": {
+      "file": "water_trough-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -20,
+        0
+      ],
+      "max": [
+        50,
+        20,
+        30
+      ]
+    },
+    "size": [
+      100,
+      40,
+      30
+    ],
+    "volume_mm3": 46224,
+    "surface_area_mm2": 34794,
+    "triangles": 72,
+    "parts": [
+      {
+        "name": "end_left",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            -47,
+            20,
+            30
+          ]
+        },
+        "volume_mm3": 3600,
+        "triangles": 12
+      },
+      {
+        "name": "end_right",
+        "bbox": {
+          "min": [
+            47,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            30
+          ]
+        },
+        "volume_mm3": 3600,
+        "triangles": 12
+      },
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -48.5,
+            -20,
+            0
+          ],
+          "max": [
+            48.5,
+            20,
+            3
+          ]
+        },
+        "volume_mm3": 11640,
+        "triangles": 12
+      },
+      {
+        "name": "side_left",
+        "bbox": {
+          "min": [
+            -50,
+            -20,
+            0
+          ],
+          "max": [
+            50,
+            -17,
+            30
+          ]
+        },
+        "volume_mm3": 9000,
+        "triangles": 12
+      },
+      {
+        "name": "side_right",
+        "bbox": {
+          "min": [
+            -50,
+            17,
+            0
+          ],
+          "max": [
+            50,
+            20,
+            30
+          ]
+        },
+        "volume_mm3": 9000,
+        "triangles": 12
+      },
+      {
+        "name": "water",
+        "bbox": {
+          "min": [
+            -46,
+            -17,
+            20.5
+          ],
+          "max": [
+            46,
+            17,
+            23.5
+          ]
+        },
+        "volume_mm3": 9384,
+        "triangles": 12
+      }
+    ],
+    "checksum": "75555dc5a099845ffcb20ab39c272d9a173afea558932031d6090c6013387ad0"
+  },
+  "seconds": 3.15
+}

@@ -1,0 +1,23 @@
+{
+ "kind": "scad",
+ "title": "Hanging Lantern",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "frame": "translate([0,0,1]) cube([24,24,2],center=true); translate([0,0,21.2]) cube([24,24,1.6],center=true); translate([-10.5,-10.5,11.2]) cube([2,2,18.6],center=true); translate([-10.5,10.5,11.2]) cube([2,2,18.6],center=true); translate([10.5,-10.5,11.2]) cube([2,2,18.6],center=true); translate([10.5,10.5,11.2]) cube([2,2,18.6],center=true); translate([0,-10.6,11.4]) cube([19,0.8,0.8],center=true); translate([0,10.6,11.4]) cube([19,0.8,0.8],center=true); translate([-10.6,0,11.4]) cube([0.8,19,0.8],center=true); translate([10.6,0,11.4]) cube([0.8,19,0.8],center=true); translate([-9.5,-9.5,-0]) cylinder(h=1.2,r1=1.6,r2=1.6,$fn=8); translate([-9.5,9.5,-0]) cylinder(h=1.2,r1=1.6,r2=1.6,$fn=8); translate([9.5,-9.5,-0]) cylinder(h=1.2,r1=1.6,r2=1.6,$fn=8); translate([9.5,9.5,-0]) cylinder(h=1.2,r1=1.6,r2=1.6,$fn=8);",
+  "roof": "translate([0,0,22]) rotate([0,0,45]) cylinder(h=7.5,r1=21.2,r2=4,$fn=4); translate([0,0,29.4]) cylinder(h=1.6,r1=3.2,r2=2.4,$fn=8);",
+  "ring": "translate([0,0,33.2]) rotate([90,0,0]) difference(){ cylinder(h=1.4,r=3.3,center=true,$fn=14); cylinder(h=3,r=2,center=true,$fn=14); }",
+  "hook": "hull(){translate([0,0,35.2]) sphere(r=0.75,$fn=6); translate([0,0,37.6]) sphere(r=0.75,$fn=6);} hull(){translate([0,0,37.6]) sphere(r=0.75,$fn=6); translate([1.6,0,39]) sphere(r=0.75,$fn=6);} hull(){translate([1.6,0,39]) sphere(r=0.75,$fn=6); translate([3.4,0,38.4]) sphere(r=0.75,$fn=6);} hull(){translate([3.4,0,38.4]) sphere(r=0.75,$fn=6); translate([3.8,0,36.8]) sphere(r=0.75,$fn=6);}",
+  "glass": "translate([0,0,11.2]) cube([19.6,19.6,18.4],center=true);",
+  "candle": "translate([0,0,2]) cylinder(h=0.5,r1=2,r2=2,$fn=8);"
+ },
+ "tints": {
+  "frame": "#3a3d42",
+  "roof": "#2e3135",
+  "ring": "#3a3d42",
+  "hook": "#4a4d52",
+  "glass": "#ffd98a",
+  "candle": "#f3ead2"
+ }
+}

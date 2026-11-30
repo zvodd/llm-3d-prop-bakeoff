@@ -1,0 +1,102 @@
+{
+  "prop_id": "boulder",
+  "title": "Large Boulder",
+  "ref": "large-boulder-6d2e4258",
+  "units": "cm",
+  "seed": 103,
+  "parts": [
+    "boulder_core",
+    "boulder_shelf",
+    "moss_cap"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "boulder.glb",
+      "sha256": "c1085a4066a71624a1472779c27f4e7559e4c20ad8d218d4f838482d7f351971"
+    },
+    "stl": {
+      "file": "boulder.stl",
+      "sha256": "43bc2e5ffd0f17415c471ecabcc1515b2a789317cd2a88b7c6e86764e8f36389"
+    },
+    "preview": {
+      "file": "boulder-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -44.6868,
+        -34.0931,
+        0
+      ],
+      "max": [
+        45.3929,
+        37.7597,
+        68.2879
+      ]
+    },
+    "size": [
+      90.0797,
+      71.8528,
+      68.2879
+    ],
+    "volume_mm3": 219983.1617,
+    "surface_area_mm2": 29745.076,
+    "triangles": 382,
+    "parts": [
+      {
+        "name": "boulder_core",
+        "bbox": {
+          "min": [
+            -44.6868,
+            -34.0931,
+            0
+          ],
+          "max": [
+            45.3929,
+            37.7597,
+            67.0879
+          ]
+        },
+        "volume_mm3": 172887.9609,
+        "triangles": 206
+      },
+      {
+        "name": "boulder_shelf",
+        "bbox": {
+          "min": [
+            -38.2356,
+            -34.0497,
+            0
+          ],
+          "max": [
+            37.6079,
+            37.5699,
+            26.8429
+          ]
+        },
+        "volume_mm3": 41804.06,
+        "triangles": 106
+      },
+      {
+        "name": "moss_cap",
+        "bbox": {
+          "min": [
+            -17.2892,
+            -23.2281,
+            51.6947
+          ],
+          "max": [
+            16.9631,
+            5.0868,
+            68.2879
+          ]
+        },
+        "volume_mm3": 5291.1408,
+        "triangles": 70
+      }
+    ],
+    "checksum": "bec5b7bce485f9001f00b332915a66d0c71b40fe9448ce80f561d0f0299c745a"
+  },
+  "seconds": 3.5
+}

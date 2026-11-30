@@ -1,0 +1,10 @@
+{"kind":"scad","title":"Wooden Table","units":"cm","seed":11,
+ "program":"",
+ "parts":{
+   "top":"translate([0,0,68]) cube([120,70,6],center=true);",
+   "leg_fl":"translate([-52,-28,32]) cube([9,9,64],center=true);",
+   "leg_fr":"translate([52,-28,32]) cube([9,9,64],center=true);",
+   "leg_bl":"translate([-52,28,32]) cube([9,9,64],center=true);",
+   "leg_br":"translate([52,28,32]) cube([9,9,64],center=true);"
+ },
+ "tints":{"top":"#7f5f3a","leg_fl":"#6b4a2a","leg_fr":"#6b4a2a","leg_bl":"#6b4a2a","leg_br":"#6b4a2a"}}

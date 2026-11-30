@@ -1,0 +1,11 @@
+{"kind":"scad","title":"Stone Well","units":"cm","seed":11,
+ "program":"module stone_row(z,r){ for(i=[0:7]) rotate([0,0,i*45]) translate([r*cos(90),r*sin(90),z]) scale([7,7,6]) sphere(r=1,$fn=6); }",
+ "parts":{
+   "wall_lower":"stone_row(6,38) stone_row(18,38) stone_row(30,38) stone_row(42,38);",
+   "rim_top":"translate([0,0,52]) cylinder(h=10,r1=42,r2=42,$fn=20);",
+   "opening":"translate([0,-38,57]) rotate([90,0,0]) cylinder(h=8,r=30,$fn=20);",
+   "water_surface":"translate([0,0,20]) cylinder(h=2,r=34,$fn=20);",
+   "posts":"for(i=[-1,1]) translate([30*i,0,62]) cube([5,5,30],center=true);",
+   "crossbeam":"translate([0,0,76]) cube([72,5,5],center=true);"
+ },
+ "tints":{"wall_lower":"#8a8a84","rim_top":"#7d7d78","opening":"#2b2b28","water_surface":"#26333d","posts":"#6b4a2a","crossbeam":"#6b4a2a"}}

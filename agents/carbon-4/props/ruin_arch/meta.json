@@ -1,0 +1,102 @@
+{
+  "prop_id": "ruin_arch",
+  "title": "Stone Ruin Arch",
+  "ref": "stone-ruin-arch-28953368",
+  "units": "cm",
+  "seed": 125,
+  "parts": [
+    "broken_arch",
+    "pillars",
+    "plinths_and_rubble"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "ruin_arch.glb",
+      "sha256": "d81890c90cdd41cae15187ef759d110bc92423d58e0d3add22a3b209af270898"
+    },
+    "stl": {
+      "file": "ruin_arch.stl",
+      "sha256": "8c67b9b05574f14c19969d5a50c89d48ed67a5c349716f67256580eece4ee526"
+    },
+    "preview": {
+      "file": "ruin_arch-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -28,
+        -13.0572,
+        0
+      ],
+      "max": [
+        31.1079,
+        15.3138,
+        76.1396
+      ]
+    },
+    "size": [
+      59.1079,
+      28.371,
+      76.1396
+    ],
+    "volume_mm3": 33217.0246,
+    "surface_area_mm2": 14635.713,
+    "triangles": 354,
+    "parts": [
+      {
+        "name": "broken_arch",
+        "bbox": {
+          "min": [
+            -25.124,
+            -9.25,
+            48.451
+          ],
+          "max": [
+            12.0028,
+            9.25,
+            76.1396
+          ]
+        },
+        "volume_mm3": 7997.784,
+        "triangles": 132
+      },
+      {
+        "name": "pillars",
+        "bbox": {
+          "min": [
+            -27,
+            -10,
+            8.25
+          ],
+          "max": [
+            26.156,
+            10,
+            51.75
+          ]
+        },
+        "volume_mm3": 18035.6612,
+        "triangles": 100
+      },
+      {
+        "name": "plinths_and_rubble",
+        "bbox": {
+          "min": [
+            -28,
+            -13.0572,
+            0
+          ],
+          "max": [
+            31.1079,
+            15.3138,
+            9.9465
+          ]
+        },
+        "volume_mm3": 7183.5793,
+        "triangles": 122
+      }
+    ],
+    "checksum": "c5b20e5cb1cd16cf29838f308b568e2c971f295ae272cfe26e016483d06d8893"
+  },
+  "seconds": 6.79
+}

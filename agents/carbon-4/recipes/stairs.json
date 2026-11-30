@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wide Stone Steps",
+  "units": "cm",
+  "seed": 126,
+  "program": "module tread_slab(x, y, z, w, d, h) { translate([x, y, z]) hull() { translate([0, 0, -h/2+0.6]) cube([w, d, 1.2], center=true); translate([0, 0, h/2-0.6]) cube([w-1.2, d-1.2, 1.2], center=true); } }",
+  "parts": {
+    "risers_and_core": "union() { translate([0, 0, 7.5]) cube([98, 76, 15], center=true); translate([0, -13, 27.5]) cube([98, 50, 15], center=true); translate([0, -26, 47.5]) cube([98, 24, 15], center=true); translate([0, -13, 15]) cube([96, 48, 6], center=true); translate([0, -26, 35]) cube([96, 22, 6], center=true); }",
+    "step_treads": "union() { tread_slab(-33, 26, 17.5, 32.5, 27.5, 5); tread_slab(0, 26, 17.5, 32.5, 27.5, 5); tread_slab(33, 26, 17.5, 32.5, 27.5, 5); tread_slab(-16.5, 0, 37.5, 65.5, 27.5, 5); tread_slab(33, 0, 37.5, 32.5, 27.5, 5); tread_slab(-33, -26, 57.5, 32.5, 27.5, 5); tread_slab(16.5, -26, 57.5, 65.5, 27.5, 5); }",
+    "cheek_walls": "union() { for (sx = [-1, 1]) { translate([sx * 55, 26, 11]) cube([10, 28, 22], center=true); translate([sx * 55, 0, 21]) cube([10, 28, 42], center=true); translate([sx * 55, -26, 30]) cube([10, 28, 60], center=true); } }"
+  },
+  "tints": {
+    "risers_and_core": "#75736b",
+    "step_treads": "#87857d",
+    "cheek_walls": "#949289"
+  }
+}

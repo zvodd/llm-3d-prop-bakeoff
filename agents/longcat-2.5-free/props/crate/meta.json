@@ -1,0 +1,174 @@
+{
+  "prop_id": "crate",
+  "title": "Wooden Shipping Crate",
+  "ref": "wooden-shipping-crate-a3a428e2",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "back",
+    "floor",
+    "front",
+    "left",
+    "lid_rim",
+    "posts",
+    "right"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "crate.glb",
+      "sha256": "70f7a5533536ed8d62c3a5d64d27ce8b0cd82adce119d86e658914c15470cd6f"
+    },
+    "stl": {
+      "file": "crate.stl",
+      "sha256": "392e483e6fd98f34d9cb6dbd47aaaf1cbd6f8dc18b48f5a6e08bb3a1d408d806"
+    },
+    "preview": {
+      "file": "crate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -30,
+        -30,
+        -30
+      ],
+      "max": [
+        30,
+        30,
+        30
+      ]
+    },
+    "size": [
+      60,
+      60,
+      60
+    ],
+    "volume_mm3": 59096,
+    "surface_area_mm2": 53696,
+    "triangles": 408,
+    "parts": [
+      {
+        "name": "back",
+        "bbox": {
+          "min": [
+            -27.5,
+            27,
+            -28
+          ],
+          "max": [
+            27.5,
+            30,
+            28
+          ]
+        },
+        "volume_mm3": 8232,
+        "triangles": 84
+      },
+      {
+        "name": "floor",
+        "bbox": {
+          "min": [
+            -30,
+            -30,
+            -30
+          ],
+          "max": [
+            30,
+            30,
+            -27
+          ]
+        },
+        "volume_mm3": 10800,
+        "triangles": 12
+      },
+      {
+        "name": "front",
+        "bbox": {
+          "min": [
+            -27.5,
+            -30,
+            -28
+          ],
+          "max": [
+            27.5,
+            -27,
+            28
+          ]
+        },
+        "volume_mm3": 8232,
+        "triangles": 84
+      },
+      {
+        "name": "left",
+        "bbox": {
+          "min": [
+            -30,
+            -27.5,
+            -28
+          ],
+          "max": [
+            -27,
+            27.5,
+            28
+          ]
+        },
+        "volume_mm3": 8232,
+        "triangles": 84
+      },
+      {
+        "name": "lid_rim",
+        "bbox": {
+          "min": [
+            -29,
+            -29,
+            27.5
+          ],
+          "max": [
+            29,
+            29,
+            29.5
+          ]
+        },
+        "volume_mm3": 6728,
+        "triangles": 12
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -30,
+            -30,
+            -30
+          ],
+          "max": [
+            30,
+            30,
+            30
+          ]
+        },
+        "volume_mm3": 8640,
+        "triangles": 48
+      },
+      {
+        "name": "right",
+        "bbox": {
+          "min": [
+            27,
+            -27.5,
+            -28
+          ],
+          "max": [
+            30,
+            27.5,
+            28
+          ]
+        },
+        "volume_mm3": 8232,
+        "triangles": 84
+      }
+    ],
+    "checksum": "d4fa42b019e25bac00d81b6b91d560304b9a8245702f7349f455584bcf7e00bd"
+  },
+  "seconds": 3.59
+}

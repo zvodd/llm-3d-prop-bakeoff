@@ -1,0 +1,15 @@
+{
+ "kind": "scad",
+ "title": "Signpost",
+ "units": "cm",
+ "seed": 1,
+ "program": "module arrow(z,a,l){ translate([0,0,z]) rotate([0,0,a]) { translate([l/2+3,0,0]) cube([l,3,12],center=true); translate([l+3,0,0]) rotate([0,0,0]) cube([0.01,0.01,0.01]);} }",
+ "parts": {
+  "post": "translate([0,0,45]) cube([8,8,90],center=true); translate([0,0,91]) cube([10,10,3],center=true);",
+  "boards": "translate([0,6,78]) hull(){ translate([-13,0,0]) cube([2,3,12],center=true); translate([12,0,0]) cube([2,3,12],center=true); translate([14,0,0]) cube([2,3,4],center=true);} translate([0,6,60]) hull(){ translate([13,0,0]) cube([2,3,11],center=true); translate([-12,0,0]) cube([2,3,11],center=true); translate([-14,0,0]) cube([2,3,4],center=true);}"
+ },
+ "tints": {
+  "post": "#8b6b43",
+  "boards": "#a8865a"
+ }
+}

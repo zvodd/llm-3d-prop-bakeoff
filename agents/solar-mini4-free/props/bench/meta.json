@@ -1,0 +1,210 @@
+{
+  "prop_id": "bench",
+  "title": "Park Bench",
+  "ref": "park-bench-4afd1a98",
+  "units": "cm",
+  "seed": 31,
+  "parts": [
+    "backrest",
+    "leg_back",
+    "leg_front",
+    "leg_mid1",
+    "leg_mid2",
+    "seat",
+    "slat_back",
+    "slat_front",
+    "slat_mid"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bench.glb",
+      "sha256": "ff7531bfe3e9d3ec837aca77b3df7687c3a61efff456b88cf96280d236753f5b"
+    },
+    "stl": {
+      "file": "bench.stl",
+      "sha256": "35fa5770d1f524231d3d3766a85fa1faf7fa4c694d19079959e6dab193afd07b"
+    },
+    "preview": {
+      "file": "bench-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -50,
+        -3,
+        -25
+      ],
+      "max": [
+        50,
+        58,
+        25
+      ]
+    },
+    "size": [
+      100,
+      61,
+      50
+    ],
+    "volume_mm3": 12240,
+    "surface_area_mm2": 11072,
+    "triangles": 108,
+    "parts": [
+      {
+        "name": "backrest",
+        "bbox": {
+          "min": [
+            -50,
+            27,
+            -2
+          ],
+          "max": [
+            50,
+            33,
+            2
+          ]
+        },
+        "volume_mm3": 2400,
+        "triangles": 12
+      },
+      {
+        "name": "leg_back",
+        "bbox": {
+          "min": [
+            38.5,
+            5,
+            -25
+          ],
+          "max": [
+            41.5,
+            15,
+            25
+          ]
+        },
+        "volume_mm3": 1500,
+        "triangles": 12
+      },
+      {
+        "name": "leg_front",
+        "bbox": {
+          "min": [
+            -41.5,
+            5,
+            -25
+          ],
+          "max": [
+            -38.5,
+            15,
+            25
+          ]
+        },
+        "volume_mm3": 1500,
+        "triangles": 12
+      },
+      {
+        "name": "leg_mid1",
+        "bbox": {
+          "min": [
+            -29.5,
+            5,
+            -25
+          ],
+          "max": [
+            -26.5,
+            15,
+            25
+          ]
+        },
+        "volume_mm3": 1500,
+        "triangles": 12
+      },
+      {
+        "name": "leg_mid2",
+        "bbox": {
+          "min": [
+            26.5,
+            5,
+            -25
+          ],
+          "max": [
+            29.5,
+            15,
+            25
+          ]
+        },
+        "volume_mm3": 1500,
+        "triangles": 12
+      },
+      {
+        "name": "seat",
+        "bbox": {
+          "min": [
+            -50,
+            -3,
+            -2
+          ],
+          "max": [
+            50,
+            3,
+            2
+          ]
+        },
+        "volume_mm3": 2400,
+        "triangles": 12
+      },
+      {
+        "name": "slat_back",
+        "bbox": {
+          "min": [
+            -10,
+            54,
+            -2
+          ],
+          "max": [
+            10,
+            58,
+            2
+          ]
+        },
+        "volume_mm3": 320,
+        "triangles": 12
+      },
+      {
+        "name": "slat_front",
+        "bbox": {
+          "min": [
+            -20,
+            54,
+            -2
+          ],
+          "max": [
+            20,
+            58,
+            2
+          ]
+        },
+        "volume_mm3": 640,
+        "triangles": 12
+      },
+      {
+        "name": "slat_mid",
+        "bbox": {
+          "min": [
+            -15,
+            54,
+            -2
+          ],
+          "max": [
+            15,
+            58,
+            2
+          ]
+        },
+        "volume_mm3": 480,
+        "triangles": 12
+      }
+    ],
+    "checksum": "cf334f9df2eef89c400bec1630754ebfb4d0d7e919295ab9fe206022b34d834b"
+  },
+  "seconds": 4.51
+}

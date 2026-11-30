@@ -1,0 +1,120 @@
+{
+  "prop_id": "ruin_arch",
+  "title": "Stone Ruin Arch",
+  "ref": "stone-ruin-arch-d93ddb9e",
+  "units": "cm",
+  "seed": 36,
+  "parts": [
+    "arch_stones",
+    "broken_rubble",
+    "left_pier",
+    "right_pier"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "ruin_arch.glb",
+      "sha256": "056c8283efa46390d99fc1e4e058b86f73dcb679aa0fa3b147446977fc229118"
+    },
+    "stl": {
+      "file": "ruin_arch.stl",
+      "sha256": "a3cddad2cf08329f01a596b0c0ad862b772c1d2d386317e7263819614f6931a4"
+    },
+    "preview": {
+      "file": "ruin_arch-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -30,
+        -15,
+        0
+      ],
+      "max": [
+        31.6583,
+        15,
+        79.6307
+      ]
+    },
+    "size": [
+      61.6583,
+      30,
+      79.6307
+    ],
+    "volume_mm3": 69842.1888,
+    "surface_area_mm2": 29149.9466,
+    "triangles": 228,
+    "parts": [
+      {
+        "name": "arch_stones",
+        "bbox": {
+          "min": [
+            -29.9954,
+            -14,
+            50
+          ],
+          "max": [
+            30,
+            14,
+            79.6307
+          ]
+        },
+        "volume_mm3": 25064.1889,
+        "triangles": 108
+      },
+      {
+        "name": "broken_rubble",
+        "bbox": {
+          "min": [
+            -13.6249,
+            -13.9424,
+            0
+          ],
+          "max": [
+            31.6583,
+            12.4658,
+            8
+          ]
+        },
+        "volume_mm3": 1307.9999,
+        "triangles": 24
+      },
+      {
+        "name": "left_pier",
+        "bbox": {
+          "min": [
+            -30,
+            -15,
+            0.25
+          ],
+          "max": [
+            -13,
+            15,
+            47.75
+          ]
+        },
+        "volume_mm3": 22080,
+        "triangles": 48
+      },
+      {
+        "name": "right_pier",
+        "bbox": {
+          "min": [
+            14,
+            -15,
+            0.25
+          ],
+          "max": [
+            30,
+            15,
+            47.75
+          ]
+        },
+        "volume_mm3": 21390,
+        "triangles": 48
+      }
+    ],
+    "checksum": "5dbbb4ec70db5621685cc0077cf54addd6e37ed0fab51c051cf13defb1bb661d"
+  },
+  "seconds": 2.86
+}

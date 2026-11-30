@@ -1,0 +1,5 @@
+{"kind":"scad","title":"Large Boulder","units":"cm","seed":13,
+ "program":"module facet(){ hull(){ translate([-30,-20,0]) cube([30,25,30],center=true); translate([25,15,5]) cube([40,30,25],center=true); translate([-5,25,8]) cube([28,22,22],center=true); } }",
+ "parts":{"rock":"facet();",
+          "base":"translate([0,0,-30]) cube([95,75,10],center=true);"},
+ "tints":{"rock":"#7d7d78","base":"#6f6f6a"}}

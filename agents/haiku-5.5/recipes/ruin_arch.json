@@ -1,0 +1,7 @@
+{"kind":"scad","title":"Stone Ruin Arch","units":"cm","seed":35,
+ "program":"module pillar(x,h){ translate([x,0,h/2]) cube([14,20,h],center=true); }",
+ "parts":{"pillar_left":"pillar(-20,80);",
+          "pillar_right":"translate([0,0,0]) difference(){ pillar(20,62); translate([20,0,62]) cube([20,30,20],center=true); }",
+          "lintel":"translate([0,0,74]) difference(){ cube([60,20,10],center=true); translate([0,0,-2]) cylinder(h=12,r=12,center=true,$fn=24); }",
+          "rubble":"translate([28,0,4]) scale([1,1,0.5]) sphere(r=7,$fn=8);"},
+ "tints":{"pillar_left":"#8d8a80","pillar_right":"#8d8a80","lintel":"#8d8a80","rubble":"#8d8a80"}}

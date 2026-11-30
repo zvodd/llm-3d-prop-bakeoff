@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Stone Stairs",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "step1": "translate([0,0,10]) cube([120,80,20],center=true);",
+  "step2": "translate([0,-12.5,30]) cube([120,55,20],center=true);",
+  "step3": "translate([0,-26.5,50]) cube([120,27,20],center=true);"
+ },
+ "tints": {
+  "step1": "#87857d",
+  "step2": "#8f8d85",
+  "step3": "#97958d"
+ }
+}

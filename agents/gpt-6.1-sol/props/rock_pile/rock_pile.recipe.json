@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Scattered Rocks",
+  "units": "cm",
+  "seed": 15,
+  "program": "module rock(x,y,z,a,b,c,r){translate([x,y,z])rotate([0,0,r])scale([a,b,c])sphere(r=1,$fn=7);}",
+  "parts": {
+    "large_rocks": "rock(-18,10,12,22,25,18,12);rock(15,-16,10,23,20,15,45);",
+    "small_rocks": "rock(-26,-24,6,14,12,10,5);rock(26,23,7,14,16,12,32);rock(0,30,5,10,10,8,72);"
+  },
+  "tints": {
+    "large_rocks": "#6f6f6a",
+    "small_rocks": "#85857c"
+  }
+}

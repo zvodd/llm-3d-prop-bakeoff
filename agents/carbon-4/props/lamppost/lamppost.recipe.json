@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Street Lamppost",
+  "units": "cm",
+  "seed": 110,
+  "program": "module post_base() { union() { cylinder(h=6, r1=10, r2=9.2, $fn=8); translate([0,0,6]) cylinder(h=16, r1=8.5, r2=6.0, $fn=8); translate([0,0,22]) cylinder(h=4, r=6.8, $fn=12); translate([0,0,26]) cylinder(h=18, r1=6.0, r2=3.6, $fn=12); translate([0,0,44]) cylinder(h=3, r=4.4, $fn=12); } } module lantern_cage() { union() { cylinder(h=2.5, r1=3.5, r2=6.0, $fn=4); translate([0,0,17]) cylinder(h=5.5, r1=7.8, r2=1.8, $fn=4); translate([0,0,22.5]) sphere(r=1.8, $fn=10); for (a = [45, 135, 225, 315]) rotate([0, 0, a]) hull() { translate([4.0, 0, 2.5]) sphere(r=0.75, $fn=6); translate([5.2, 0, 17]) sphere(r=0.75, $fn=6); } } }",
+  "parts": {
+    "post": "union() { translate([-4, 0, 0]) { post_base(); translate([0, 0, 47]) cylinder(h=118, r1=3.2, r2=2.2, $fn=12); translate([0, 0, 108]) cylinder(h=3, r=3.4, $fn=12); translate([0, 0, 165]) cylinder(h=10, r1=2.6, r2=1.2, $fn=12); translate([0, 0, 176]) sphere(r=2.2, $fn=10); } }",
+    "arm_and_lantern": "union() { hull() { translate([-4, 0, 166]) sphere(r=1.6, $fn=8); translate([5, 0, 173]) sphere(r=1.4, $fn=8); } hull() { translate([5, 0, 173]) sphere(r=1.4, $fn=8); translate([5, 0, 165]) sphere(r=1.2, $fn=8); } hull() { translate([-4, 0, 152]) sphere(r=1.1, $fn=8); translate([2, 0, 168]) sphere(r=1.1, $fn=8); } translate([5, 0, 143]) lantern_cage(); }",
+    "glass": "translate([5, 0, 145.5]) cylinder(h=14.5, r1=3.7, r2=4.9, $fn=4);"
+  },
+  "tints": {
+    "post": "#33363b",
+    "arm_and_lantern": "#26292d",
+    "glass": "#ffdf9e"
+  }
+}

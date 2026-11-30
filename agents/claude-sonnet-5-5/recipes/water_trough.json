@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Water Trough",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "sides": "for(y=[-18,18]) translate([0,y,16]) cube([100,4,28],center=true); for(x=[-48,48]) translate([x,0,16]) cube([4,40,28],center=true);",
+  "floor": "translate([0,0,4]) cube([96,36,4],center=true);",
+  "water": "translate([0,0,22]) cube([92,32,1],center=true);",
+  "feet": "for(x=[-38,38]) translate([x,0,1]) cube([8,44,2],center=true);"
+ },
+ "tints": {
+  "sides": "#7a5a38",
+  "floor": "#6a4a2a",
+  "water": "#3f7fa0",
+  "feet": "#5c4426"
+ }
+}

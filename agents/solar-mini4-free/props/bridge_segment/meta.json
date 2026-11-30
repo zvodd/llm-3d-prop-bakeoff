@@ -1,0 +1,264 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Wooden Bridge Segment",
+  "ref": "wooden-bridge-segment-dad185e9",
+  "units": "cm",
+  "seed": 43,
+  "parts": [
+    "arch",
+    "arch_support_l",
+    "arch_support_r",
+    "deck",
+    "rail_f_l",
+    "rail_f_r",
+    "rail_r_l",
+    "rail_r_r",
+    "support_bl",
+    "support_br",
+    "support_tl",
+    "support_tr"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "d810c3072662c00a920d0c64036d7d6e954599bc19ede74fc40dad659e941499"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "ae22ddda316b3b135813b0b846cf7693bc3d20761d33e984a4a682afc660c57b"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -70,
+        -39.7809,
+        -39.7809
+      ],
+      "max": [
+        70,
+        39.7809,
+        39.7809
+      ]
+    },
+    "size": [
+      140,
+      79.5618,
+      79.5618
+    ],
+    "volume_mm3": 217001.3834,
+    "surface_area_mm2": 43357.6786,
+    "triangles": 1924,
+    "parts": [
+      {
+        "name": "arch",
+        "bbox": {
+          "min": [
+            -40,
+            -39.7809,
+            -39.7809
+          ],
+          "max": [
+            40,
+            39.7809,
+            39.7809
+          ]
+        },
+        "volume_mm3": 197417.3834,
+        "triangles": 1792
+      },
+      {
+        "name": "arch_support_l",
+        "bbox": {
+          "min": [
+            -66,
+            -8,
+            7
+          ],
+          "max": [
+            -54,
+            8,
+            13
+          ]
+        },
+        "volume_mm3": 1152,
+        "triangles": 12
+      },
+      {
+        "name": "arch_support_r",
+        "bbox": {
+          "min": [
+            54,
+            -8,
+            7
+          ],
+          "max": [
+            66,
+            8,
+            13
+          ]
+        },
+        "volume_mm3": 1152,
+        "triangles": 12
+      },
+      {
+        "name": "deck",
+        "bbox": {
+          "min": [
+            -70,
+            -5,
+            -4
+          ],
+          "max": [
+            70,
+            5,
+            4
+          ]
+        },
+        "volume_mm3": 11200,
+        "triangles": 12
+      },
+      {
+        "name": "rail_f_l",
+        "bbox": {
+          "min": [
+            -57.5,
+            -4,
+            -1
+          ],
+          "max": [
+            -52.5,
+            4,
+            1
+          ]
+        },
+        "volume_mm3": 80,
+        "triangles": 12
+      },
+      {
+        "name": "rail_f_r",
+        "bbox": {
+          "min": [
+            52.5,
+            -4,
+            -1
+          ],
+          "max": [
+            57.5,
+            4,
+            1
+          ]
+        },
+        "volume_mm3": 80,
+        "triangles": 12
+      },
+      {
+        "name": "rail_r_l",
+        "bbox": {
+          "min": [
+            -57.5,
+            -4,
+            -21
+          ],
+          "max": [
+            -52.5,
+            4,
+            -19
+          ]
+        },
+        "volume_mm3": 80,
+        "triangles": 12
+      },
+      {
+        "name": "rail_r_r",
+        "bbox": {
+          "min": [
+            52.5,
+            -4,
+            -21
+          ],
+          "max": [
+            57.5,
+            4,
+            -19
+          ]
+        },
+        "volume_mm3": 80,
+        "triangles": 12
+      },
+      {
+        "name": "support_bl",
+        "bbox": {
+          "min": [
+            -62,
+            -30,
+            -23
+          ],
+          "max": [
+            -58,
+            30,
+            -17
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "support_br",
+        "bbox": {
+          "min": [
+            58,
+            -30,
+            -23
+          ],
+          "max": [
+            62,
+            30,
+            -17
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "support_tl",
+        "bbox": {
+          "min": [
+            -62,
+            -30,
+            -3
+          ],
+          "max": [
+            -58,
+            30,
+            3
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "support_tr",
+        "bbox": {
+          "min": [
+            58,
+            -30,
+            -3
+          ],
+          "max": [
+            62,
+            30,
+            3
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      }
+    ],
+    "checksum": "789ca2d482b6a5fb6e13711b208f4a2bf428b3ddb81a819d6e88de8ef57f7ec6"
+  },
+  "seconds": 4.75
+}

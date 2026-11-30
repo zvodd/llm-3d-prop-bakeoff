@@ -1,0 +1,120 @@
+{
+  "prop_id": "fence_section",
+  "title": "Wooden Fence Section",
+  "ref": "wooden-fence-section-444c8db4",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "caps",
+    "pegs",
+    "posts",
+    "rails"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "fence_section.glb",
+      "sha256": "e828f17a5964d234dbf42f833f71aeec27636c2545c57d0ab41fd3a1a495ff36"
+    },
+    "stl": {
+      "file": "fence_section.stl",
+      "sha256": "d64301e0133525712f1b81cf93c3c3350663882ead9be0ea88a0ee7d88a6c158"
+    },
+    "preview": {
+      "file": "fence_section-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -5,
+        0
+      ],
+      "max": [
+        60,
+        5,
+        60
+      ]
+    },
+    "size": [
+      120,
+      10,
+      60
+    ],
+    "volume_mm3": 19268.2771,
+    "surface_area_mm2": 12461.6897,
+    "triangles": 252,
+    "parts": [
+      {
+        "name": "caps",
+        "bbox": {
+          "min": [
+            -59.9992,
+            -4.9992,
+            55
+          ],
+          "max": [
+            59.9992,
+            4.9992,
+            60
+          ]
+        },
+        "volume_mm3": 418.9327,
+        "triangles": 24
+      },
+      {
+        "name": "pegs",
+        "bbox": {
+          "min": [
+            -56.1,
+            -5,
+            12.4
+          ],
+          "max": [
+            56.1,
+            5,
+            47.6
+          ]
+        },
+        "volume_mm3": 205.3435,
+        "triangles": 168
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -60,
+            -5,
+            0
+          ],
+          "max": [
+            60,
+            5,
+            55
+          ]
+        },
+        "volume_mm3": 11000,
+        "triangles": 24
+      },
+      {
+        "name": "rails",
+        "bbox": {
+          "min": [
+            -52,
+            -2.2108,
+            9.9641
+          ],
+          "max": [
+            52,
+            2.4711,
+            50.03
+          ]
+        },
+        "volume_mm3": 7644.0009,
+        "triangles": 36
+      }
+    ],
+    "checksum": "0410ef3ffded04d44d66a41181b9c553f5202ebf6555c2bb37deb39822a54eac"
+  },
+  "seconds": 2.77
+}

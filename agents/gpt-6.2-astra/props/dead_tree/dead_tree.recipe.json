@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Dead Bare Tree",
+  "units": "cm",
+  "seed": 16,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule bole(){limb([0,0,5],[2,1,35],5,4);cone(0,0,0,8,5,7,8);limb([2,1,35],[-3,0,68],4,3);limb([-3,0,68],[3,3,92],3,1.8);limb([3,3,92],[1,5,109],1.8,.7);}\nmodule branches(){for(v=[[-3,0,68,-12,-2,76,-14,-5,91],[2,1,35,12,3,54,14,9,73],[3,3,92,8,10,96,9,14,105],[-1,0,54,1,-11,62,4,-14,75]]) {limb([v[0],v[1],v[2]],[v[3],v[4],v[5]],2.6,1.5);limb([v[3],v[4],v[5]],[v[6],v[7],v[8]],1.5,.55);}}\n",
+  "parts": {
+    "bole": "bole();",
+    "branches": "branches();"
+  },
+  "tints": {
+    "bole": "#6b5a48",
+    "branches": "#786552"
+  }
+}

@@ -1,0 +1,11 @@
+{"kind":"scad","title":"Scattered Rocks","units":"cm","seed":11,
+ "program":"module stone(sx,sy,sz,x,y,z,rz){ rotate([0,0,rz]) translate([x,y,z]) scale([sx,sy,sz]) sphere(r=1,$fn=6); }",
+ "parts":{
+   "rock_a":"stone(30,20,14,-24,-12,11,30);",
+   "rock_b":"stone(24,17,12,20,8,9,110);",
+   "rock_c":"stone(19,14,10,6,-16,7,200);",
+   "rock_d":"stone(14,10,9,-12,14,6,250);",
+   "rock_e":"stone(12,8,8,26,-2,5,320);",
+   "rock_f":"stone(9,7,6,-2,2,21,140);"
+ },
+ "tints":{"rock_a":"#6f6f6a","rock_b":"#77776f","rock_c":"#66665f","rock_d":"#7a7a72","rock_e":"#6b6b64","rock_f":"#73736b"}}

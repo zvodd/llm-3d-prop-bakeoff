@@ -1,0 +1,156 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Wooden Bridge Segment",
+  "ref": "wooden-bridge-segment-92a4e454",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "beams",
+    "cross_ties",
+    "deck",
+    "footings",
+    "rail_posts",
+    "rails"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "c479d80a1c02c3d43bebe9faa2fb3270add410739a198c3be675238abd9de3ff"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "7020e1942f18b3b30885bed9252d16d662c2d6e87a5c4f44a587c3345d012c1d"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -80.5,
+        -30,
+        0
+      ],
+      "max": [
+        80.5,
+        30,
+        39
+      ]
+    },
+    "size": [
+      161,
+      60,
+      39
+    ],
+    "volume_mm3": 44708.7717,
+    "surface_area_mm2": 45375.4276,
+    "triangles": 794,
+    "parts": [
+      {
+        "name": "beams",
+        "bbox": {
+          "min": [
+            -80.5,
+            -23,
+            0.93
+          ],
+          "max": [
+            80.5,
+            23,
+            16.5
+          ]
+        },
+        "volume_mm3": 7283.4999,
+        "triangles": 198
+      },
+      {
+        "name": "cross_ties",
+        "bbox": {
+          "min": [
+            -42,
+            -23,
+            8.28
+          ],
+          "max": [
+            42,
+            23,
+            15.5
+          ]
+        },
+        "volume_mm3": 2208,
+        "triangles": 36
+      },
+      {
+        "name": "deck",
+        "bbox": {
+          "min": [
+            -79.9555,
+            -26.5,
+            6.0993
+          ],
+          "max": [
+            79.9555,
+            26.5,
+            19.5511
+          ]
+        },
+        "volume_mm3": 20160.0027,
+        "triangles": 192
+      },
+      {
+        "name": "footings",
+        "bbox": {
+          "min": [
+            -80,
+            -30,
+            0
+          ],
+          "max": [
+            80,
+            30,
+            5
+          ]
+        },
+        "volume_mm3": 4800,
+        "triangles": 24
+      },
+      {
+        "name": "rail_posts",
+        "bbox": {
+          "min": [
+            -78,
+            -30,
+            2.86
+          ],
+          "max": [
+            78,
+            30,
+            39
+          ]
+        },
+        "volume_mm3": 4160.0002,
+        "triangles": 120
+      },
+      {
+        "name": "rails",
+        "bbox": {
+          "min": [
+            -77.7,
+            -29.5,
+            16.66
+          ],
+          "max": [
+            77.7,
+            29.5,
+            39
+          ]
+        },
+        "volume_mm3": 6097.2689,
+        "triangles": 224
+      }
+    ],
+    "checksum": "3c058476d3ade770e17d99fb0023962a84afd1e3c5229315062d626e9abb6494"
+  },
+  "seconds": 4.13
+}

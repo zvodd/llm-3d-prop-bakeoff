@@ -1,0 +1,102 @@
+{
+  "prop_id": "table",
+  "title": "Wooden Table",
+  "ref": "wooden-table-6fe379d3",
+  "units": "cm",
+  "seed": 24,
+  "parts": [
+    "apron",
+    "legs",
+    "top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "table.glb",
+      "sha256": "1ebd57f32c04df81bf1fed1e60f3718ecaf1d0aa3e9ba9b3784dedc82099d3be"
+    },
+    "stl": {
+      "file": "table.stl",
+      "sha256": "f53be238531856c4320b866c673d26d0b9ab781aa148498b07e31a31fa6f413b"
+    },
+    "preview": {
+      "file": "table-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -35,
+        0
+      ],
+      "max": [
+        60,
+        35,
+        70
+      ]
+    },
+    "size": [
+      120,
+      70,
+      70
+    ],
+    "volume_mm3": 68644,
+    "surface_area_mm2": 35852,
+    "triangles": 108,
+    "parts": [
+      {
+        "name": "apron",
+        "bbox": {
+          "min": [
+            -54,
+            -29,
+            54
+          ],
+          "max": [
+            54,
+            29,
+            65
+          ]
+        },
+        "volume_mm3": 13904,
+        "triangles": 48
+      },
+      {
+        "name": "legs",
+        "bbox": {
+          "min": [
+            -55.5,
+            -30.5,
+            0
+          ],
+          "max": [
+            55.5,
+            30.5,
+            65
+          ]
+        },
+        "volume_mm3": 12740,
+        "triangles": 48
+      },
+      {
+        "name": "top",
+        "bbox": {
+          "min": [
+            -60,
+            -35,
+            65
+          ],
+          "max": [
+            60,
+            35,
+            70
+          ]
+        },
+        "volume_mm3": 42000,
+        "triangles": 12
+      }
+    ],
+    "checksum": "9aead688d656c3888ca071148ce7dff5d53147dd24a10fd6a8350ce1ff52c333"
+  },
+  "seconds": 2.69
+}

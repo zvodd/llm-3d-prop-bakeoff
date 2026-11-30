@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 123,
+  "program": "module stall_posts() { union() { for (sx = [-1, 1]) { translate([sx * 66, -31, 60]) cube([7, 7, 120], center=true); translate([sx * 66, 31, 52]) cube([7, 7, 104], center=true); } translate([0, -31, 117]) cube([138, 6, 6], center=true); translate([0, 31, 101]) cube([138, 6, 6], center=true); for (sx = [-1, 1]) { hull() { translate([sx * 66, -31, 117]) cube([6, 6, 6], center=true); translate([sx * 66, 31, 101]) cube([6, 6, 6], center=true); } } } }\nmodule stall_counter() { union() { translate([0, 0, 44]) cube([136, 66, 4.5], center=true); translate([0, -30, 22]) cube([130, 3.2, 42], center=true); for (sx = [-1, 1]) translate([sx * 64, 0, 22]) cube([3.2, 60, 42], center=true); translate([0, 2, 18]) cube([128, 56, 3], center=true); } }\nmodule awning_stripe(x, w) { union() { translate([x, 0, 112]) rotate([-15, 0, 0]) cube([w, 82, 2.8], center=true); translate([x, -40, 116.5]) cube([w, 2.4, 11], center=true); translate([x, 40, 96.5]) cube([w, 2.4, 11], center=true); } }",
+  "parts": {
+    "posts": "stall_posts();",
+    "counter": "stall_counter();",
+    "awning_red": "for (i = [-3, -1, 1, 3]) awning_stripe(i * 20, 20.1);",
+    "awning_cream": "for (i = [-2, 0, 2]) awning_stripe(i * 20, 20.1);"
+  },
+  "tints": {
+    "posts": "#5c4426",
+    "counter": "#8f6f47",
+    "awning_red": "#c34f4f",
+    "awning_cream": "#efe4cc"
+  }
+}

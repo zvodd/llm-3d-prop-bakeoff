@@ -1,0 +1,138 @@
+{
+  "prop_id": "hanging_lantern",
+  "title": "Hanging Lantern",
+  "ref": "hanging-lantern-8228d214",
+  "units": "cm",
+  "seed": 21,
+  "parts": [
+    "crown",
+    "glass",
+    "links",
+    "plates",
+    "posts"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "hanging_lantern.glb",
+      "sha256": "042bc7490a43acb19d0d4483a9a66fe2ac5259abd0caf02ae0c5c0bbc37f76b9"
+    },
+    "stl": {
+      "file": "hanging_lantern.stl",
+      "sha256": "d4115ed8220e097c538d1b89792a575823a8e982014e24b1da047d2c7a01569b"
+    },
+    "preview": {
+      "file": "hanging_lantern-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -14.5,
+        -14.5,
+        2
+      ],
+      "max": [
+        14.5,
+        14.5,
+        37.2364
+      ]
+    },
+    "size": [
+      29,
+      29,
+      35.2364
+    ],
+    "volume_mm3": 12303.1966,
+    "surface_area_mm2": 8030.4275,
+    "triangles": 524,
+    "parts": [
+      {
+        "name": "crown",
+        "bbox": {
+          "min": [
+            -7.5,
+            -7.5,
+            31.2
+          ],
+          "max": [
+            7.5,
+            7.5,
+            37.2364
+          ]
+        },
+        "volume_mm3": 404.6966,
+        "triangles": 428
+      },
+      {
+        "name": "glass",
+        "bbox": {
+          "min": [
+            -8.75,
+            -8.75,
+            5
+          ],
+          "max": [
+            8.75,
+            8.75,
+            27
+          ]
+        },
+        "volume_mm3": 6737.5,
+        "triangles": 12
+      },
+      {
+        "name": "links",
+        "bbox": {
+          "min": [
+            -1,
+            -1,
+            30
+          ],
+          "max": [
+            1,
+            1,
+            35
+          ]
+        },
+        "volume_mm3": 20,
+        "triangles": 12
+      },
+      {
+        "name": "plates",
+        "bbox": {
+          "min": [
+            -14.5,
+            -14.5,
+            2.5
+          ],
+          "max": [
+            14.5,
+            14.5,
+            30
+          ]
+        },
+        "volume_mm3": 4205,
+        "triangles": 24
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -12.1,
+            -12.1,
+            2
+          ],
+          "max": [
+            12.1,
+            12.1,
+            28
+          ]
+        },
+        "volume_mm3": 936,
+        "triangles": 48
+      }
+    ],
+    "checksum": "fa2b7858b9c412265ddf2ebd1302a5966d380739d1290edebf6897131f992a2e"
+  },
+  "seconds": 16.08
+}

@@ -1,0 +1,120 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-e3a511fd",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "bucket",
+    "opening",
+    "wall",
+    "wood"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "3e3f195b878099d8ed1fe7b90b3e4467975c4216a61345da630fbe01afd17b71"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "f6ac423963740859d20fc85c8999ee95b6e9e980af92a674f74451678624e831"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -42,
+        -41,
+        8
+      ],
+      "max": [
+        42,
+        41,
+        87
+      ]
+    },
+    "size": [
+      84,
+      82,
+      79
+    ],
+    "volume_mm3": 17559.5294,
+    "surface_area_mm2": 17523.7548,
+    "triangles": 936,
+    "parts": [
+      {
+        "name": "bucket",
+        "bbox": {
+          "min": [
+            -5,
+            -5,
+            62
+          ],
+          "max": [
+            5,
+            5,
+            82
+          ]
+        },
+        "volume_mm3": 614.1569,
+        "triangles": 68
+      },
+      {
+        "name": "opening",
+        "bbox": {
+          "min": [
+            -30.5,
+            -30.5,
+            8
+          ],
+          "max": [
+            30.5,
+            30.5,
+            9
+          ]
+        },
+        "volume_mm3": 2914.1278,
+        "triangles": 188
+      },
+      {
+        "name": "wall",
+        "bbox": {
+          "min": [
+            -41,
+            -41,
+            40
+          ],
+          "max": [
+            41,
+            41,
+            43
+          ]
+        },
+        "volume_mm3": 7894.2246,
+        "triangles": 384
+      },
+      {
+        "name": "wood",
+        "bbox": {
+          "min": [
+            -42,
+            -5,
+            40
+          ],
+          "max": [
+            42,
+            5,
+            87
+          ]
+        },
+        "volume_mm3": 6137.0201,
+        "triangles": 296
+      }
+    ],
+    "checksum": "25b91101292e91f5494169e2fa8d75662e656d3637be55afd5e68f12c4079653"
+  },
+  "seconds": 3.53
+}

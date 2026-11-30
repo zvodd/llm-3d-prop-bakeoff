@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Ruin Arch",
+  "units": "cm",
+  "seed": 36,
+  "program": "module block(x,z,w,h){translate([x,0,z])cube([w,30,h],center=true);} module wedge(a){rotate([0,-a,0])translate([0,0,0])rotate([90,0,0])linear_extrude(height=28,center=true)polygon([[17*cos(0),17*sin(0)],[30*cos(0),30*sin(0)],[30*cos(19),30*sin(19)],[17*cos(19),17*sin(19)]]);}",
+  "parts": {
+    "left_pier": "for(i=[0:3])translate([i%2,0,0])block(-22,6+i*12,16,11.5);",
+    "right_pier": "for(i=[0:3])block(22,6+i*12,16-(i%2),11.5);",
+    "arch_stones": "for(a=[0:20:160])translate([0,0,50])rotate([0,-a,0])rotate([90,0,0])linear_extrude(height=28,center=true)polygon([[17,0],[30,0],[30*cos(19),30*sin(19)],[17*cos(19),17*sin(19)]]);",
+    "broken_rubble": "translate([26,-7,4])rotate([0,0,18])cube([8,12,8],center=true);translate([-7,6,3])rotate([0,0,32])cube([10,9,6],center=true);"
+  },
+  "tints": {
+    "left_pier": "#8d8a80",
+    "right_pier": "#817e75",
+    "arch_stones": "#a09b8f",
+    "broken_rubble": "#77756c"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Stone Ruin Arch",
+ "units": "cm",
+ "seed": 7,
+ "program": "module block(x,z,w,h,rz){ translate([x,0,z]) rotate([0,0,rz]) cube([w,26,h],center=true); }",
+ "parts": {
+  "pillars": "translate([-22,0,4]) cube([18,30,8],center=true); translate([22,0,4]) cube([18,30,8],center=true); for(i=[0:4]) block(-22+(i%2)*0.8,8+6+i*12.5,14-(i%3),12,(i%2)*3); for(i=[0:2]) block(22-(i%2)*0.8,8+6+i*12.5,14-(i%2),12,-(i%2)*4); translate([22,0,46]) rotate([0,8,0]) cube([12,24,8],center=true);",
+  "arch": "difference(){ translate([-4,0,66]) intersection(){ rotate([90,0,0]) cylinder(h=26,r=30,$fn=14,center=true); translate([-30,-15,0]) cube([44,30,18]);} translate([0,0,66]) rotate([90,0,0]) cylinder(h=30,r=17,$fn=14,center=true); translate([14,0,80]) rotate([0,-30,0]) cube([14,32,30],center=true);} translate([-22,0,72]) cube([18,28,14],center=true);",
+  "rubble": "translate([30,8,0]) scale([1,0.8,0.6]) sphere(r=6,$fn=5); translate([36,-6,0]) rotate([0,0,30]) cube([8,7,5]); translate([26,-12,0]) scale([1,1,0.6]) sphere(r=4,$fn=5);"
+ },
+ "tints": {
+  "pillars": "#8d8a80",
+  "arch": "#7f7c73",
+  "rubble": "#76736b"
+ }
+}

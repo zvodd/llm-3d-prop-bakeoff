@@ -1,0 +1,174 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-4b37522e",
+  "units": "cm",
+  "seed": 31,
+  "parts": [
+    "coping",
+    "crossbeam",
+    "dark_water",
+    "rope",
+    "spindle",
+    "stone_courses",
+    "timber_posts"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "cd9ec3581a9ddfed8f0076c79b7b73836fc3b96da94c21ddccf8f7f892e127c5"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "329470000f272455b4362544717a97df590e69d55eb9507250272fce13b545ad"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -45,
+        -45,
+        0
+      ],
+      "max": [
+        45,
+        45,
+        90
+      ]
+    },
+    "size": [
+      90,
+      90,
+      90
+    ],
+    "volume_mm3": 159932.9188,
+    "surface_area_mm2": 64219.7147,
+    "triangles": 3896,
+    "parts": [
+      {
+        "name": "coping",
+        "bbox": {
+          "min": [
+            -45,
+            -45,
+            40
+          ],
+          "max": [
+            45,
+            45,
+            45
+          ]
+        },
+        "volume_mm3": 17930.3492,
+        "triangles": 432
+      },
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -43,
+            -5,
+            82
+          ],
+          "max": [
+            43,
+            5,
+            90
+          ]
+        },
+        "volume_mm3": 6880,
+        "triangles": 12
+      },
+      {
+        "name": "dark_water",
+        "bbox": {
+          "min": [
+            -30,
+            -30,
+            4
+          ],
+          "max": [
+            30,
+            30,
+            5
+          ]
+        },
+        "volume_mm3": 2819.3658,
+        "triangles": 188
+      },
+      {
+        "name": "rope",
+        "bbox": {
+          "min": [
+            -0.7,
+            -0.7,
+            24
+          ],
+          "max": [
+            0.7,
+            0.7,
+            68
+          ]
+        },
+        "volume_mm3": 60.9809,
+        "triangles": 28
+      },
+      {
+        "name": "spindle",
+        "bbox": {
+          "min": [
+            -40,
+            -3,
+            65
+          ],
+          "max": [
+            40,
+            3,
+            71
+          ]
+        },
+        "volume_mm3": 2159.9998,
+        "triangles": 44
+      },
+      {
+        "name": "stone_courses",
+        "bbox": {
+          "min": [
+            -45,
+            -45,
+            0
+          ],
+          "max": [
+            45,
+            45,
+            40
+          ]
+        },
+        "volume_mm3": 124482.2231,
+        "triangles": 3168
+      },
+      {
+        "name": "timber_posts",
+        "bbox": {
+          "min": [
+            -40.5,
+            -4,
+            37
+          ],
+          "max": [
+            40.5,
+            4,
+            87
+          ]
+        },
+        "volume_mm3": 5600,
+        "triangles": 24
+      }
+    ],
+    "checksum": "4d3538f834359bcd7812cc57f997147d2a29770b8d7ac816e52d088d39570bad"
+  },
+  "seconds": 5.01
+}

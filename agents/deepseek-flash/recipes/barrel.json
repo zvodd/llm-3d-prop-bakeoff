@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Barrel",
+  "units": "cm",
+  "seed": 21,
+  "program": "H=80; RE=18; RM=23; N=16; TH=2.0; K=9; function rad(z)=RM-(RM-RE)*pow((z-H/2)/(H/2),2); module stave(i){ a=360*i/N; hull() for(k=[0:K-1]) translate([rad((k+0.5)*H/K)*cos(a),rad((k+0.5)*H/K)*sin(a),(k+0.5)*H/K]) rotate([0,0,a]) cube([TH,2*rad((k+0.5)*H/K)*sin(180/N)*1.08,H/K],center=true); } module hoop(z,t){ rr=rad(z)+TH/2; translate([0,0,z]) difference(){ cylinder(h=t,r=rr+2.6,center=true,$fn=40); cylinder(h=t+4,r=rr-0.4,center=true,$fn=40); } }",
+  "parts": {
+    "staves": "for(i=[0:N-1]) stave(i);",
+    "hoops": "hoop(14,7); hoop(66,7);",
+    "lids": "translate([0,0,1.5]) cylinder(h=3,r=RE+0.4,center=true,$fn=40); translate([0,0,H-1.5]) cylinder(h=3,r=RE+0.4,center=true,$fn=40);"
+  },
+  "tints": {
+    "staves": "#7d5a34",
+    "hoops": "#4a4a4a",
+    "lids": "#6b4c2c"
+  }
+}

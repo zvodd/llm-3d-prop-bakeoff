@@ -1,0 +1,23 @@
+{
+ "kind": "scad",
+ "title": "Iron Cauldron",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "pot": "difference(){ translate([0,0,27]) sphere(r=22,$fn=20); translate([0,0,27]) sphere(r=20,$fn=20); translate([0,0,91]) cube([100,100,100],center=true); }",
+  "rim": "translate([0,0,39.5]) difference(){ cylinder(h=3.5,r=20.5,$fn=20); translate([0,0,-1]) cylinder(h=6,r=16.5,$fn=20); }",
+  "legs": "hull(){ translate([0,13,12]) sphere(r=3.2,$fn=8); translate([0,17,1]) cylinder(h=2,r=2,center=true,$fn=8); } hull(){ translate([-11.26,-6.5,12]) sphere(r=3.2,$fn=8); translate([-14.72,-8.5,1]) cylinder(h=2,r=2,center=true,$fn=8); } hull(){ translate([11.26,-6.5,12]) sphere(r=3.2,$fn=8); translate([14.72,-8.5,1]) cylinder(h=2,r=2,center=true,$fn=8); }",
+  "lugs": "translate([-21.5,0,41.5]) rotate([90,0,0]) cylinder(h=3,r=2.2,center=true,$fn=8); translate([21.5,0,41.5]) rotate([90,0,0]) cylinder(h=3,r=2.2,center=true,$fn=8);",
+  "handle": "hull(){translate([21.5,0,41.5]) sphere(r=1.1,$fn=6); translate([20.77,5.35,43.03]) sphere(r=1.1,$fn=6);} hull(){translate([20.77,5.35,43.03]) sphere(r=1.1,$fn=6); translate([18.62,10.33,44.46]) sphere(r=1.1,$fn=6);} hull(){translate([18.62,10.33,44.46]) sphere(r=1.1,$fn=6); translate([15.2,14.61,45.69]) sphere(r=1.1,$fn=6);} hull(){translate([15.2,14.61,45.69]) sphere(r=1.1,$fn=6); translate([10.75,17.9,46.63]) sphere(r=1.1,$fn=6);} hull(){translate([10.75,17.9,46.63]) sphere(r=1.1,$fn=6); translate([5.56,19.96,47.22]) sphere(r=1.1,$fn=6);} hull(){translate([5.56,19.96,47.22]) sphere(r=1.1,$fn=6); translate([0,20.67,47.43]) sphere(r=1.1,$fn=6);} hull(){translate([0,20.67,47.43]) sphere(r=1.1,$fn=6); translate([-5.56,19.96,47.22]) sphere(r=1.1,$fn=6);} hull(){translate([-5.56,19.96,47.22]) sphere(r=1.1,$fn=6); translate([-10.75,17.9,46.63]) sphere(r=1.1,$fn=6);} hull(){translate([-10.75,17.9,46.63]) sphere(r=1.1,$fn=6); translate([-15.2,14.61,45.69]) sphere(r=1.1,$fn=6);} hull(){translate([-15.2,14.61,45.69]) sphere(r=1.1,$fn=6); translate([-18.62,10.33,44.46]) sphere(r=1.1,$fn=6);} hull(){translate([-18.62,10.33,44.46]) sphere(r=1.1,$fn=6); translate([-20.77,5.35,43.03]) sphere(r=1.1,$fn=6);} hull(){translate([-20.77,5.35,43.03]) sphere(r=1.1,$fn=6); translate([-21.5,0,41.5]) sphere(r=1.1,$fn=6);}",
+  "brew": "translate([0,0,34.5]) cylinder(h=1,r1=18.6,r2=18.6,$fn=20); translate([5,3,35.4]) scale([1,1,0.5]) sphere(r=2.2,$fn=8); translate([-7,-4,35.4]) scale([1,1,0.5]) sphere(r=1.6,$fn=8); translate([-2,8,35.4]) scale([1,1,0.5]) sphere(r=1.2,$fn=8); translate([8,-8,35.4]) scale([1,1,0.5]) sphere(r=1.4,$fn=8);"
+ },
+ "tints": {
+  "pot": "#3a3a3a",
+  "rim": "#2c2c2c",
+  "legs": "#2c2c2c",
+  "lugs": "#2c2c2c",
+  "handle": "#4a4a4a",
+  "brew": "#5d9a3c"
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "prop_id": "chest",
+  "title": "Treasure Chest",
+  "ref": "treasure-chest-895fe892",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "body",
+    "lid",
+    "metal"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "chest.glb",
+      "sha256": "f63304706d9eb9054557a574d635a40e286eb56d01f2cec9a9e431a4c0d93ff7"
+    },
+    "stl": {
+      "file": "chest.stl",
+      "sha256": "c6dd14dd2c092eee470c95bb4a1e9110cefe4c32561fbe28878562637cb84922"
+    },
+    "preview": {
+      "file": "chest-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -26.2,
+        -0.5
+      ],
+      "max": [
+        40,
+        25,
+        44.88
+      ]
+    },
+    "size": [
+      80,
+      51.2,
+      45.38
+    ],
+    "volume_mm3": 146730.7756,
+    "surface_area_mm2": 28184.5962,
+    "triangles": 436,
+    "parts": [
+      {
+        "name": "body",
+        "bbox": {
+          "min": [
+            -38,
+            -23,
+            0
+          ],
+          "max": [
+            38,
+            23,
+            30
+          ]
+        },
+        "volume_mm3": 104880,
+        "triangles": 12
+      },
+      {
+        "name": "lid",
+        "bbox": {
+          "min": [
+            -38,
+            -23,
+            30
+          ],
+          "max": [
+            38,
+            23,
+            44.26
+          ]
+        },
+        "volume_mm3": 38708.685,
+        "triangles": 48
+      },
+      {
+        "name": "metal",
+        "bbox": {
+          "min": [
+            -40,
+            -26.2,
+            -0.5
+          ],
+          "max": [
+            40,
+            25,
+            44.88
+          ]
+        },
+        "volume_mm3": 3142.0906,
+        "triangles": 376
+      }
+    ],
+    "checksum": "01cbc68d6aaf1d80a6dc588009f3c65204b69ce721bd8a305813f3b95abd750c"
+  },
+  "seconds": 2.71
+}

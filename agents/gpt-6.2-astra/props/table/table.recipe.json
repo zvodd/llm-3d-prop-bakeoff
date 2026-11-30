@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Table",
+  "units": "cm",
+  "seed": 24,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule top(){box(0,0,65,120,70,5);}\nmodule apron(){for(y=[-27,27]) box(0,y,54,108,4,11);for(x=[-52,52]) box(x,0,54,4,54,11);}\nmodule legs(){for(x=[-52,52]) for(y=[-27,27]) box(x,y,0,7,7,65);}\n",
+  "parts": {
+    "top": "top();",
+    "apron": "apron();",
+    "legs": "legs();"
+  },
+  "tints": {
+    "top": "#7f5f3a",
+    "apron": "#694b30",
+    "legs": "#7f5f3a"
+  }
+}

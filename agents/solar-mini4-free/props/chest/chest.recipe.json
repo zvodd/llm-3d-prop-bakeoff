@@ -1,0 +1,27 @@
+{
+  "kind": "scad",
+  "title": "Treasure Chest",
+  "units": "cm",
+  "seed": 33,
+  "program": "module band(w,h,t){ cube([w,h,t], center=true); } module lidBand(r){ cylinder(h=6, r=r, center=true); } module latch(){ cube([4,6,4], center=true); }",
+  "parts": {
+    "body": "translate([0,0,0]) cube([80,50,50], center=true);",
+    "lid": "translate([0,0,30]) cube([76,46,10], center=true);",
+    "lid_band": "translate([0,0,15]) band(70,50,6);",
+    "corner_band_tl": "translate([-32,-20,0]) band(8,60,8);",
+    "corner_band_tr": "translate([32,-20,0]) band(8,60,8);",
+    "corner_band_bl": "translate([-32,20,0]) band(8,60,8);",
+    "corner_band_br": "translate([32,20,0]) band(8,60,8);",
+    "latch": "translate([-10,0,36]) latch();"
+  },
+  "tints": {
+    "body": "#6b4a2a",
+    "lid": "#6b4a2a",
+    "lid_band": "#b08d3f",
+    "corner_band_tl": "#b08d3f",
+    "corner_band_tr": "#b08d3f",
+    "corner_band_bl": "#b08d3f",
+    "corner_band_br": "#b08d3f",
+    "latch": "#b08d3f"
+  }
+}

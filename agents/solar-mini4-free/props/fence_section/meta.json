@@ -1,0 +1,156 @@
+{
+  "prop_id": "fence_section",
+  "title": "Wooden Fence Section",
+  "ref": "wooden-fence-section-a8cefb67",
+  "units": "cm",
+  "seed": 9,
+  "parts": [
+    "post_left",
+    "post_right",
+    "rail_bottom",
+    "rail_mid",
+    "rail_mid_bottom",
+    "rail_top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "fence_section.glb",
+      "sha256": "5ebee11ffe7717dac63464dbeec62b872b145f216a5d78a55135ef4283fa7f04"
+    },
+    "stl": {
+      "file": "fence_section.stl",
+      "sha256": "ca39ae5ea9e690303c0ffabbec4f054d349c980040326af47ec73db44185ba97"
+    },
+    "preview": {
+      "file": "fence_section-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -21.5,
+        -30
+      ],
+      "max": [
+        60,
+        21.5,
+        30
+      ]
+    },
+    "size": [
+      120,
+      43,
+      60
+    ],
+    "volume_mm3": 6960,
+    "surface_area_mm2": 7628,
+    "triangles": 72,
+    "parts": [
+      {
+        "name": "post_left",
+        "bbox": {
+          "min": [
+            -23,
+            -3,
+            -30
+          ],
+          "max": [
+            -17,
+            3,
+            30
+          ]
+        },
+        "volume_mm3": 2160,
+        "triangles": 12
+      },
+      {
+        "name": "post_right",
+        "bbox": {
+          "min": [
+            17,
+            -3,
+            -30
+          ],
+          "max": [
+            23,
+            3,
+            30
+          ]
+        },
+        "volume_mm3": 2160,
+        "triangles": 12
+      },
+      {
+        "name": "rail_bottom",
+        "bbox": {
+          "min": [
+            -60,
+            -21.5,
+            -1
+          ],
+          "max": [
+            60,
+            -18.5,
+            1
+          ]
+        },
+        "volume_mm3": 720,
+        "triangles": 12
+      },
+      {
+        "name": "rail_mid",
+        "bbox": {
+          "min": [
+            -60,
+            -1.5,
+            -1
+          ],
+          "max": [
+            60,
+            1.5,
+            1
+          ]
+        },
+        "volume_mm3": 720,
+        "triangles": 12
+      },
+      {
+        "name": "rail_mid_bottom",
+        "bbox": {
+          "min": [
+            -60,
+            11,
+            -1
+          ],
+          "max": [
+            60,
+            13,
+            1
+          ]
+        },
+        "volume_mm3": 480,
+        "triangles": 12
+      },
+      {
+        "name": "rail_top",
+        "bbox": {
+          "min": [
+            -60,
+            18.5,
+            -1
+          ],
+          "max": [
+            60,
+            21.5,
+            1
+          ]
+        },
+        "volume_mm3": 720,
+        "triangles": 12
+      }
+    ],
+    "checksum": "916df6d8e42fe00752c397a26f33bdb67e6c0e692558c54fb899e8016ecba356"
+  },
+  "seconds": 3.13
+}

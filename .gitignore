@@ -1,0 +1,12 @@
+node_modules/
+*.log
+__pycache__/
+dist/
+url.txt
+TUNNEL.pid
+.secrets.env
+
+.env
+props-gallery-dist.zip
+
+github-export/

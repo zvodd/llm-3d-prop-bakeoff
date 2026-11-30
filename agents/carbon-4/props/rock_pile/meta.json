@@ -1,0 +1,102 @@
+{
+  "prop_id": "rock_pile",
+  "title": "Scattered Rocks",
+  "ref": "scattered-rocks-8732f302",
+  "units": "cm",
+  "seed": 104,
+  "parts": [
+    "large_rocks",
+    "medium_rocks",
+    "small_stones"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "rock_pile.glb",
+      "sha256": "cd66a7a98347633ed22747b92e80ba247ad03a15eaa0d7a8176c8948c28527cf"
+    },
+    "stl": {
+      "file": "rock_pile.stl",
+      "sha256": "68f3225d5828401b1580a177fbcc69c835e435f19c51a733ba1026d1896093ab"
+    },
+    "preview": {
+      "file": "rock_pile-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -37.3301,
+        -31.2627,
+        0
+      ],
+      "max": [
+        35.4237,
+        31.0046,
+        32.428
+      ]
+    },
+    "size": [
+      72.7538,
+      62.2673,
+      32.428
+    ],
+    "volume_mm3": 43070.595,
+    "surface_area_mm2": 12717.9916,
+    "triangles": 364,
+    "parts": [
+      {
+        "name": "large_rocks",
+        "bbox": {
+          "min": [
+            -30.6724,
+            -26.0078,
+            0
+          ],
+          "max": [
+            34.7708,
+            22.3951,
+            32.428
+          ]
+        },
+        "volume_mm3": 30634.708,
+        "triangles": 132
+      },
+      {
+        "name": "medium_rocks",
+        "bbox": {
+          "min": [
+            -29.2056,
+            -31.2627,
+            0
+          ],
+          "max": [
+            26.0498,
+            30.3733,
+            20.8573
+          ]
+        },
+        "volume_mm3": 9030.3734,
+        "triangles": 98
+      },
+      {
+        "name": "small_stones",
+        "bbox": {
+          "min": [
+            -37.3301,
+            -25.6973,
+            0
+          ],
+          "max": [
+            35.4237,
+            31.0046,
+            13.5461
+          ]
+        },
+        "volume_mm3": 3405.5137,
+        "triangles": 134
+      }
+    ],
+    "checksum": "914e47d9c77c36a62c8402092a02b343909efe9175ab0224c243fb863d9bb5ef"
+  },
+  "seconds": 3.21
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Large Boulder",
+  "units": "cm",
+  "seed": 13,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule mass(){hull(){scale([1,.79,1]) cone(-2,0,0,43,50,21,7);translate([5,-2,47]) rotate([0,0,18]) scale([1,.8,1]) cylinder(h=1,r=40,$fn=7);translate([-6,4,68]) cylinder(h=2,r=17,$fn=5);}}\nmodule seam(){translate([-6,4,69.6]) cylinder(h=.4,r=16.8,$fn=5);}\n",
+  "parts": {
+    "mass": "mass();",
+    "seam": "seam();"
+  },
+  "tints": {
+    "mass": "#7d7d78",
+    "seam": "#939189"
+  }
+}

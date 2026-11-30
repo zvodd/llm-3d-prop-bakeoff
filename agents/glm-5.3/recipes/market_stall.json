@@ -1,0 +1,4 @@
+{"kind":"scad","title":"Market Stall","units":"cm","seed":33,
+ "program":"module posts(){ for(x=[-65,65]) for(y=[-30,30]) translate([x,y,60]) cube([8,8,120],center=true); } module counter(){ translate([0,0,42]) cube([140,70,6],center=true); } module skirting(){ translate([0,0,39]) cube([136,66,3],center=true); } module aprons(){ for(y=[-30,30]) translate([0,y,49]) cube([122,4,8],center=true); } module roof(){ for(i=[-6:6]) translate([i*10.5,0,116+ (abs(i)%2)*1.5]) cube([10.7,74,3],center=true); } module ridge(){ translate([0,0,118]) cube([140,8,5],center=true); }",
+ "parts":{"posts":"posts();","counter":"counter();","skirting":"skirting();","aprons":"aprons();","roof":"roof();","ridge":"ridge();"},
+ "tints":{"posts":"#5c4426","counter":"#8f6f47","skirting":"#7d5f3c","aprons":"#7d5f3c","roof":"#c34f4f","ridge":"#8f6f47"}}

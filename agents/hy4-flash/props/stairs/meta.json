@@ -1,0 +1,84 @@
+{
+  "prop_id": "stairs",
+  "title": "Wide Stone Steps",
+  "ref": "wide-stone-steps-41c23c72",
+  "units": "cm",
+  "seed": 36,
+  "parts": [
+    "base",
+    "steps"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "stairs.glb",
+      "sha256": "422b63b6f1656e91a9e563617f98f4de170f4c24e1a4039417ece7651ecd4566"
+    },
+    "stl": {
+      "file": "stairs.stl",
+      "sha256": "c4182905e796ed1d5098b568995a2049819a8107f7ca823b1c873b2903a74f3c"
+    },
+    "preview": {
+      "file": "stairs-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -40,
+        -30
+      ],
+      "max": [
+        60,
+        40,
+        60
+      ]
+    },
+    "size": [
+      120,
+      80,
+      90
+    ],
+    "volume_mm3": 386400,
+    "surface_area_mm2": 63800,
+    "triangles": 56,
+    "parts": [
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -60,
+            -40,
+            -30
+          ],
+          "max": [
+            60,
+            40,
+            -10
+          ]
+        },
+        "volume_mm3": 192000,
+        "triangles": 12
+      },
+      {
+        "name": "steps",
+        "bbox": {
+          "min": [
+            -60,
+            -39.5,
+            0
+          ],
+          "max": [
+            60,
+            39.5,
+            60
+          ]
+        },
+        "volume_mm3": 194400,
+        "triangles": 44
+      }
+    ],
+    "checksum": "bb6c2e083ad46ad1c4c2929ccd21cc6840e643f94c56a1e3b8f1a8c722c9f80f"
+  },
+  "seconds": 3.02
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wooden Signpost",
+  "units": "cm",
+  "seed": 23,
+  "program": "module arrow(){linear_extrude(height=3)polygon([[-15,-5],[7,-5],[7,-8],[15,0],[7,8],[7,5],[-15,5]]);}",
+  "parts": {
+    "upright": "translate([0,0,50])cube([6,6,100],center=true);",
+    "upper_arrow": "translate([0,-3,84])rotate([90,0,0])arrow();",
+    "lower_arrow": "translate([0,-3,63])rotate([90,0,180])arrow();",
+    "nail_heads": "for(z=[63,84])translate([0,-6.2,z])rotate([90,0,0])cylinder(h=0.5,r=0.8,$fn=8);"
+  },
+  "tints": {
+    "upright": "#8b6b43",
+    "upper_arrow": "#a8865a",
+    "lower_arrow": "#98784e",
+    "nail_heads": "#45413b"
+  }
+}

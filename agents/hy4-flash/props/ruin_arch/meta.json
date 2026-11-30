@@ -1,0 +1,102 @@
+{
+  "prop_id": "ruin_arch",
+  "title": "Stone Ruin Arch",
+  "ref": "stone-ruin-arch-09680f77",
+  "units": "cm",
+  "seed": 35,
+  "parts": [
+    "lintel",
+    "pillars",
+    "rubble"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "ruin_arch.glb",
+      "sha256": "51a9f80cb0be328e52fe7b643962c248b7edd00f40f2ad1a82fa7effd6386f2d"
+    },
+    "stl": {
+      "file": "ruin_arch.stl",
+      "sha256": "02513855aa6f27d9dca4cee40bfe916d19193c01cc01f098ee14501c7149cf52"
+    },
+    "preview": {
+      "file": "ruin_arch-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -36,
+        -16.1283,
+        0
+      ],
+      "max": [
+        33,
+        16.1283,
+        77
+      ]
+    },
+    "size": [
+      69,
+      32.2567,
+      77
+    ],
+    "volume_mm3": 74273.2268,
+    "surface_area_mm2": 18627.4923,
+    "triangles": 156,
+    "parts": [
+      {
+        "name": "lintel",
+        "bbox": {
+          "min": [
+            -35.9011,
+            -16.1283,
+            55
+          ],
+          "max": [
+            27.9011,
+            16.1283,
+            77
+          ]
+        },
+        "volume_mm3": 28161.2268,
+        "triangles": 44
+      },
+      {
+        "name": "pillars",
+        "bbox": {
+          "min": [
+            -31,
+            -14,
+            4
+          ],
+          "max": [
+            31,
+            14,
+            58
+          ]
+        },
+        "volume_mm3": 44672,
+        "triangles": 88
+      },
+      {
+        "name": "rubble",
+        "bbox": {
+          "min": [
+            -36,
+            -14,
+            0
+          ],
+          "max": [
+            33,
+            15,
+            6
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 24
+      }
+    ],
+    "checksum": "39ef98677ea733934c6063dc78c49fbb41ab9829f9c0030f1b0cd791ca660690"
+  },
+  "seconds": 3.35
+}

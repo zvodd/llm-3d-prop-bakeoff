@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Treasure Chest",
+  "units": "cm",
+  "seed": 27,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule body(){box(0,0,0,79,49,30);}\nmodule lid(){intersection(){translate([0,0,30]) rotate([0,90,0]) scale([.8,1,1]) cylinder(h=80,r=25,center=true,$fn=32);box(0,0,30,81,51,21);}}\nmodule bands(){for(x=[-31,31]) {difference(){intersection(){translate([x,0,30]) rotate([0,90,0]) scale([.8,1,1]) cylinder(h=5,r=25.5,center=true,$fn=32);box(x,0,30,6,52,21);}translate([x,0,30]) rotate([0,90,0]) scale([.8,1,1]) cylinder(h=8,r=24.7,center=true,$fn=32);}for(y=[-24.6,24.6]) box(x,y,0,5,1,30);}}\nmodule hasp(){box(0,-24.8,24,8,2,10);for(x=[-22,22]) box(x,24.6,26,8,1,8);}\n",
+  "parts": {
+    "body": "body();",
+    "lid": "lid();",
+    "bands": "bands();",
+    "hasp": "hasp();"
+  },
+  "tints": {
+    "body": "#6b4a2a",
+    "lid": "#815b35",
+    "bands": "#b08d3f",
+    "hasp": "#b08d3f"
+  }
+}

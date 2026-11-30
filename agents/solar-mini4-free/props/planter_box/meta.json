@@ -1,0 +1,174 @@
+{
+  "prop_id": "planter_box",
+  "title": "Flower Planter Box",
+  "ref": "flower-planter-box-b7a71b45",
+  "units": "cm",
+  "seed": 83,
+  "parts": [
+    "box",
+    "flower1",
+    "flower2",
+    "flower3",
+    "flower4",
+    "flower5",
+    "soil"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "planter_box.glb",
+      "sha256": "49d723437dd28a3bf8fea3f602ca102cf8415bc470b7bafbbd32b7f8a545e64c"
+    },
+    "stl": {
+      "file": "planter_box.stl",
+      "sha256": "e62d849f7d91b8650672bea330e6099feb2dee8c683f0715089c4ba4abbfe21c"
+    },
+    "preview": {
+      "file": "planter_box-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -16.4266,
+        -10
+      ],
+      "max": [
+        40,
+        15,
+        10
+      ]
+    },
+    "size": [
+      80,
+      31.4266,
+      20
+    ],
+    "volume_mm3": 21594.5761,
+    "surface_area_mm2": 11264.094,
+    "triangles": 432,
+    "parts": [
+      {
+        "name": "box",
+        "bbox": {
+          "min": [
+            -40,
+            -15,
+            -2
+          ],
+          "max": [
+            40,
+            15,
+            2
+          ]
+        },
+        "volume_mm3": 9600,
+        "triangles": 12
+      },
+      {
+        "name": "flower1",
+        "bbox": {
+          "min": [
+            -21.6648,
+            3.1986,
+            -10
+          ],
+          "max": [
+            -18.1522,
+            6.8014,
+            10
+          ]
+        },
+        "volume_mm3": 34.6835,
+        "triangles": 92
+      },
+      {
+        "name": "flower2",
+        "bbox": {
+          "min": [
+            -1.6648,
+            3.1986,
+            -10
+          ],
+          "max": [
+            1.8478,
+            6.8014,
+            10
+          ]
+        },
+        "volume_mm3": 34.6835,
+        "triangles": 92
+      },
+      {
+        "name": "flower3",
+        "bbox": {
+          "min": [
+            18.3352,
+            3.1986,
+            -10
+          ],
+          "max": [
+            21.8478,
+            6.8014,
+            10
+          ]
+        },
+        "volume_mm3": 34.6835,
+        "triangles": 92
+      },
+      {
+        "name": "flower4",
+        "bbox": {
+          "min": [
+            -16.2135,
+            -16.4266,
+            -9
+          ],
+          "max": [
+            -13.5,
+            -13.5734,
+            9
+          ]
+        },
+        "volume_mm3": 17.2628,
+        "triangles": 66
+      },
+      {
+        "name": "flower5",
+        "bbox": {
+          "min": [
+            13.7865,
+            -16.4266,
+            -9
+          ],
+          "max": [
+            16.5,
+            -13.5734,
+            9
+          ]
+        },
+        "volume_mm3": 17.2628,
+        "triangles": 66
+      },
+      {
+        "name": "soil",
+        "bbox": {
+          "min": [
+            -38,
+            -13,
+            -5
+          ],
+          "max": [
+            38,
+            13,
+            1
+          ]
+        },
+        "volume_mm3": 11856,
+        "triangles": 12
+      }
+    ],
+    "checksum": "59f2c8f1b73c4d3429e4d229d3a458fbda69838298254f4c0368bd6fa8ca1a73"
+  },
+  "seconds": 8.95
+}

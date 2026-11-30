@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Treasure Chest",
+  "units": "cm",
+  "seed": 117,
+  "program": "module chest_base() { translate([0, 0, 16]) cube([76, 46, 32], center=true); }\nmodule chest_lid() { translate([0, 0, 32]) difference() { rotate([0, 90, 0]) scale([0.78, 1, 1]) cylinder(h=76, r=23, center=true, $fn=20); translate([0, 0, -25]) cube([84, 60, 50], center=true); } }\nmodule lid_band(x) { translate([x, 0, 32]) difference() { rotate([0, 90, 0]) scale([0.78, 1, 1]) cylinder(h=4.6, r=24.2, center=true, $fn=20); rotate([0, 90, 0]) scale([0.78, 1, 1]) cylinder(h=6, r=22.4, center=true, $fn=20); translate([0, 0, -25]) cube([10, 60, 50], center=true); } }\nmodule chest_bands() { union() { for (x = [-36.5, -18, 18, 36.5]) { lid_band(x); } for (sx = [-1, 1]) for (sy = [-1, 1]) { translate([sx * 37.5, sy * 22.5, 16]) cube([4, 4, 33], center=true); } for (z = [2, 31]) { translate([0, 23.2, z]) cube([78, 1.8, 3.2], center=true); translate([0, -23.2, z]) cube([78, 1.8, 3.2], center=true); translate([38.2, 0, z]) cube([1.8, 48, 3.2], center=true); translate([-38.2, 0, z]) cube([1.8, 48, 3.2], center=true); } } }\nmodule chest_latch() { union() { translate([0, -24.2, 31]) cube([10, 2.2, 12], center=true); translate([0, -25.4, 29]) cube([6, 2.0, 7], center=true); for (sx = [-1, 1]) translate([sx * 24, 24.2, 32]) rotate([0, 90, 0]) cylinder(h=7, r=2.0, center=true, $fn=10); } }",
+  "parts": {
+    "body": "chest_base();",
+    "lid": "chest_lid();",
+    "metal_bands": "chest_bands();",
+    "latch_and_hinges": "chest_latch();"
+  },
+  "tints": {
+    "body": "#6b4a2a",
+    "lid": "#755230",
+    "metal_bands": "#b08d3f",
+    "latch_and_hinges": "#c7a34d"
+  }
+}

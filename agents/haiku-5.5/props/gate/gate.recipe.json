@@ -1,0 +1,6 @@
+{"kind":"scad","title":"Wooden Gate","units":"cm","seed":19,
+ "program":"module slat(x){ translate([x,0,35]) cube([4,4,66],center=true); }",
+ "parts":{"frame":"translate([-48,0,35]) cube([4,4,70],center=true); translate([48,0,35]) cube([4,4,70],center=true); translate([0,0,68]) cube([100,4,4],center=true); translate([0,0,2]) cube([100,4,4],center=true);",
+          "slats":"for(x=[-36:12:36]) slat(x);",
+          "brace":"hull(){ translate([-44,0,6]) cube([4,4,4],center=true); translate([44,0,64]) cube([4,4,4],center=true); } translate([0,0,35]) rotate([0,-30,0]) cube([100,3,3],center=true);"},
+ "tints":{"frame":"#8f6f47","slats":"#8f6f47","brace":"#3f3f3f"}}

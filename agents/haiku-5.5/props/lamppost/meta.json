@@ -1,0 +1,120 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-3ba695d3",
+  "units": "cm",
+  "seed": 20,
+  "parts": [
+    "arm",
+    "base",
+    "lantern",
+    "shaft"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "a93a8bfb7dc3781ff2251631d89161363eda983ba9b930ef716f4d4883d1dc3a"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "9fc98d908c01594c4f4bf0358d3220c87a7b8cbb3cf2a13b55606635cbd4f927"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -9,
+        -9,
+        3
+      ],
+      "max": [
+        15,
+        9,
+        258
+      ]
+    },
+    "size": [
+      24,
+      18,
+      255
+    ],
+    "volume_mm3": 7473.8731,
+    "surface_area_mm2": 5749.019,
+    "triangles": 196,
+    "parts": [
+      {
+        "name": "arm",
+        "bbox": {
+          "min": [
+            0,
+            -3,
+            167
+          ],
+          "max": [
+            15,
+            3,
+            173
+          ]
+        },
+        "volume_mm3": 106.0001,
+        "triangles": 60
+      },
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -9,
+            -9,
+            3
+          ],
+          "max": [
+            9,
+            9,
+            9
+          ]
+        },
+        "volume_mm3": 1487.8732,
+        "triangles": 60
+      },
+      {
+        "name": "lantern",
+        "bbox": {
+          "min": [
+            1,
+            -7,
+            155
+          ],
+          "max": [
+            15,
+            7,
+            169
+          ]
+        },
+        "volume_mm3": 1344,
+        "triangles": 32
+      },
+      {
+        "name": "shaft",
+        "bbox": {
+          "min": [
+            -3,
+            -3,
+            90
+          ],
+          "max": [
+            3,
+            3,
+            258
+          ]
+        },
+        "volume_mm3": 4535.9998,
+        "triangles": 44
+      }
+    ],
+    "checksum": "ab565a246dcd9b4133410c70402759eece5105c408782043727f026a5c41b023"
+  },
+  "seconds": 4.27
+}

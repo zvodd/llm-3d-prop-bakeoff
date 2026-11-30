@@ -1,0 +1,17 @@
+{
+ "kind": "scad",
+ "title": "Street Lamppost",
+ "units": "cm",
+ "seed": 7,
+ "program": "module base(){ cylinder(h=4,r=10,$fn=8); translate([0,0,4]) cylinder(h=10,r1=7,r2=4,$fn=8); translate([0,0,14]) cylinder(h=3,r=5,$fn=16); }",
+ "parts": {
+  "post": "base(); translate([0,0,17]) cylinder(h=150,r1=2.4,r2=1.8,$fn=12); translate([0,0,167]) sphere(r=3,$fn=12);",
+  "arm": "translate([0,0,162]) rotate([0,90,0]) cylinder(h=8,r=1.2,$fn=8); translate([7,0,162]) cylinder(h=4,r=1,$fn=8); translate([7,0,158]) cube([8,8,1.5],center=true); translate([7,0,145]) cube([8,8,1.5],center=true); for(i=[-1,1]) for(j=[-1,1]) translate([7+3.5*i,3.5*j,151.5]) cube([1,1,13],center=true); translate([7,0,158.7]) cylinder(h=4,r1=6,r2=1,$fn=4); translate([0,0,150]) rotate([0,45,0]) cylinder(h=10,r=0.8,$fn=6);",
+  "glass": "translate([7,0,151.5]) cube([6.4,6.4,11.6],center=true);"
+ },
+ "tints": {
+  "post": "#33363b",
+  "arm": "#2a2c30",
+  "glass": "#ffdf9e"
+ }
+}

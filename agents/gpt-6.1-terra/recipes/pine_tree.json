@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Pine Tree",
+  "units": "cm",
+  "seed": 5,
+  "program": "",
+  "parts": {
+    "trunk": "cylinder(h=110,r1=5,r2=2,$fn=10);",
+    "foliage": "for(p=[[23,15,42],[46,13,40],[70,10,50]]) translate([0,0,p[0]]) cylinder(h=p[2],r1=p[1],r2=0,$fn=10);"
+  },
+  "tints": {
+    "trunk": "#5a4029",
+    "foliage": "#2f5d33"
+  }
+}

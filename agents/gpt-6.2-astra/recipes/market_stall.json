@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Market Stall",
+  "units": "cm",
+  "seed": 33,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule uprights(){for(x=[-61,61]) for(y=[-27,27]) box(x,y,0,5,5,y<0?106:110);for(y=[-27,27]) box(0,y,101,127,5,5);}\nmodule counter(){for(i=[-2:2]) box(0,i*12,54,134,11.9,4);for(x=[-61,61]) box(x,0,47,5,57,7);for(y=[-27,27]) box(0,y,47,127,5,7);}\nmodule skirt(){for(i=[-5:5]) box(i*11,-26,13,10.7,3,36);}\nmodule canvas(){for(i=[0:2:8]) translate([i*14-63,0,0]) {link([0,-32,104],[0,2,119],14,3);link([0,2,119],[0,32,107],14,3);box(0,-32,98,14,3,6);}}\nmodule linen(){for(i=[1:2:9]) translate([i*14-63,0,0]) {link([0,-32,104],[0,2,119],14,3);link([0,2,119],[0,32,107],14,3);box(0,-32,98,14,3,6);}}\n",
+  "parts": {
+    "uprights": "uprights();",
+    "counter": "counter();",
+    "skirt": "skirt();",
+    "canvas": "canvas();",
+    "linen": "linen();"
+  },
+  "tints": {
+    "uprights": "#5c4426",
+    "counter": "#8f6f47",
+    "skirt": "#a78154",
+    "canvas": "#c34f4f",
+    "linen": "#ead8ac"
+  }
+}

@@ -1,0 +1,12 @@
+{"kind":"scad","title":"Treasure Chest","units":"cm","seed":11,
+ "program":"module dome_lid(){ difference(){ rotate([0,90,0]) cylinder(h=80,r=14,$fn=24); translate([0,0,-2]) cube([90,60,4],center=true); } }",
+ "parts":{
+   "body":"translate([0,0,25]) cube([80,50,50],center=true);",
+   "lid":"translate([-40,0,50]) dome_lid();",
+   "band_left":"translate([-38,0,25]) cube([6,52,52],center=true);",
+   "band_right":"translate([38,0,25]) cube([6,52,52],center=true);",
+   "band_front":"translate([0,-26,25]) cube([82,4,52],center=true);",
+   "band_back":"translate([0,26,25]) cube([82,4,52],center=true);",
+   "latch":"translate([0,-27,42]) cube([10,4,14],center=true);"
+ },
+ "tints":{"body":"#6b4a2a","lid":"#7a5632","band_left":"#b08d3f","band_right":"#b08d3f","band_front":"#b08d3f","band_back":"#b08d3f","latch":"#b08d3f"}}

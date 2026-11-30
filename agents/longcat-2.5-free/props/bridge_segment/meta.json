@@ -1,0 +1,228 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Wooden Bridge Seg",
+  "ref": "wooden-bridge-seg-f9e30655",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "deck_center",
+    "deck_left",
+    "deck_right",
+    "posts",
+    "rail_left_low",
+    "rail_left_top",
+    "rail_right_low",
+    "rail_right_top",
+    "support_left",
+    "support_right"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "6cbd19b8db78ac51a4f23a63851fd2fa6b68ba9bd61227a467ad82735b53a717"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "041439508ba7e2a225e5709511dd9e66a497f8b9942193afd77af33f88f66877"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -80,
+        -30,
+        0
+      ],
+      "max": [
+        80,
+        30,
+        41.5
+      ]
+    },
+    "size": [
+      160,
+      60,
+      41.5
+    ],
+    "volume_mm3": 67968,
+    "surface_area_mm2": 48135.9996,
+    "triangles": 324,
+    "parts": [
+      {
+        "name": "deck_center",
+        "bbox": {
+          "min": [
+            -67,
+            -30,
+            24
+          ],
+          "max": [
+            67,
+            30,
+            28
+          ]
+        },
+        "volume_mm3": 28800,
+        "triangles": 180
+      },
+      {
+        "name": "deck_left",
+        "bbox": {
+          "min": [
+            -78.0086,
+            -30,
+            24.1887
+          ],
+          "max": [
+            -45.9914,
+            30,
+            35.8113
+          ]
+        },
+        "volume_mm3": 7680,
+        "triangles": 12
+      },
+      {
+        "name": "deck_right",
+        "bbox": {
+          "min": [
+            45.9914,
+            -30,
+            24.1887
+          ],
+          "max": [
+            78.0086,
+            30,
+            35.8113
+          ]
+        },
+        "volume_mm3": 7680,
+        "triangles": 12
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -72,
+            -28,
+            28
+          ],
+          "max": [
+            72,
+            28,
+            40
+          ]
+        },
+        "volume_mm3": 768,
+        "triangles": 48
+      },
+      {
+        "name": "rail_left_low",
+        "bbox": {
+          "min": [
+            -80,
+            -27.5,
+            30.5
+          ],
+          "max": [
+            80,
+            -24.5,
+            33.5
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "rail_left_top",
+        "bbox": {
+          "min": [
+            -80,
+            -27.5,
+            38.5
+          ],
+          "max": [
+            80,
+            -24.5,
+            41.5
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "rail_right_low",
+        "bbox": {
+          "min": [
+            -80,
+            24.5,
+            30.5
+          ],
+          "max": [
+            80,
+            27.5,
+            33.5
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "rail_right_top",
+        "bbox": {
+          "min": [
+            -80,
+            24.5,
+            38.5
+          ],
+          "max": [
+            80,
+            27.5,
+            41.5
+          ]
+        },
+        "volume_mm3": 1440,
+        "triangles": 12
+      },
+      {
+        "name": "support_left",
+        "bbox": {
+          "min": [
+            -73,
+            -30,
+            0
+          ],
+          "max": [
+            -67,
+            30,
+            24
+          ]
+        },
+        "volume_mm3": 8640,
+        "triangles": 12
+      },
+      {
+        "name": "support_right",
+        "bbox": {
+          "min": [
+            67,
+            -30,
+            0
+          ],
+          "max": [
+            73,
+            30,
+            24
+          ]
+        },
+        "volume_mm3": 8640,
+        "triangles": 12
+      }
+    ],
+    "checksum": "d50b9b0544d1064b0012fee05756b8fa689f6826af9585840da12dfc12b36ae8"
+  },
+  "seconds": 4.68
+}

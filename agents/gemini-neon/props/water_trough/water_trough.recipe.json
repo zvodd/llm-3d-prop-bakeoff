@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Water Trough",
+  "units": "cm",
+  "seed": 119,
+  "program": "module trough_walls() { union() { for (sy = [-1, 1]) { for (z = [8, 17, 26]) { translate([0, sy * 17.5, z]) cube([96, 3.6, 8.2], center=true); } } for (sx = [-1, 1]) { for (z = [8, 17, 26]) { translate([sx * 47.5, 0, z]) cube([3.6, 36, 8.2], center=true); } } translate([0, 0, 5]) cube([96, 36, 3.6], center=true); } }\nmodule trough_supports() { union() { for (sx = [-34, 0, 34]) { translate([sx, 0, 2.2]) cube([7, 42, 4.4], center=true); } for (sx = [-1, 1]) for (sy = [-1, 1]) { translate([sx * 48, sy * 18.5, 16]) cube([5, 5, 29], center=true); } } }\nmodule water_surface() { translate([0, 0, 14.5]) cube([90, 30.5, 15.5], center=true); }",
+  "parts": {
+    "walls": "trough_walls();",
+    "supports": "trough_supports();",
+    "water": "water_surface();"
+  },
+  "tints": {
+    "walls": "#7a5a38",
+    "supports": "#5e4429",
+    "water": "#3f7fa0"
+  }
+}

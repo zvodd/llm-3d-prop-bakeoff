@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 27,
+  "program": "",
+  "parts": {
+    "carcass": "for(x=[-38,38])translate([x,0,60])cube([4,30,120],center=true);translate([0,13.5,60])cube([72,3,120],center=true);translate([0,0,118])cube([80,30,4],center=true);",
+    "three_shelves": "for(z=[4,41,78])translate([0,0,z])cube([74,29,4],center=true);",
+    "red_books": "for(i=[0:4])translate([-29+i*11,-2,56+i%3*2])cube([6+i%2,20,26+i%3*4],center=true);",
+    "blue_books": "translate([28,-2,58])rotate([0,-9,0])cube([7,20,29],center=true);",
+    "page_edges": "for(i=[0:4])translate([-29+i*11,-12.1,56+i%3*2])cube([4,0.5,23+i%3*4],center=true);"
+  },
+  "tints": {
+    "carcass": "#6f4f2f",
+    "three_shelves": "#805d38",
+    "red_books": "#9c3b3b",
+    "blue_books": "#436575",
+    "page_edges": "#cfbc90"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Cauldron",
+ "units": "cm",
+ "seed": 1,
+ "program": "",
+ "parts": {
+  "pot": "difference(){ translate([0,0,24]) sphere(r=24,$fn=24); translate([0,0,28]) sphere(r=21,$fn=24); translate([0,0,60]) cube([80,80,40],center=true); translate([0,0,-10]) cube([80,80,20],center=true);}",
+  "rim": "translate([0,0,37]) difference(){ cylinder(r=23,h=3,$fn=28); translate([0,0,-1]) cylinder(r=19.5,h=5,$fn=28);}",
+  "legs": "for(a=[0,120,240]) rotate([0,0,a]) translate([14,0,0]) hull(){ translate([0,0,8]) cube([5,5,6],center=true); translate([3,0,0.5]) cube([4,4,1],center=true);}",
+  "handle": "translate([0,0,39]) rotate([90,0,0]) intersection(){ difference(){ cylinder(r=23,h=2,center=true,$fn=28); cylinder(r=21,h=4,center=true,$fn=28);} translate([0,11,0]) cube([50,22,6],center=true);}"
+ },
+ "tints": {
+  "pot": "#3a3a3a",
+  "rim": "#2e2e2e",
+  "legs": "#2e2e2e",
+  "handle": "#444444"
+ }
+}

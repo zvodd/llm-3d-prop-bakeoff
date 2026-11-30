@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Wooden Shipping Crate",
+  "units": "cm",
+  "seed": 101,
+  "program": "module slat_wall() { for (i = [0:4]) { translate([0, 0, 5 + i * 11]) cube([54, 2.2, 8.2], center=true); } }\nmodule corner_posts() { for (sx = [-1, 1]) for (sy = [-1, 1]) { translate([sx * 26.5, sy * 26.5, 28.5]) cube([7, 7, 57], center=true); } }\nmodule lid_rim_frame() { for (sy = [-1, 1]) translate([0, sy * 27.5, 58]) cube([60, 5, 4], center=true); for (sx = [-1, 1]) translate([sx * 27.5, 0, 58]) cube([5, 50, 4], center=true); }\nmodule bottom_frame() { for (sy = [-1, 1]) translate([0, sy * 27.5, 2.5]) cube([60, 5, 5], center=true); for (sx = [-1, 1]) translate([sx * 27.5, 0, 2.5]) cube([5, 50, 5], center=true); }\nmodule lid_planks() { for (i = [-2:2]) { translate([0, i * 10.2, 55.8]) cube([53, 9.2, 2.4], center=true); } }\nmodule floor_planks() { for (i = [-2:2]) { translate([0, i * 10.2, 2.2]) cube([53, 9.2, 2.4], center=true); } }",
+  "parts": {
+    "walls": "for (a = [0, 90, 180, 270]) rotate([0, 0, a]) translate([0, 27.5, 0]) slat_wall();",
+    "posts": "corner_posts();",
+    "trim": "bottom_frame(); lid_rim_frame();",
+    "lid": "lid_planks();",
+    "floor": "floor_planks();"
+  },
+  "tints": {
+    "walls": "#8a6a43",
+    "posts": "#5c4426",
+    "trim": "#543d22",
+    "lid": "#96744b",
+    "floor": "#6e5232"
+  }
+}

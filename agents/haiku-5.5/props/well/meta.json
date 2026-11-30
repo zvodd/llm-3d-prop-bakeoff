@@ -1,0 +1,120 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-7fc6ca29",
+  "units": "cm",
+  "seed": 30,
+  "parts": [
+    "crossbeam",
+    "opening",
+    "posts",
+    "ring"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "fb889af363657b6cfc360b55a576eb232b8d0b091de8487e72fd9564ee0039c8"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "b66475f171b3ef35af638446ebff04d564c9900f22c9bfaf09bab61018a0faac"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -42,
+        -40,
+        -20
+      ],
+      "max": [
+        42,
+        40,
+        60
+      ]
+    },
+    "size": [
+      84,
+      80,
+      80
+    ],
+    "volume_mm3": 97017.1363,
+    "surface_area_mm2": 30783.6737,
+    "triangles": 320,
+    "parts": [
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -42,
+            -3,
+            54
+          ],
+          "max": [
+            42,
+            3,
+            60
+          ]
+        },
+        "volume_mm3": 3024,
+        "triangles": 12
+      },
+      {
+        "name": "opening",
+        "bbox": {
+          "min": [
+            -28,
+            -28,
+            -19
+          ],
+          "max": [
+            28,
+            28,
+            -17
+          ]
+        },
+        "volume_mm3": 4869.9391,
+        "triangles": 92
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -41,
+            -3,
+            25
+          ],
+          "max": [
+            41,
+            3,
+            55
+          ]
+        },
+        "volume_mm3": 2160,
+        "triangles": 24
+      },
+      {
+        "name": "ring",
+        "bbox": {
+          "min": [
+            -40,
+            -40,
+            -20
+          ],
+          "max": [
+            40,
+            40,
+            20
+          ]
+        },
+        "volume_mm3": 86963.1972,
+        "triangles": 192
+      }
+    ],
+    "checksum": "d5bd48d889d9d221d94746748dd699393bd87db32046877e87379c51dae56702"
+  },
+  "seconds": 6.08
+}

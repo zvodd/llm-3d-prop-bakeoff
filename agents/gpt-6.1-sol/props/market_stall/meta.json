@@ -1,0 +1,156 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-192bdc1a",
+  "units": "cm",
+  "seed": 34,
+  "parts": [
+    "corner_posts",
+    "counter",
+    "cream_awning",
+    "front_boards",
+    "red_awning",
+    "valance"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "049be74142e9e404403bb8b5802c7532ee54c51c833ecd752b9193d73d5a8950"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "048b71c62417c66b0d10682368b87aaffb60bffba0dae591fc2be6341c460244"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -70,
+        -35,
+        0
+      ],
+      "max": [
+        70,
+        35,
+        120
+      ]
+    },
+    "size": [
+      140,
+      70,
+      120
+    ],
+    "volume_mm3": 174070,
+    "surface_area_mm2": 88101.4536,
+    "triangles": 484,
+    "parts": [
+      {
+        "name": "corner_posts",
+        "bbox": {
+          "min": [
+            -66.5,
+            -31.5,
+            0
+          ],
+          "max": [
+            66.5,
+            31.5,
+            114
+          ]
+        },
+        "volume_mm3": 11400,
+        "triangles": 48
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -70,
+            -35,
+            0
+          ],
+          "max": [
+            70,
+            35,
+            57
+          ]
+        },
+        "volume_mm3": 68796,
+        "triangles": 76
+      },
+      {
+        "name": "cream_awning",
+        "bbox": {
+          "min": [
+            -60,
+            -35,
+            104
+          ],
+          "max": [
+            70,
+            35,
+            120
+          ]
+        },
+        "volume_mm3": 39200,
+        "triangles": 56
+      },
+      {
+        "name": "front_boards",
+        "bbox": {
+          "min": [
+            -65.5,
+            -29.5,
+            12
+          ],
+          "max": [
+            65.5,
+            -26.5,
+            50
+          ]
+        },
+        "volume_mm3": 13794,
+        "triangles": 132
+      },
+      {
+        "name": "red_awning",
+        "bbox": {
+          "min": [
+            -70,
+            -35,
+            104
+          ],
+          "max": [
+            60,
+            35,
+            120
+          ]
+        },
+        "volume_mm3": 39200,
+        "triangles": 56
+      },
+      {
+        "name": "valance",
+        "bbox": {
+          "min": [
+            -70,
+            -35,
+            98
+          ],
+          "max": [
+            70,
+            -33,
+            104
+          ]
+        },
+        "volume_mm3": 1680,
+        "triangles": 116
+      }
+    ],
+    "checksum": "8cfb039a050dd4129808f5015236effc7b874c4639f7e2ed0f7b50d9bc06e297"
+  },
+  "seconds": 3.45
+}

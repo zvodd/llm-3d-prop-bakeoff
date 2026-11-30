@@ -1,0 +1,28 @@
+{
+  "kind": "scad",
+  "title": "Stone Ruin Arch",
+  "units": "cm",
+  "seed": 89,
+  "program": "module pillar(d,h){ cylinder(h=h, r=d/2, center=true); } module lintel(w,h,t){ cube([w,h,t], center=true); } module block(w,h,t){ cube([w,h,t], center=true); }",
+  "parts": {
+    "pillar_tl": "translate([-20,0,0]) pillar(8,30);",
+    "pillar_tr": "translate([20,0,0]) pillar(8,30);",
+    "pillar_bottom": "translate([-20,0,-20]) pillar(8,20);",
+    "pillar_br": "translate([20,0,-20]) pillar(8,20);",
+    "lintel": "translate([0,10,0]) lintel(60,8,8);",
+    "broken_block": "translate([24,0,0]) block(30,8,8);",
+    "broken_top": "translate([0,18,0]) block(50,4,4);",
+    "arch": "difference(){ translate([0,0,0]) cylinder(h=20, r=18, center=true); for(i=[-6:3:6]) translate([i,0,0]) cylinder(h=24, r=2.5, center=true); }",
+    "wedge": "translate([0,0,0]) block(50,4,4);"
+  },
+  "tints": {
+    "pillar_tl": "#8d8a80",
+    "pillar_tr": "#8d8a80",
+    "pillar_bottom": "#8d8a80",
+    "pillar_br": "#8d8a80",
+    "lintel": "#8d8a80",
+    "broken_block": "#8d8a80",
+    "wedge": "#8d8a80",
+    "broken_top": "#8d8a80"
+  }
+}

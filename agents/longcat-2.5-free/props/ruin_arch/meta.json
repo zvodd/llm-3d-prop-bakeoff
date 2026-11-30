@@ -1,0 +1,138 @@
+{
+  "prop_id": "ruin_arch",
+  "title": "Stone Ruin Arch",
+  "ref": "stone-ruin-arch-5fcb81fc",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "base_left",
+    "base_right",
+    "lintel",
+    "pillar_left",
+    "pillar_right"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "ruin_arch.glb",
+      "sha256": "58e8e12602529c47f753f372576bcfef483c2a4702ff4cf87369f5204c409adf"
+    },
+    "stl": {
+      "file": "ruin_arch.stl",
+      "sha256": "66daadb815c33801a5647066f69a2f39837b6c88c910b0e4ec0ae84f24411f95"
+    },
+    "preview": {
+      "file": "ruin_arch-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -29.8362,
+        -15,
+        0
+      ],
+      "max": [
+        29.8362,
+        15,
+        80
+      ]
+    },
+    "size": [
+      59.6724,
+      30,
+      80
+    ],
+    "volume_mm3": 73351.9995,
+    "surface_area_mm2": 20519.9999,
+    "triangles": 60,
+    "parts": [
+      {
+        "name": "base_left",
+        "bbox": {
+          "min": [
+            -29,
+            -15,
+            0
+          ],
+          "max": [
+            -11,
+            15,
+            6
+          ]
+        },
+        "volume_mm3": 3240,
+        "triangles": 12
+      },
+      {
+        "name": "base_right",
+        "bbox": {
+          "min": [
+            11,
+            -15,
+            0
+          ],
+          "max": [
+            29,
+            15,
+            6
+          ]
+        },
+        "volume_mm3": 3240,
+        "triangles": 12
+      },
+      {
+        "name": "lintel",
+        "bbox": {
+          "min": [
+            -29.8362,
+            -14.9913,
+            68
+          ],
+          "max": [
+            29.8362,
+            14.9913,
+            80
+          ]
+        },
+        "volume_mm3": 18095.9995,
+        "triangles": 12
+      },
+      {
+        "name": "pillar_left",
+        "bbox": {
+          "min": [
+            -27,
+            -13,
+            0
+          ],
+          "max": [
+            -13,
+            13,
+            80
+          ]
+        },
+        "volume_mm3": 29120,
+        "triangles": 12
+      },
+      {
+        "name": "pillar_right",
+        "bbox": {
+          "min": [
+            13,
+            -13,
+            0
+          ],
+          "max": [
+            27,
+            13,
+            54
+          ]
+        },
+        "volume_mm3": 19656,
+        "triangles": 12
+      }
+    ],
+    "checksum": "fb6dbee329555e1db4181ff84b3f7d4eae2308ebb471596ed43b8a9334f28b98"
+  },
+  "seconds": 2.92
+}

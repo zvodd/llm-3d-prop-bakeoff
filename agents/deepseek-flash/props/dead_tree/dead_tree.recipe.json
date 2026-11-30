@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Dead Bare Tree",
+  "units": "cm",
+  "seed": 61,
+  "program": "module branch(z,az,tilt,len,r0,r1){ translate([0,0,z]) rotate([0,0,az]) rotate([0,tilt,0]) translate([0,0,len/2]) cylinder(h=len,r1=r0,r2=r1,center=true,$fn=10); }",
+  "parts": {
+    "trunk": "hull(){ translate([0,0,20]) cylinder(h=40,r1=8.5,r2=6.8,center=true,$fn=14); translate([2.0,0,52]) cylinder(h=36,r1=6.8,r2=5.0,center=true,$fn=14); }",
+    "upper": "hull(){ translate([4.0,0,68]) cylinder(h=12,r=5.0,center=true,$fn=14); translate([9,0,100]) cylinder(h=18,r1=3.8,r2=1.4,center=true,$fn=12); }",
+    "branches": "branch(40,45,58,27,3.6,1.6); branch(52,135,52,25,3.4,1.5); branch(60,225,58,24,3.2,1.4); branch(34,315,54,25,3.5,1.5); branch(74,90,50,19,2.4,1.0); branch(66,270,46,17,2.2,0.9);",
+    "twigs": "branch(62,45,30,13,1.8,0.6); branch(60,135,26,12,1.7,0.6); branch(64,225,30,11,1.7,0.6); branch(52,315,28,12,1.8,0.6); branch(80,90,22,9,1.4,0.5);"
+  },
+  "tints": {
+    "trunk": "#6b5a48",
+    "upper": "#665542",
+    "branches": "#63523f",
+    "twigs": "#5b4a39"
+  }
+}

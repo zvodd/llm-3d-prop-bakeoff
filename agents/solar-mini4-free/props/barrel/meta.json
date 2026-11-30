@@ -1,0 +1,156 @@
+{
+  "prop_id": "barrel",
+  "title": "Wooden Barrel",
+  "ref": "wooden-barrel-488a522b",
+  "units": "cm",
+  "seed": 7,
+  "parts": [
+    "body",
+    "bottom",
+    "hoop_bottom",
+    "hoop_top",
+    "neck",
+    "top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "barrel.glb",
+      "sha256": "18488710072825b50aa95d1c674ca482b7a2f74e448fe395b183fd9d0d15a280"
+    },
+    "stl": {
+      "file": "barrel.stl",
+      "sha256": "020b9a3dabf0baa6e3183706c7bd3d5842751c0e5b24f92176bd1720c1140b9d"
+    },
+    "preview": {
+      "file": "barrel-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -25,
+        -9.9452,
+        -42
+      ],
+      "max": [
+        25,
+        9.9452,
+        42
+      ]
+    },
+    "size": [
+      50,
+      19.8904,
+      84
+    ],
+    "volume_mm3": 8459.2105,
+    "surface_area_mm2": 5777.6751,
+    "triangles": 424,
+    "parts": [
+      {
+        "name": "body",
+        "bbox": {
+          "min": [
+            -19.2,
+            -4,
+            -2
+          ],
+          "max": [
+            19.2,
+            4,
+            2
+          ]
+        },
+        "volume_mm3": 1228.8,
+        "triangles": 156
+      },
+      {
+        "name": "bottom",
+        "bbox": {
+          "min": [
+            -25,
+            -4,
+            -42
+          ],
+          "max": [
+            25,
+            4,
+            -38
+          ]
+        },
+        "volume_mm3": 1600,
+        "triangles": 12
+      },
+      {
+        "name": "hoop_bottom",
+        "bbox": {
+          "min": [
+            -10,
+            -9.9452,
+            -40
+          ],
+          "max": [
+            10,
+            9.9452,
+            -34
+          ]
+        },
+        "volume_mm3": 1871.2052,
+        "triangles": 116
+      },
+      {
+        "name": "hoop_top",
+        "bbox": {
+          "min": [
+            -10,
+            -9.9452,
+            34
+          ],
+          "max": [
+            10,
+            9.9452,
+            40
+          ]
+        },
+        "volume_mm3": 1871.2052,
+        "triangles": 116
+      },
+      {
+        "name": "neck",
+        "bbox": {
+          "min": [
+            -3,
+            -3,
+            -38
+          ],
+          "max": [
+            3,
+            3,
+            -30
+          ]
+        },
+        "volume_mm3": 288,
+        "triangles": 12
+      },
+      {
+        "name": "top",
+        "bbox": {
+          "min": [
+            -25,
+            -4,
+            38
+          ],
+          "max": [
+            25,
+            4,
+            42
+          ]
+        },
+        "volume_mm3": 1600,
+        "triangles": 12
+      }
+    ],
+    "checksum": "736a3a2221168538fbd6477ec540d13ad36d96a2a58743a6b3576e4c4c562c49"
+  },
+  "seconds": 3.11
+}

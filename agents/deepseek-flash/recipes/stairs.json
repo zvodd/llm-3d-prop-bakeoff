@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Wide Stone Steps",
+  "units": "cm",
+  "seed": 261,
+  "program": "module step(depth,cy,z){ translate([0,cy,z+10]) cube([120,depth,20],center=true); } module nosing(depth,cy,z){ translate([0,cy+depth/2-0.9,z+0.9]) cube([119.6,2.4,1.8],center=true); } module kerb(cy,depth,z){ for(s=[-1,1]) translate([58.4*s,cy,z+10]) cube([3.2,depth,20],center=true); }",
+  "parts": {
+    "step_lower": "step(80,0,0); nosing(80,0,20);",
+    "step_mid": "step(53.4,-13.3,20); nosing(53.4,-13.3,40);",
+    "step_top": "step(26.6,-26.7,40); nosing(26.6,-26.7,60);",
+    "kerb": "kerb(0,80,0); kerb(-13.3,53.4,20); kerb(-26.7,26.6,40);"
+  },
+  "tints": {
+    "step_lower": "#87857d",
+    "step_mid": "#8f8d85",
+    "step_top": "#96948c",
+    "kerb": "#76746d"
+  }
+}

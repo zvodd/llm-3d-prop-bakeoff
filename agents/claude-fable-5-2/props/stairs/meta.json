@@ -1,0 +1,120 @@
+{
+  "prop_id": "stairs",
+  "title": "Wide Stone Steps",
+  "ref": "wide-stone-steps-81060788",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "cheeks",
+    "joints",
+    "steps",
+    "treads"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "stairs.glb",
+      "sha256": "963e100af6b61d0522cc80995fe3ea688eb40a15d3bbfc78d899a58de5f08956"
+    },
+    "stl": {
+      "file": "stairs.stl",
+      "sha256": "2b60ab33d3b684a17b465dfd5a614b562d6938eccbcf70bf18d5c218b7eefc90"
+    },
+    "preview": {
+      "file": "stairs-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -60,
+        -40.005,
+        0
+      ],
+      "max": [
+        60,
+        40.005,
+        60
+      ]
+    },
+    "size": [
+      120,
+      80.01,
+      60
+    ],
+    "volume_mm3": 354850.7242,
+    "surface_area_mm2": 103691.5717,
+    "triangles": 412,
+    "parts": [
+      {
+        "name": "cheeks",
+        "bbox": {
+          "min": [
+            -60,
+            -40,
+            0
+          ],
+          "max": [
+            60,
+            40.005,
+            60
+          ]
+        },
+        "volume_mm3": 12800,
+        "triangles": 88
+      },
+      {
+        "name": "joints",
+        "bbox": {
+          "min": [
+            -59,
+            -39.505,
+            0
+          ],
+          "max": [
+            59,
+            39.505,
+            59.6
+          ]
+        },
+        "volume_mm3": 3931.1597,
+        "triangles": 180
+      },
+      {
+        "name": "steps",
+        "bbox": {
+          "min": [
+            -58,
+            -39,
+            0
+          ],
+          "max": [
+            58,
+            40.005,
+            57
+          ]
+        },
+        "volume_mm3": 309604,
+        "triangles": 36
+      },
+      {
+        "name": "treads",
+        "bbox": {
+          "min": [
+            -60,
+            -40.005,
+            17
+          ],
+          "max": [
+            60,
+            40.005,
+            60
+          ]
+        },
+        "volume_mm3": 28515.5646,
+        "triangles": 108
+      }
+    ],
+    "checksum": "d512667e4d9f1fb35dfa1f398f0385a7a8a992281174c7fd161e857d10d85c8e"
+  },
+  "seconds": 3.25
+}

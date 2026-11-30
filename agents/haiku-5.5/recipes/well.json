@@ -1,0 +1,7 @@
+{"kind":"scad","title":"Stone Well","units":"cm","seed":30,
+ "program":"module wall_block(a){ rotate([0,0,a]) translate([36,0,20]) cube([12,10,40],center=true); }",
+ "parts":{"ring":"difference(){ cylinder(h=40,r=40,center=true,$fn=24); cylinder(h=42,r=30,center=true,$fn=24); }",
+          "opening":"translate([0,0,-19]) cylinder(h=2,r=28,$fn=24);",
+          "posts":"for(x=[-38,38]) translate([x,0,40]) cube([6,6,30],center=true);",
+          "crossbeam":"translate([0,0,57]) cube([84,6,6],center=true);"},
+ "tints":{"ring":"#8a8a84","opening":"#1a1a18","posts":"#6b4a2a","crossbeam":"#6b4a2a"}}

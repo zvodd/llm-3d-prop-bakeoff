@@ -1,0 +1,138 @@
+{
+  "prop_id": "chest",
+  "title": "Treasure Chest",
+  "ref": "treasure-chest-4f7f41cf",
+  "units": "cm",
+  "seed": 28,
+  "parts": [
+    "box_body",
+    "domed_lid",
+    "hinges",
+    "latch",
+    "metal_bands"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "chest.glb",
+      "sha256": "9121ae872cbcc50caa48e2baf13ef7709a0583402c192ab20f88b0c586531bba"
+    },
+    "stl": {
+      "file": "chest.stl",
+      "sha256": "a456488c4a4997d29ecbf87a32eea05dcdea53c5ddc02d0d4e4c919633b7dd9f"
+    },
+    "preview": {
+      "file": "chest-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -40,
+        -28.5,
+        0
+      ],
+      "max": [
+        40,
+        27.5,
+        51
+      ]
+    },
+    "size": [
+      80,
+      56,
+      51
+    ],
+    "volume_mm3": 195424.6125,
+    "surface_area_mm2": 31146.3488,
+    "triangles": 396,
+    "parts": [
+      {
+        "name": "box_body",
+        "bbox": {
+          "min": [
+            -40,
+            -25,
+            0
+          ],
+          "max": [
+            40,
+            25,
+            33
+          ]
+        },
+        "volume_mm3": 132000,
+        "triangles": 12
+      },
+      {
+        "name": "domed_lid",
+        "bbox": {
+          "min": [
+            -40,
+            -25,
+            33
+          ],
+          "max": [
+            40,
+            25,
+            50
+          ]
+        },
+        "volume_mm3": 61877.9266,
+        "triangles": 28
+      },
+      {
+        "name": "hinges",
+        "bbox": {
+          "min": [
+            -29,
+            23.5,
+            31
+          ],
+          "max": [
+            29,
+            27.5,
+            35
+          ]
+        },
+        "volume_mm3": 239.9999,
+        "triangles": 88
+      },
+      {
+        "name": "latch",
+        "bbox": {
+          "min": [
+            -4,
+            -28.5,
+            24
+          ],
+          "max": [
+            4,
+            -25,
+            38
+          ]
+        },
+        "volume_mm3": 264.5,
+        "triangles": 60
+      },
+      {
+        "name": "metal_bands",
+        "bbox": {
+          "min": [
+            -32.5,
+            -25.7,
+            0
+          ],
+          "max": [
+            32.5,
+            25.7,
+            51
+          ]
+        },
+        "volume_mm3": 1042.186,
+        "triangles": 208
+      }
+    ],
+    "checksum": "9b1048bfa863a4ada42edba60fa7e840ce7fc3d13e5f5668827c30d78582aa43"
+  },
+  "seconds": 3.07
+}

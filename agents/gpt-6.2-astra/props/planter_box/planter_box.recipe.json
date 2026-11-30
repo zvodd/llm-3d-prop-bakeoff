@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Flower Planter Box",
+  "units": "cm",
+  "seed": 32,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule boards(){box(0,0,0,78,28,3);for(z=[2,9,16]) {for(y=[-13.5,13.5]) box(0,y,z,80,3,6.8);for(x=[-38.5,38.5]) box(x,0,z,3,24,6.8);}}\nmodule soil(){box(0,0,3,75,25,17);}\nmodule stems(){for(v=[[-28,3,32],[-10,-4,37],[10,3,34],[27,-3,36]]){cone(v[0],v[1],20,.65,.55,v[2]-20);limb([v[0],v[1],26],[v[0]+3,v[1],29],.8,1.2);}}\nmodule petals(){for(v=[[-28,3,32],[-10,-4,37],[10,3,34],[27,-3,36]]) translate([v[0],v[1],v[2]]) rotate([30,0,0]) for(a=[0:72:288]) rotate([0,0,a]) translate([2,0,0]) scale([1.3,1,.6]) sphere(r=2,$fn=8);}\nmodule pollen(){for(v=[[-28,3,32],[-10,-4,37],[10,3,34],[27,-3,36]]) translate([v[0],v[1]-.5,v[2]+1]) sphere(r=1.4,$fn=8);}\n",
+  "parts": {
+    "boards": "boards();",
+    "soil": "soil();",
+    "stems": "stems();",
+    "petals": "petals();",
+    "pollen": "pollen();"
+  },
+  "tints": {
+    "boards": "#7a5a38",
+    "soil": "#4a3a2a",
+    "stems": "#4b7044",
+    "petals": "#c94f7c",
+    "pollen": "#e3b851"
+  }
+}

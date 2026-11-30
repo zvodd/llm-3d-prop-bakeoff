@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Park Bench",
+  "units": "cm",
+  "seed": 23,
+  "program": "module box(x,y,z,w,d,h){translate([x,y,z+h/2]) cube([w,d,h],center=true);}\nmodule cone(x,y,z,a,b,h,n=12){translate([x,y,z]) cylinder(h=h,r1=a,r2=b,$fn=n);}\nmodule limb(a,b,r,s){hull(){translate(a) sphere(r=r,$fn=8);translate(b) sphere(r=s,$fn=8);}}\nmodule link(a,b,w,d){hull(){translate(a) cube([w,d,0.4],center=true);translate(b) cube([w,d,0.4],center=true);}}\nmodule seat(){for(i=[0:3]) box(0,-15+i*8,25,100,7.3,3);}\nmodule back(){for(z=[35,44]) box(0,18,z,100,3,6);}\nmodule frames(){for(x=[-38,38]) {box(x,0,22,4,39,3);box(x,-15,0,4,4,23);box(x,16,0,4,4,50);box(x,0,8,3,32,3);}}\n",
+  "parts": {
+    "seat": "seat();",
+    "back": "back();",
+    "frames": "frames();"
+  },
+  "tints": {
+    "seat": "#8a6a43",
+    "back": "#99784e",
+    "frames": "#3f3f3f"
+  }
+}

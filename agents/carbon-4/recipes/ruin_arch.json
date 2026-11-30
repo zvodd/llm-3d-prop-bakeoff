@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Stone Ruin Arch",
+  "units": "cm",
+  "seed": 125,
+  "program": "module stone_block(x, y, z, w, d, h, rz) { translate([x, y, z]) rotate([0, 0, rz]) cube([w, d, h], center=true); } module arch_voussoir(a, r_mid, w, d, h) { translate([0, 0, 50]) rotate([0, a, 0]) translate([0, 0, r_mid]) cube([w, d, h], center=true); } module fallen_rubble(x, y, sx, sy, sz, rz) { translate([x, y, 0]) difference() { translate([0, 0, sz*0.48]) rotate([12, -15, rz]) cube([sx, sy, sz], center=true); translate([0, 0, -10]) cube([30, 30, 20], center=true); } }",
+  "parts": {
+    "plinths_and_rubble": "union() { stone_block(-19, 0, 4, 18, 24, 8, 0); stone_block(19, 0, 4, 18, 24, 8, -2); fallen_rubble(17, 8, 11, 9, 8, 25); fallen_rubble(24, -6, 9, 10, 7, -30); fallen_rubble(10, -8, 8, 7, 6, 15); }",
+    "pillars": "union() { stone_block(-19, 0, 14, 14, 18, 11.5, 1); stone_block(-19, 0.5, 26, 13.5, 17.5, 11.5, -1.5); stone_block(-19, -0.5, 38, 13.8, 18, 11.5, 1); stone_block(-19, 0, 48, 16, 20, 7.5, 0); stone_block(19, 0, 14, 14, 18, 11.5, -1); stone_block(19, -0.5, 26, 13.5, 17.5, 11.5, 2); difference() { stone_block(19, 0.5, 37, 13.5, 17.5, 10, -1); translate([23, 4, 42]) rotate([20, 32, 10]) cube([16, 20, 10], center=true); } }",
+    "broken_arch": "union() { arch_voussoir(-78, 19, 8.8, 17.5, 11.5); arch_voussoir(-56, 19, 8.8, 17.5, 11.2); arch_voussoir(-34, 19, 8.8, 17.5, 11.2); arch_voussoir(-12, 19, 8.8, 17.5, 11.5); arch_voussoir(8, 19.5, 9.2, 18.5, 12.5); difference() { arch_voussoir(26, 19, 8.5, 17.5, 11); translate([15, 2, 70]) rotate([15, 42, -12]) cube([14, 24, 16], center=true); } }"
+  },
+  "tints": {
+    "plinths_and_rubble": "#78756c",
+    "pillars": "#8d8a80",
+    "broken_arch": "#9a978c"
+  }
+}

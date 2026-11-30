@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Fence Section",
+  "units": "cm",
+  "seed": 108,
+  "program": "module fence_post() { union() { translate([0, 0, 28]) cube([8, 8, 56], center=true); hull() { translate([0, 0, 56]) cube([8.6, 8.6, 1], center=true); translate([0, 0, 60]) cube([2, 2, 0.6], center=true); } } } module rail(z) { translate([0, 0, z]) cube([118, 3.2, 7.5], center=true); }",
+  "parts": {
+    "posts": "union() { translate([-52, 0, 0]) fence_post(); translate([52, 0, 0]) fence_post(); }",
+    "rails": "union() { translate([0, 2.2, 0]) { rail(14); rail(31); rail(48); } }",
+    "fasteners": "union() { for (x = [-52, 52]) for (z = [14, 31, 48]) for (dx = [-1.5, 1.5]) translate([x + dx, 4.1, z]) rotate([90, 0, 0]) cylinder(h=1.2, r=0.8, center=true, $fn=8); }"
+  },
+  "tints": {
+    "posts": "#856842",
+    "rails": "#9a7b52",
+    "fasteners": "#4a4540"
+  }
+}

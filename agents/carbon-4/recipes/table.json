@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Table",
+  "units": "cm",
+  "seed": 114,
+  "program": "module table_leg(x, y) { translate([x, y, 0]) union() { hull() { translate([0, 0, 1]) cube([6.2, 6.2, 2], center=true); translate([0, 0, 64]) cube([7.5, 7.5, 2], center=true); } } }",
+  "parts": {
+    "tabletop": "union() { for (i = [-2 : 2]) translate([0, i * 13.6, 67.2]) cube([108, 13.0, 5.6], center=true); for (sx = [-1, 1]) translate([sx * 57, 0, 67.2]) cube([6, 70, 5.8], center=true); }",
+    "legs": "union() { for (sx = [-1, 1]) for (sy = [-1, 1]) table_leg(sx * 49, sy * 26); }",
+    "apron_and_stretchers": "union() { for (sy = [-1, 1]) translate([0, sy * 26, 60.5]) cube([96, 3.8, 8], center=true); for (sx = [-1, 1]) { translate([sx * 49, 0, 60.5]) cube([3.8, 50, 8], center=true); translate([sx * 49, 0, 15]) cube([5, 50, 5], center=true); } translate([0, 0, 15]) cube([96, 5.5, 5], center=true); }"
+  },
+  "tints": {
+    "tabletop": "#7f5f3a",
+    "legs": "#694d2e",
+    "apron_and_stretchers": "#735533"
+  }
+}

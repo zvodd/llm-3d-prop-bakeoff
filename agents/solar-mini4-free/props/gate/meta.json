@@ -1,0 +1,138 @@
+{
+  "prop_id": "gate",
+  "title": "Wooden Gate",
+  "ref": "wooden-gate-6dc02cb1",
+  "units": "cm",
+  "seed": 19,
+  "parts": [
+    "diagonal_brace",
+    "frame",
+    "hinge",
+    "slat_bottom",
+    "slat_top"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "gate.glb",
+      "sha256": "6fdbdef3b7c637f31c3341c927f2fa6eeb17e71bae0e75cc8bd06232487b925c"
+    },
+    "stl": {
+      "file": "gate.stl",
+      "sha256": "46a458e6840bdd754da5a35d9dd07bceb4e90fb866e57d5bca137e8f4cbd8092"
+    },
+    "preview": {
+      "file": "gate-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -80,
+        -40,
+        -20
+      ],
+      "max": [
+        35,
+        40,
+        20
+      ]
+    },
+    "size": [
+      115,
+      80,
+      40
+    ],
+    "volume_mm3": 63410.9911,
+    "surface_area_mm2": 19636.775,
+    "triangles": 292,
+    "parts": [
+      {
+        "name": "diagonal_brace",
+        "bbox": {
+          "min": [
+            -59.9726,
+            -19.9726,
+            -20
+          ],
+          "max": [
+            -20.0274,
+            19.9726,
+            20
+          ]
+        },
+        "volume_mm3": 49898.8048,
+        "triangles": 116
+      },
+      {
+        "name": "frame",
+        "bbox": {
+          "min": [
+            -80,
+            -6,
+            -5
+          ],
+          "max": [
+            3,
+            3,
+            5
+          ]
+        },
+        "volume_mm3": 5070,
+        "triangles": 32
+      },
+      {
+        "name": "hinge",
+        "bbox": {
+          "min": [
+            -51.8019,
+            -1.9499,
+            -2.5
+          ],
+          "max": [
+            -48,
+            1.9499,
+            2.5
+          ]
+        },
+        "volume_mm3": 42.1863,
+        "triangles": 24
+      },
+      {
+        "name": "slat_bottom",
+        "bbox": {
+          "min": [
+            -35,
+            -40,
+            -1
+          ],
+          "max": [
+            35,
+            -10,
+            1
+          ]
+        },
+        "volume_mm3": 4200,
+        "triangles": 60
+      },
+      {
+        "name": "slat_top",
+        "bbox": {
+          "min": [
+            -35,
+            10,
+            -1
+          ],
+          "max": [
+            35,
+            40,
+            1
+          ]
+        },
+        "volume_mm3": 4200,
+        "triangles": 60
+      }
+    ],
+    "checksum": "e380321e923a8770ee64d3e74900caedeb63a90a82de6bb907280460164ec509"
+  },
+  "seconds": 2.9
+}

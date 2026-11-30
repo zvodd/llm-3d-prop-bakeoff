@@ -1,0 +1,120 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Wooden Bridge Seg",
+  "ref": "wooden-bridge-seg-09f002ec",
+  "units": "cm",
+  "seed": 31,
+  "parts": [
+    "arch",
+    "deck",
+    "rails",
+    "supports"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "0791aca25b26cad4be7971a09ec7c24d9628e9e054d871bbb39b9c02c02ff642"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "273599d3d1390a97f869d67de301f3d6bd543c04e17bf10ed5257ef710fcfa62"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -80,
+        -30,
+        -20
+      ],
+      "max": [
+        80,
+        30,
+        48
+      ]
+    },
+    "size": [
+      160,
+      60,
+      68
+    ],
+    "volume_mm3": 421332,
+    "surface_area_mm2": 65372,
+    "triangles": 412,
+    "parts": [
+      {
+        "name": "arch",
+        "bbox": {
+          "min": [
+            -80,
+            -30,
+            -20
+          ],
+          "max": [
+            80,
+            30,
+            20
+          ]
+        },
+        "volume_mm3": 384000,
+        "triangles": 12
+      },
+      {
+        "name": "deck",
+        "bbox": {
+          "min": [
+            -78,
+            -30,
+            34.5
+          ],
+          "max": [
+            78,
+            30,
+            37.5
+          ]
+        },
+        "volume_mm3": 28080,
+        "triangles": 212
+      },
+      {
+        "name": "rails",
+        "bbox": {
+          "min": [
+            -80,
+            -29.5,
+            36
+          ],
+          "max": [
+            80,
+            29.5,
+            48
+          ]
+        },
+        "volume_mm3": 3204,
+        "triangles": 152
+      },
+      {
+        "name": "supports",
+        "bbox": {
+          "min": [
+            -63,
+            -28,
+            19
+          ],
+          "max": [
+            63,
+            28,
+            25
+          ]
+        },
+        "volume_mm3": 6048,
+        "triangles": 36
+      }
+    ],
+    "checksum": "95a45fbbc9fd87a898ec76080466f16368c41bb4fe7138fae2301e11eba40740"
+  },
+  "seconds": 12.55
+}

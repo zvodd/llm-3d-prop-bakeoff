@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Wide Stone Steps",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "steps": "translate([0,0.5,8.5]) cube([116,79,17],center=true); translate([0,13.83,28.5]) cube([116,52.33,17],center=true); translate([0,27.17,48.5]) cube([116,25.67,17],center=true);",
+  "treads": "translate([-40.2,-26.67,18.5]) cube([39.6,26.67,3],center=true); translate([0,-26.67,18.5]) cube([39.6,26.67,3],center=true); translate([40.2,-26.67,18.5]) cube([39.6,26.67,3],center=true); translate([-40.2,0,38.5]) cube([39.6,26.67,3],center=true); translate([0,0,38.5]) cube([39.6,26.67,3],center=true); translate([40.2,0,38.5]) cube([39.6,26.67,3],center=true); translate([-40.2,26.67,58.5]) cube([39.6,26.67,3],center=true); translate([0,26.67,58.5]) cube([39.6,26.67,3],center=true); translate([40.2,26.67,58.5]) cube([39.6,26.67,3],center=true);",
+  "cheeks": "translate([-59,0,10]) cube([2,80,20],center=true); translate([59,0,10]) cube([2,80,20],center=true); translate([-59,13.33,30]) cube([2,53.33,20],center=true); translate([59,13.33,30]) cube([2,53.33,20],center=true); translate([-59,26.67,50]) cube([2,26.67,20],center=true); translate([59,26.67,50]) cube([2,26.67,20],center=true);",
+  "joints": "translate([0,-38.8,8.5]) cube([118,0.6,17],center=true); translate([0,-12.13,28.5]) cube([118,0.6,17],center=true); translate([0,14.53,48.5]) cube([118,0.6,17],center=true); translate([-20.1,-26.67,18.3]) cube([0.8,25.67,2.6],center=true); translate([20.1,-26.67,18.3]) cube([0.8,25.67,2.6],center=true); translate([-20.1,0,38.3]) cube([0.8,25.67,2.6],center=true); translate([20.1,0,38.3]) cube([0.8,25.67,2.6],center=true); translate([-20.1,26.67,58.3]) cube([0.8,25.67,2.6],center=true); translate([20.1,26.67,58.3]) cube([0.8,25.67,2.6],center=true);"
+ },
+ "tints": {
+  "steps": "#787670",
+  "treads": "#87857d",
+  "cheeks": "#6e6c66",
+  "joints": "#55534e"
+ }
+}

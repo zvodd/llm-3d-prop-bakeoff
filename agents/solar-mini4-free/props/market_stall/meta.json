@@ -1,0 +1,228 @@
+{
+  "prop_id": "market_stall",
+  "title": "Market Stall",
+  "ref": "market-stall-60b384a4",
+  "units": "cm",
+  "seed": 67,
+  "parts": [
+    "awning",
+    "counter",
+    "counter_top",
+    "post_BL",
+    "post_BR",
+    "post_FL",
+    "post_FR",
+    "strip_red",
+    "strip_red2",
+    "strip_white"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "market_stall.glb",
+      "sha256": "65805164c69ca174877ff499e699d3c677d16a2c0d60cd79d7df9c98d4f4a5d7"
+    },
+    "stl": {
+      "file": "market_stall.stl",
+      "sha256": "776699a4e3a43b5e8d53cd5249dc87756c14571d40f99cc21df76590a438521b"
+    },
+    "preview": {
+      "file": "market_stall-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -63,
+        -60,
+        -18
+      ],
+      "max": [
+        125,
+        90,
+        6
+      ]
+    },
+    "size": [
+      188,
+      150,
+      24
+    ],
+    "volume_mm3": 39080,
+    "surface_area_mm2": 26204,
+    "triangles": 152,
+    "parts": [
+      {
+        "name": "awning",
+        "bbox": {
+          "min": [
+            -14,
+            -27.5,
+            -1
+          ],
+          "max": [
+            14,
+            -2.5,
+            1
+          ]
+        },
+        "volume_mm3": 1400,
+        "triangles": 44
+      },
+      {
+        "name": "counter",
+        "bbox": {
+          "min": [
+            -60,
+            -5,
+            -18
+          ],
+          "max": [
+            60,
+            5,
+            -6
+          ]
+        },
+        "volume_mm3": 14400,
+        "triangles": 12
+      },
+      {
+        "name": "counter_top",
+        "bbox": {
+          "min": [
+            -60,
+            -5,
+            -3
+          ],
+          "max": [
+            60,
+            5,
+            -1
+          ]
+        },
+        "volume_mm3": 2400,
+        "triangles": 12
+      },
+      {
+        "name": "post_BL",
+        "bbox": {
+          "min": [
+            -63,
+            -30,
+            -15
+          ],
+          "max": [
+            -57,
+            90,
+            -9
+          ]
+        },
+        "volume_mm3": 4320,
+        "triangles": 12
+      },
+      {
+        "name": "post_BR",
+        "bbox": {
+          "min": [
+            57,
+            -30,
+            -15
+          ],
+          "max": [
+            63,
+            90,
+            -9
+          ]
+        },
+        "volume_mm3": 4320,
+        "triangles": 12
+      },
+      {
+        "name": "post_FL",
+        "bbox": {
+          "min": [
+            -63,
+            -60,
+            -15
+          ],
+          "max": [
+            -57,
+            60,
+            -9
+          ]
+        },
+        "volume_mm3": 4320,
+        "triangles": 12
+      },
+      {
+        "name": "post_FR",
+        "bbox": {
+          "min": [
+            57,
+            -60,
+            -15
+          ],
+          "max": [
+            63,
+            60,
+            -9
+          ]
+        },
+        "volume_mm3": 4320,
+        "triangles": 12
+      },
+      {
+        "name": "strip_red",
+        "bbox": {
+          "min": [
+            -25,
+            -6,
+            -6
+          ],
+          "max": [
+            25,
+            -4,
+            6
+          ]
+        },
+        "volume_mm3": 1200,
+        "triangles": 12
+      },
+      {
+        "name": "strip_red2",
+        "bbox": {
+          "min": [
+            75,
+            -6,
+            -6
+          ],
+          "max": [
+            125,
+            -4,
+            6
+          ]
+        },
+        "volume_mm3": 1200,
+        "triangles": 12
+      },
+      {
+        "name": "strip_white",
+        "bbox": {
+          "min": [
+            25,
+            -6,
+            -6
+          ],
+          "max": [
+            75,
+            -4,
+            6
+          ]
+        },
+        "volume_mm3": 1200,
+        "triangles": 12
+      }
+    ],
+    "checksum": "54cc9b5c4c8c661f349e7c84d5938f98a1429a3a5e0d442c71d480e855fe96ff"
+  },
+  "seconds": 3.99
+}

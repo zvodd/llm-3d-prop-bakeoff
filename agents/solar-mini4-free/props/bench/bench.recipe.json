@@ -1,0 +1,29 @@
+{
+  "kind": "scad",
+  "title": "Park Bench",
+  "units": "cm",
+  "seed": 31,
+  "program": "module slat(w,h,t){ cube([w,h,t], center=true); } module framePiece(w,h,t){ cube([w,h,t], center=true); }",
+  "parts": {
+    "seat": "translate([0,0,0]) slat(100,6,4);",
+    "backrest": "translate([0,30,0]) slat(100,6,4);",
+    "slat_front": "translate([0,56,0]) slat(40,4,4);",
+    "slat_mid": "translate([0,56,0]) slat(30,4,4);",
+    "slat_back": "translate([0,56,0]) slat(20,4,4);",
+    "leg_front": "translate([-40,10,0]) framePiece(3,10,50);",
+    "leg_mid1": "translate([-28,10,0]) framePiece(3,10,50);",
+    "leg_mid2": "translate([28,10,0]) framePiece(3,10,50);",
+    "leg_back": "translate([40,10,0]) framePiece(3,10,50);"
+  },
+  "tints": {
+    "seat": "#8a6a43",
+    "backrest": "#8a6a43",
+    "slat_front": "#8a6a43",
+    "slat_mid": "#8a6a43",
+    "slat_back": "#8a6a43",
+    "leg_front": "#3f3f3f",
+    "leg_mid1": "#3f3f3f",
+    "leg_mid2": "#3f3f3f",
+    "leg_back": "#3f3f3f"
+  }
+}

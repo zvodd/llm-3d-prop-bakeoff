@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Signpost",
+  "units": "cm",
+  "seed": 121,
+  "program": "module arrow(len,halfw){ hull(){ cube([len-3.4,halfw*2,3.2],center=true); translate([len/2-1.4,0,0]) cube([3.4,0.6,3.2],center=true); } }",
+  "parts": {
+    "post": "translate([0,0,50]) cube([7,7,100],center=true); translate([0,0,100.2]) cylinder(h=3,r1=4.6,r2=2.6,center=true,$fn=12);",
+    "board_a": "translate([8.4,0,71]) arrow(13.6,4.5); translate([2.4,0,71]) rotate([0,0,45]) cube([9.4,2.4,2.4],center=true);",
+    "board_b": "translate([-8.0,0,85]) rotate([0,0,180]) arrow(13.0,4.3); translate([2.0,0,85]) rotate([0,0,45]) cube([9.0,2.4,2.4],center=true);"
+  },
+  "tints": {
+    "post": "#8b6b43",
+    "board_a": "#a8865a",
+    "board_b": "#9d7c52"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "scad",
+  "title": "Stone Well",
+  "units": "cm",
+  "seed": 120,
+  "program": "module stone_ring(z, h, r_out, r_in, count, phase) { for (i = [0:count-1]) { rotate([0, 0, i * (360/count) + phase]) translate([(r_out + r_in)/2, 0, z]) cube([r_out - r_in, (2 * 3.1416 * r_out / count) * 0.90, h], center=true); } }\nmodule well_wall() { union() { stone_ring(5.5, 11, 44, 30, 12, 0); stone_ring(16.5, 10.5, 43.5, 30, 12, 15); stone_ring(27, 10.5, 43.5, 30, 12, 0); stone_ring(37.5, 10.5, 44.5, 29.5, 12, 15); difference() { translate([0, 0, 21]) cylinder(h=40, r=41.5, center=true, $fn=24); translate([0, 0, 21]) cylinder(h=44, r=31, center=true, $fn=24); } } }\nmodule well_void() { translate([0, 0, 5]) cylinder(h=10, r=31.5, center=true, $fn=24); }\nmodule wood_frame() { union() { for (sx = [-1, 1]) { translate([sx * 39, 0, 58]) cube([7.5, 7.5, 64], center=true); translate([sx * 39, 0, 90]) cube([10, 10, 4], center=true); } translate([0, 0, 86]) cube([88, 7.5, 7.5], center=true); translate([0, 0, 74]) rotate([0, 90, 0]) cylinder(h=76, r=3.5, center=true, $fn=14); translate([46, 0, 74]) rotate([0, 90, 0]) cylinder(h=8, r=1.4, center=true, $fn=10); translate([49, 0, 78]) cube([2, 2, 10], center=true); translate([52, 0, 82]) rotate([0, 90, 0]) cylinder(h=6, r=1.4, center=true, $fn=10); } }\nmodule rope_coil() { translate([0, 0, 74]) rotate([0, 90, 0]) cylinder(h=22, r=5.0, center=true, $fn=14); translate([0, 0, 58]) cylinder(h=32, r=1.1, center=true, $fn=8); }",
+  "parts": {
+    "stone_wall": "well_wall();",
+    "opening_dark": "well_void();",
+    "timber": "wood_frame();",
+    "rope": "rope_coil();"
+  },
+  "tints": {
+    "stone_wall": "#8a8a84",
+    "opening_dark": "#1c2026",
+    "timber": "#6b4a2a",
+    "rope": "#b59d72"
+  }
+}

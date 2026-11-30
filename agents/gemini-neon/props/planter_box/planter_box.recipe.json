@@ -1,0 +1,21 @@
+{
+  "kind": "scad",
+  "title": "Flower Planter Box",
+  "units": "cm",
+  "seed": 122,
+  "program": "module planter_box() { union() { for (sy = [-1, 1]) { for (z = [6, 13, 20]) translate([0, sy * 13.5, z]) cube([76, 2.8, 6.2], center=true); } for (sx = [-1, 1]) { for (z = [6, 13, 20]) translate([sx * 37.5, 0, z]) cube([2.8, 28, 6.2], center=true); } translate([0, 0, 3]) cube([76, 28, 2.8], center=true); for (sx = [-1, 1]) for (sy = [-1, 1]) translate([sx * 38, sy * 14, 13]) cube([4.4, 4.4, 24], center=true); for (sy = [-1, 1]) translate([0, sy * 14, 24]) cube([80, 4.2, 2.4], center=true); for (sx = [-1, 1]) translate([sx * 38, 0, 24]) cube([4.2, 30, 2.4], center=true); } }\nmodule planter_soil() { union() { translate([0, 0, 12.5]) cube([72, 24, 17], center=true); for (x = [-24, -8, 10, 25]) translate([x, 0, 21]) scale([1.6, 1.1, 0.35]) sphere(r=7, $fn=10); } }\nmodule flower_stem(x, y, h, tilt) { translate([x, y, 21]) rotate([tilt, tilt * 0.6, 0]) union() { translate([0, 0, h/2]) cylinder(h=h, r=0.8, center=true, $fn=8); translate([2.2, 0, h * 0.45]) rotate([0, 48, 0]) scale([1.8, 0.8, 0.35]) sphere(r=2.2, $fn=8); translate([-2.2, 0.8, h * 0.58]) rotate([0, -48, 25]) scale([1.8, 0.8, 0.35]) sphere(r=2.0, $fn=8); } }\nmodule flower_bloom(x, y, h, tilt, r) { translate([x, y, 21]) rotate([tilt, tilt * 0.6, 0]) translate([0, 0, h]) union() { for (a = [0:5]) { rotate([0, 0, a * 60]) translate([r * 0.62, 0, 0]) scale([1.0, 0.72, 0.45]) sphere(r=r * 0.55, $fn=10); } } }\nmodule flower_center(x, y, h, tilt, r) { translate([x, y, 21]) rotate([tilt, tilt * 0.6, 0]) translate([0, 0, h + 0.6]) sphere(r=r * 0.40, $fn=10); }",
+  "parts": {
+    "box": "planter_box();",
+    "soil": "planter_soil();",
+    "stems": "flower_stem(-26, 2, 16, 4); flower_stem(-12, -3, 18, -3); flower_stem(2, 3, 15, 5); flower_stem(16, -2, 19, -4); flower_stem(28, 1, 14, 3);",
+    "petals": "flower_bloom(-26, 2, 16, 4, 4.2); flower_bloom(-12, -3, 18, -3, 4.6); flower_bloom(2, 3, 15, 5, 4.0); flower_bloom(16, -2, 19, -4, 4.8); flower_bloom(28, 1, 14, 3, 4.1);",
+    "centers": "flower_center(-26, 2, 16, 4, 4.2); flower_center(-12, -3, 18, -3, 4.6); flower_center(2, 3, 15, 5, 4.0); flower_center(16, -2, 19, -4, 4.8); flower_center(28, 1, 14, 3, 4.1);"
+  },
+  "tints": {
+    "box": "#7a5a38",
+    "soil": "#4a3a2a",
+    "stems": "#3a6e35",
+    "petals": "#c94f7c",
+    "centers": "#e8c448"
+  }
+}

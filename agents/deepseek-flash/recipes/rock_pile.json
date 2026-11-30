@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Scattered Rocks",
+  "units": "cm",
+  "seed": 41,
+  "program": "module rock(w,d,h,f){ difference(){ hull(){ translate([0,0,h*0.36]) rotate([0,0,f]) cube([w,d,h*0.94],center=true); translate([w*0.11,d*0.07,h*0.56]) rotate([0,0,f+27]) cube([w*0.64,d*0.60,h*0.72],center=true); } translate([0,0,-h]) cube([w*6,d*6,h*2],center=true); } }",
+  "parts": {
+    "r1": "translate([-19,-17,0]) rock(38,34,32,10);",
+    "r2": "translate([19,-18,0]) rock(36,33,29,55);",
+    "r3": "translate([20,18,0]) rock(37,37,32,120);",
+    "r4": "translate([-18,19,0]) rock(34,32,27,200);",
+    "r5": "translate([0,-9,0]) rock(32,30,31,75);",
+    "r6": "translate([-12,6,0]) rock(28,27,24,140);"
+  },
+  "tints": {
+    "r1": "#6f6f6a",
+    "r2": "#77776f",
+    "r3": "#67675f",
+    "r4": "#7b7b73",
+    "r5": "#70706a",
+    "r6": "#7d7d76"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Bookshelf",
+  "units": "cm",
+  "seed": 161,
+  "program": "module book(x,w,h,lean){ translate([x,0,61.5+h/2]) rotate([0,lean,0]) cube([w,16,h],center=true); }",
+  "parts": {
+    "case": "for(i=[-1,1]) translate([38.5*i,0,60]) cube([3,30,120],center=true); translate([0,0,1.5]) cube([80,30,3],center=true); translate([0,0,118.5]) cube([80,30,3],center=true);",
+    "shelves": "for(z=[32,60,88]) translate([0,0,z]) cube([74,28,3],center=true);",
+    "books_a": "book(-34,4.5,22,0); book(-28.5,4,19.5,0); book(-23,5,23,0); book(-16.5,3.5,18,0);",
+    "books_b": "book(-11.5,4,21,0); book(-6,3.5,20,0); book(-1,4.5,23.5,0); book(5,4,19,0);",
+    "books_c": "book(10.5,3.5,22,0); book(15.5,5,20.5,0); book(22,4,21.5,0); book(27.5,4.5,18.5,0); book(33,4,20,15);",
+    "trim": "translate([0,-15,117]) cube([74,2.2,3.6],center=true); translate([0,-15,60]) cube([74,2.2,3.2],center=true);"
+  },
+  "tints": {
+    "case": "#6f4f2f",
+    "shelves": "#7a5834",
+    "books_a": "#9c3b3b",
+    "books_b": "#3b5f9c",
+    "books_c": "#3f7a4a",
+    "trim": "#5e4227"
+  }
+}

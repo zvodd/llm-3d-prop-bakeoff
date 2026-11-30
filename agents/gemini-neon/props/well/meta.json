@@ -1,0 +1,120 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-7f5936cf",
+  "units": "cm",
+  "seed": 120,
+  "parts": [
+    "opening_dark",
+    "rope",
+    "stone_wall",
+    "timber"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "f9c738855f38fd8508d31390235e20832414f0dad7b072051333abbdf70d40a2"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "1f6581c7660fa5c3a6cbe2b5baf082817009880e0e244961131d321d88b584ab"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -45.6974,
+        -45.6974,
+        0
+      ],
+      "max": [
+        55,
+        45.6974,
+        92
+      ]
+    },
+    "size": [
+      100.6974,
+      91.3949,
+      92
+    ],
+    "volume_mm3": 185337.0856,
+    "surface_area_mm2": 49427.7621,
+    "triangles": 2478,
+    "parts": [
+      {
+        "name": "opening_dark",
+        "bbox": {
+          "min": [
+            -31.5,
+            -31.5,
+            0
+          ],
+          "max": [
+            31.5,
+            31.5,
+            10
+          ]
+        },
+        "volume_mm3": 30817.5839,
+        "triangles": 92
+      },
+      {
+        "name": "rope",
+        "bbox": {
+          "min": [
+            -11,
+            -4.8746,
+            42
+          ],
+          "max": [
+            11,
+            4.8746,
+            79
+          ]
+        },
+        "volume_mm3": 1763.2026,
+        "triangles": 84
+      },
+      {
+        "name": "stone_wall",
+        "bbox": {
+          "min": [
+            -45.6974,
+            -45.6974,
+            0
+          ],
+          "max": [
+            45.6974,
+            45.6974,
+            42.75
+          ]
+        },
+        "volume_mm3": 138214.6608,
+        "triangles": 1992
+      },
+      {
+        "name": "timber",
+        "bbox": {
+          "min": [
+            -44,
+            -5,
+            26
+          ],
+          "max": [
+            55,
+            5,
+            92
+          ]
+        },
+        "volume_mm3": 14541.6382,
+        "triangles": 310
+      }
+    ],
+    "checksum": "e30b8fdc651a53218db9b4e6e580fc5064296d17b18e78b7f7cd2a93cef1e63f"
+  },
+  "seconds": 4.16
+}

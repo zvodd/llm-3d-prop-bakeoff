@@ -1,0 +1,120 @@
+{
+  "prop_id": "bridge_segment",
+  "title": "Plank Bridge Segment",
+  "ref": "plank-bridge-segment-cd8a9396",
+  "units": "cm",
+  "seed": 1,
+  "parts": [
+    "beams",
+    "deck",
+    "rails",
+    "supports"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "bridge_segment.glb",
+      "sha256": "820697a8a0d061924a0243eb68700aef8ec33c8fde3a8fd7944c6d210bf0daad"
+    },
+    "stl": {
+      "file": "bridge_segment.stl",
+      "sha256": "2d838c92b14c4248786c83ed94d1c9f649ef295ee298bd9391673037d1c9ef85"
+    },
+    "preview": {
+      "file": "bridge_segment-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -81,
+        -28,
+        0
+      ],
+      "max": [
+        81,
+        28,
+        47
+      ]
+    },
+    "size": [
+      162,
+      56,
+      47
+    ],
+    "volume_mm3": 50596.6995,
+    "surface_area_mm2": 42418.0747,
+    "triangles": 916,
+    "parts": [
+      {
+        "name": "beams",
+        "bbox": {
+          "min": [
+            -79,
+            -21,
+            5
+          ],
+          "max": [
+            79,
+            21,
+            17
+          ]
+        },
+        "volume_mm3": 17136,
+        "triangles": 40
+      },
+      {
+        "name": "deck",
+        "bbox": {
+          "min": [
+            -75.5,
+            -25,
+            14.02
+          ],
+          "max": [
+            75.5,
+            25,
+            23.5
+          ]
+        },
+        "volume_mm3": 19949.9993,
+        "triangles": 228
+      },
+      {
+        "name": "rails",
+        "bbox": {
+          "min": [
+            -81,
+            -28,
+            16.52
+          ],
+          "max": [
+            81,
+            28,
+            47
+          ]
+        },
+        "volume_mm3": 11462.7002,
+        "triangles": 600
+      },
+      {
+        "name": "supports",
+        "bbox": {
+          "min": [
+            -70,
+            -22,
+            0
+          ],
+          "max": [
+            70,
+            22,
+            8
+          ]
+        },
+        "volume_mm3": 2048,
+        "triangles": 48
+      }
+    ],
+    "checksum": "cbb2fc2b01bc2c943da64b36c89bd9b18cb4513a887c8ae860762f1e6b21f4eb"
+  },
+  "seconds": 3.09
+}

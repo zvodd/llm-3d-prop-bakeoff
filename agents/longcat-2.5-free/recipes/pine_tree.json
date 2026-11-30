@@ -1,0 +1,9 @@
+{"kind":"scad","title":"Pine Tree","units":"cm","seed":11,
+ "program":"module cone(h,r){ cylinder(h=h,r1=r,r2=0,$fn=16); }",
+ "parts":{
+   "trunk":"translate([0,0,18]) cylinder(h=36,r1=4,r2=3,$fn=12);",
+   "tier_low":"translate([0,0,48]) cone(36,17);",
+   "tier_mid":"translate([0,0,74]) cone(30,13);",
+   "tier_top":"translate([0,0,96]) cone(26,9);"
+ },
+ "tints":{"trunk":"#5a4029","tier_low":"#2f5d33","tier_mid":"#356b3a","tier_top":"#3c7a42"}}

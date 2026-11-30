@@ -1,0 +1,23 @@
+{
+  "kind": "scad",
+  "title": "Scattered Rocks",
+  "units": "cm",
+  "seed": 104,
+  "program": "module faceted_rock(sx, sy, sz, rotz) { difference() { rotate([0, 0, rotz]) scale([sx, sy, sz]) hull() { translate([-0.3, -0.2, 0.35]) rotate([14, 22, 10]) sphere(r=0.65, $fn=6); translate([0.35, 0.15, 0.45]) rotate([-18, 12, 35]) sphere(r=0.58, $fn=6); translate([0.0, -0.25, 0.62]) rotate([10, -25, 20]) sphere(r=0.45, $fn=6); } translate([0, 0, -50]) cube([200, 200, 100], center=true); } }",
+  "parts": {
+    "rock_large": "translate([-14, -8, 0]) faceted_rock(24, 20, 26, 20);",
+    "rock_mid_a": "translate([18, 10, 0]) faceted_rock(20, 16, 19, 115);",
+    "rock_mid_b": "translate([12, -18, 0]) faceted_rock(16, 14, 15, 210);",
+    "rock_small_a": "translate([-22, 18, 0]) faceted_rock(13, 12, 11, 55);",
+    "rock_small_b": "translate([2, 22, 0]) faceted_rock(11, 10, 10, 165);",
+    "rock_pebble": "translate([-4, -24, 0]) faceted_rock(9, 8, 8, 290);"
+  },
+  "tints": {
+    "rock_large": "#6f6f6a",
+    "rock_mid_a": "#7a7a74",
+    "rock_mid_b": "#64645f",
+    "rock_small_a": "#75756f",
+    "rock_small_b": "#696964",
+    "rock_pebble": "#82827c"
+  }
+}

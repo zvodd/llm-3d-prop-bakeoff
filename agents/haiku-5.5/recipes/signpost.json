@@ -1,0 +1,6 @@
+{"kind":"scad","title":"Wooden Signpost","units":"cm","seed":22,
+ "program":"module arrow_board(dir){ translate([0,0,0]) cube([22,1.5,8],center=true); }",
+ "parts":{"post":"translate([0,0,50]) cube([8,8,100],center=true);",
+          "board_right":"translate([8,0,78]) cube([22,1.5,8],center=true);",
+          "board_left":"translate([-8,0,58]) cube([22,1.5,8],center=true);"},
+ "tints":{"post":"#8b6b43","board_right":"#a8865a","board_left":"#a8865a"}}

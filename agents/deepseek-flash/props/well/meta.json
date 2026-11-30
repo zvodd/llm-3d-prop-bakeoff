@@ -1,0 +1,156 @@
+{
+  "prop_id": "well",
+  "title": "Stone Well",
+  "ref": "stone-well-527aa5ce",
+  "units": "cm",
+  "seed": 201,
+  "parts": [
+    "cap",
+    "crossbeam",
+    "handle",
+    "posts",
+    "roof",
+    "wall"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "well.glb",
+      "sha256": "d75b88c4b219aaa3d92fbb26da1ec40569eec8db2af60f7170905d6499118c3a"
+    },
+    "stl": {
+      "file": "well.stl",
+      "sha256": "e7ecf21e2db0ed17d57131a97eccac657bc9b68616d90e1cb410061ab7d630d0"
+    },
+    "preview": {
+      "file": "well-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -47.1312,
+        -47.1312,
+        0
+      ],
+      "max": [
+        47.1312,
+        47.1312,
+        89.8
+      ]
+    },
+    "size": [
+      94.2625,
+      94.2625,
+      89.8
+    ],
+    "volume_mm3": 107557.4169,
+    "surface_area_mm2": 50210.4026,
+    "triangles": 2340,
+    "parts": [
+      {
+        "name": "cap",
+        "bbox": {
+          "min": [
+            -47.1312,
+            -47.1312,
+            44.9
+          ],
+          "max": [
+            47.1312,
+            47.1312,
+            50.3
+          ]
+        },
+        "volume_mm3": 7558.2679,
+        "triangles": 144
+      },
+      {
+        "name": "crossbeam",
+        "bbox": {
+          "min": [
+            -32,
+            -10.7298,
+            74.6
+          ],
+          "max": [
+            32,
+            3.3148,
+            81.4
+          ]
+        },
+        "volume_mm3": 3675.725,
+        "triangles": 104
+      },
+      {
+        "name": "handle",
+        "bbox": {
+          "min": [
+            24.5,
+            -2.2,
+            67.6
+          ],
+          "max": [
+            36.5,
+            3.8,
+            80.2
+          ]
+        },
+        "volume_mm3": 142.7556,
+        "triangles": 240
+      },
+      {
+        "name": "posts",
+        "bbox": {
+          "min": [
+            -34.5,
+            -4.5,
+            0
+          ],
+          "max": [
+            34.5,
+            4.5,
+            80
+          ]
+        },
+        "volume_mm3": 12960,
+        "triangles": 24
+      },
+      {
+        "name": "roof",
+        "bbox": {
+          "min": [
+            -32.324,
+            -15,
+            74.2409
+          ],
+          "max": [
+            32.324,
+            15,
+            89.8
+          ]
+        },
+        "volume_mm3": 6198.0446,
+        "triangles": 76
+      },
+      {
+        "name": "wall",
+        "bbox": {
+          "min": [
+            -43.7427,
+            -43.7427,
+            0
+          ],
+          "max": [
+            43.7427,
+            43.7427,
+            45
+          ]
+        },
+        "volume_mm3": 77022.6238,
+        "triangles": 1752
+      }
+    ],
+    "checksum": "88b9639355a4b258bbd99d8d076ef38e592789cf01c05906736c72d684837ed0"
+  },
+  "seconds": 6.85
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Wooden Fence Section",
+ "units": "cm",
+ "seed": 11,
+ "program": "module unit(){ cube([1,1,1],center=true); }",
+ "parts": {
+  "posts": "translate([-55,0,27.5]) cube([10,10,55],center=true); translate([55,0,27.5]) cube([10,10,55],center=true);",
+  "caps": "translate([-55,0,55]) rotate([0,0,45]) cylinder(h=5,r1=7.07,r2=1.5,$fn=4); translate([55,0,55]) rotate([0,0,45]) cylinder(h=5,r1=7.07,r2=1.5,$fn=4);",
+  "rails": "translate([0,0,13.5]) rotate([1.2,0,0]) cube([104,3.5,7],center=true); translate([0,0.6,30]) rotate([-2,0,0]) cube([104,3.5,7],center=true); translate([0,-0.4,46.5]) rotate([1,0,0]) cube([104,3.5,7],center=true);",
+  "pegs": "translate([-55,0,13.5]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8); translate([-55,0,30]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8); translate([-55,0,46.5]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8); translate([55,0,13.5]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8); translate([55,0,30]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8); translate([55,0,46.5]) rotate([90,0,0]) cylinder(h=10,r=1.1,center=true,$fn=8);"
+ },
+ "tints": {
+  "posts": "#86693f",
+  "caps": "#74592f",
+  "rails": "#9a7b52",
+  "pegs": "#4f3c22"
+ }
+}

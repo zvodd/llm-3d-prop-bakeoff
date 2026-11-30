@@ -1,0 +1,19 @@
+{
+ "kind": "scad",
+ "title": "Stone Well",
+ "units": "cm",
+ "seed": 7,
+ "program": "module ringstones(z,off){ for(a=[0:30:330]) rotate([0,0,a+off]) translate([0,0,z]) difference(){ intersection(){ cylinder(h=9,r=40,$fn=48); rotate([0,0,-14]) translate([0,0,-1]) cube([45,45,11]); rotate([0,0,14+180-90]) translate([0,0,-1]) cube([45,45,11]);} translate([0,0,-1]) cylinder(h=11,r=30,$fn=48);} }",
+ "parts": {
+  "wall": "ringstones(0,0); ringstones(10,15); ringstones(20,0); ringstones(30,15); translate([0,0,40]) difference(){ cylinder(h=3,r=41,$fn=48); translate([0,0,-1]) cylinder(h=5,r=29,$fn=48);}",
+  "opening": "translate([0,0,8]) cylinder(h=1,r=30.5,$fn=48);",
+  "wood": "for(s=[-1,1]) translate([s*35,0,62]) cube([6,6,44],center=true); translate([0,0,82]) rotate([0,90,0]) cylinder(h=80,r=2.5,$fn=12,center=true); translate([0,0,86]) cube([84,4,2],center=true); translate([0,0,82]) rotate([0,90,0]) cylinder(h=20,r=5,$fn=16,center=true);",
+  "bucket": "translate([0,0,62]) cylinder(h=10,r1=4,r2=5,$fn=12); translate([0,0,72]) cylinder(h=10,r=0.4,$fn=6);"
+ },
+ "tints": {
+  "wall": "#8a8a84",
+  "opening": "#1c1c1c",
+  "wood": "#6b4a2a",
+  "bucket": "#7a5a38"
+ }
+}

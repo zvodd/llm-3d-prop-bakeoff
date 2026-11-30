@@ -1,0 +1,15 @@
+{
+  "kind": "scad",
+  "title": "Large Boulder",
+  "units": "cm",
+  "seed": 3,
+  "program": "",
+  "parts": {
+    "rock": "difference(){ translate([0,0,34]) scale([50,40,38]) sphere(r=1,$fn=9); translate([0,0,-30]) cube([150,150,60],center=true); }",
+    "facet": "translate([5,0,12]) scale([43,35,12]) sphere(r=1,$fn=8);"
+  },
+  "tints": {
+    "rock": "#7d7d78",
+    "facet": "#7d7d78"
+  }
+}

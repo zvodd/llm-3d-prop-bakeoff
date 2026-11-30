@@ -1,0 +1,174 @@
+{
+  "prop_id": "lamppost",
+  "title": "Street Lamppost",
+  "ref": "street-lamppost-dad55aaa",
+  "units": "cm",
+  "seed": 11,
+  "parts": [
+    "arm",
+    "base",
+    "lantern_cap",
+    "lantern_frame",
+    "lantern_glass",
+    "lantern_hanger",
+    "post"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "lamppost.glb",
+      "sha256": "219351a3fc11e501a47ad447aef18e4395f6746e399eaedd2e7ff9e3f2dadafe"
+    },
+    "stl": {
+      "file": "lamppost.stl",
+      "sha256": "d87deac89a636436b97e0fbfe38f75c67a3c3569ffbd1b672887edbce43dce11"
+    },
+    "preview": {
+      "file": "lamppost-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -4.5,
+        -5.5,
+        3
+      ],
+      "max": [
+        19.5,
+        5.5,
+        178
+      ]
+    },
+    "size": [
+      24,
+      11,
+      175
+    ],
+    "volume_mm3": 2691.3235,
+    "surface_area_mm2": 2721.9988,
+    "triangles": 236,
+    "parts": [
+      {
+        "name": "arm",
+        "bbox": {
+          "min": [
+            6.144,
+            -0.9,
+            164
+          ],
+          "max": [
+            7.856,
+            0.9,
+            178
+          ]
+        },
+        "volume_mm3": 33.3274,
+        "triangles": 36
+      },
+      {
+        "name": "base",
+        "bbox": {
+          "min": [
+            -4.5,
+            -4.5,
+            3
+          ],
+          "max": [
+            4.5,
+            4.5,
+            9
+          ]
+        },
+        "volume_mm3": 261.7555,
+        "triangles": 60
+      },
+      {
+        "name": "lantern_cap",
+        "bbox": {
+          "min": [
+            8.5,
+            -5.5,
+            153.5
+          ],
+          "max": [
+            19.5,
+            5.5,
+            156
+          ]
+        },
+        "volume_mm3": 95.725,
+        "triangles": 44
+      },
+      {
+        "name": "lantern_frame",
+        "bbox": {
+          "min": [
+            9.5,
+            -4.5,
+            137.5
+          ],
+          "max": [
+            18.5,
+            4.5,
+            152.5
+          ]
+        },
+        "volume_mm3": 1215,
+        "triangles": 12
+      },
+      {
+        "name": "lantern_glass",
+        "bbox": {
+          "min": [
+            10.5,
+            -3.5,
+            140
+          ],
+          "max": [
+            17.5,
+            3.5,
+            150
+          ]
+        },
+        "volume_mm3": 490,
+        "triangles": 12
+      },
+      {
+        "name": "lantern_hanger",
+        "bbox": {
+          "min": [
+            13.3,
+            -0.7,
+            158
+          ],
+          "max": [
+            14.7,
+            0.7,
+            164
+          ]
+        },
+        "volume_mm3": 8.3156,
+        "triangles": 28
+      },
+      {
+        "name": "post",
+        "bbox": {
+          "min": [
+            -1.3,
+            -1.3,
+            6
+          ],
+          "max": [
+            1.3,
+            1.3,
+            166
+          ]
+        },
+        "volume_mm3": 587.2,
+        "triangles": 44
+      }
+    ],
+    "checksum": "c038aec9741f4e76aa58a8f72d0b276644a6d05eafc15e6be666f16e0df65093"
+  },
+  "seconds": 3.53
+}

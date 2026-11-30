@@ -1,0 +1,120 @@
+{
+  "prop_id": "cauldron",
+  "title": "Iron Cauldron",
+  "ref": "iron-cauldron-5475e762",
+  "units": "cm",
+  "seed": 28,
+  "parts": [
+    "handle",
+    "legs",
+    "pot",
+    "rim"
+  ],
+  "artifacts": {
+    "glb": {
+      "file": "cauldron.glb",
+      "sha256": "b51ae10488bdd124fb2677b885d126f331bbb4148d4e5c460a75365134987b9f"
+    },
+    "stl": {
+      "file": "cauldron.stl",
+      "sha256": "d7cf7d51ff2b38532ffea05ee48761ef628cffb6ff7106b2311406df6122cac4"
+    },
+    "preview": {
+      "file": "cauldron-preview.png"
+    }
+  },
+  "measure": {
+    "bbox": {
+      "min": [
+        -25,
+        -29.5,
+        3.504
+      ],
+      "max": [
+        25,
+        25,
+        50.5
+      ]
+    },
+    "size": [
+      50,
+      54.5,
+      46.996
+    ],
+    "volume_mm3": 40584.3527,
+    "surface_area_mm2": 9263.5239,
+    "triangles": 1216,
+    "parts": [
+      {
+        "name": "handle",
+        "bbox": {
+          "min": [
+            -8,
+            -29.5,
+            32
+          ],
+          "max": [
+            8,
+            -26.5,
+            48
+          ]
+        },
+        "volume_mm3": 257.1632,
+        "triangles": 128
+      },
+      {
+        "name": "legs",
+        "bbox": {
+          "min": [
+            -12,
+            -18.5885,
+            8
+          ],
+          "max": [
+            21,
+            18.5885,
+            24
+          ]
+        },
+        "volume_mm3": 1295.9999,
+        "triangles": 132
+      },
+      {
+        "name": "pot",
+        "bbox": {
+          "min": [
+            -23.8844,
+            -23.8844,
+            3.504
+          ],
+          "max": [
+            23.8844,
+            23.8844,
+            32
+          ]
+        },
+        "volume_mm3": 37710.8181,
+        "triangles": 700
+      },
+      {
+        "name": "rim",
+        "bbox": {
+          "min": [
+            -25,
+            -25,
+            47.5
+          ],
+          "max": [
+            25,
+            25,
+            50.5
+          ]
+        },
+        "volume_mm3": 1320.3715,
+        "triangles": 256
+      }
+    ],
+    "checksum": "122fe8a1e527ec82823f5cb2c42fdf23e521876bead7a500df0782ccbda7c795"
+  },
+  "seconds": 3.46
+}

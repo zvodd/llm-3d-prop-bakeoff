@@ -1,0 +1,6 @@
+{"kind":"scad","title":"Wooden Table","units":"cm","seed":24,
+ "program":"module leg(x,y){ translate([x,y,30]) cube([8,8,60],center=true); }",
+ "parts":{"top":"translate([0,0,67]) cube([120,70,6],center=true);",
+          "legs":"leg(-52,-27); leg(52,-27); leg(-52,27); leg(52,27);",
+          "stretchers":"translate([0,-27,20]) cube([104,4,4],center=true); translate([0,27,20]) cube([104,4,4],center=true);"},
+ "tints":{"top":"#7f5f3a","legs":"#7f5f3a","stretchers":"#7f5f3a"}}

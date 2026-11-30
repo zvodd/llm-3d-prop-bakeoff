@@ -1,0 +1,17 @@
+{
+  "kind": "scad",
+  "title": "Wooden Signpost",
+  "units": "cm",
+  "seed": 112,
+  "program": "module arrow_board(dir, w, h, t) { scale([dir, 1, 1]) union() { translate([-2, 0, 0]) cube([w-6, t, h], center=true); hull() { translate([w/2-9, 0, 0]) cube([1, t, h], center=true); translate([w/2, 0, 0]) cube([0.6, t, 1.2], center=true); } } }",
+  "parts": {
+    "post": "union() { translate([0, 0, 2.5]) cube([11, 9.5, 5], center=true); translate([0, 0, 48]) cube([7, 7, 96], center=true); hull() { translate([0, 0, 96]) cube([8, 8, 1], center=true); translate([0, 0, 100]) cube([1.5, 1.5, 0.5], center=true); } }",
+    "boards": "union() { translate([3, 3.8, 80]) rotate([0, -2, 0]) arrow_board(1, 24, 9.5, 2.2); translate([-3, -3.8, 66]) rotate([0, 3, 0]) arrow_board(-1, 24, 9.5, 2.2); }",
+    "pegs": "union() { for (dz = [-2.2, 2.2]) translate([0, 4.6, 80+dz]) rotate([90, 0, 0]) cylinder(h=1.8, r=0.9, center=true, $fn=8); for (dz = [-2.2, 2.2]) translate([0, -4.6, 66+dz]) rotate([90, 0, 0]) cylinder(h=1.8, r=0.9, center=true, $fn=8); }"
+  },
+  "tints": {
+    "post": "#8b6b43",
+    "boards": "#a8865a",
+    "pegs": "#4f3c26"
+  }
+}
